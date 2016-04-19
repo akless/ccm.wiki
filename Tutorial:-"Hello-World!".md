@@ -1,16 +1,14 @@
-# Tutorial: "Hello World!"
-
-## Inhalt der JavaScript-Datei
+### Inhalt der JavaScript-Datei
 Die JavaScript-Datei einer ccm-Komponente besteht im Grunde nur aus einer einzigen Anweisung. Bei dieser Anweisung handelt es sich um einen Methodenaufruf, durch den die von der ccm-Laufzeitumgebung bereitgestellte Methode „ccm.component“ aufgerufen wird. Über diese Methode kann eine neue Komponente definiert werden. Die auf diese Weise definierte Komponente wird dann in der Laufzeitumgebung registriert und kann von nun an innerhalb der Webseite verwendet werden. Die Komponente existiert innerhalb von ccm in Form eines Objekts, das an die Methode als Parameter übergeben wird. Im Folgenden schauen wir uns nun genauer an, wie so ein Komponenten-Objekt aufgebaut ist und welche Möglichkeiten wir als Komponentenentwickler bei dessen Gestaltung haben.
 
-## Festlegung eines eindeutigen Namens
+### Festlegung eines eindeutigen Namens
 Die erste Aufgabe eines Komponentenentwicklers ist es, für die eigene Komponente einen eindeutigen Namen festzulegen. Der Name einer Komponente ist per ccm-Konvention identisch mit dem Namen der JavaScript-Datei (ohne Dateiendung) und besteht nur aus Kleinbuchstaben, wobei der Unterstrich als Wortbegrenzungszeichen erlaubt ist. Der gewählte Name wird im Komponenten-Objekt unter der Eigenschaft „name“ angegeben. Eine nicht zu unterschätzende Herausforderung ist es hier einen möglichst kurzen einprägsamen Namen zu wählen, der noch nicht bereits für eine andere Komponente vergeben wurde.
 
-## Bauplan für ccm-Instanzen
+### Bauplan für ccm-Instanzen
 Damit eine Komponente innerhalb einer Webseite auch mehrfach konfliktfrei eingebettet werden kann, besitzt jede Komponente eine Klasse, aus der voneinander unabhängige Instanzen erzeugt werden können. Bei der Einbettung in eine Webseite wird aus der Komponente dann automatisch eine solche ccm-Instanz erzeugt, die dann den ihr zugewiesenen Webseitenbereich unabhängig von anderen ccm-Instanzen der selben Komponente gestaltet. Diese Klasse, die uns nun im Folgenden  sozusagen als Bauplan für ccm-Instanzen dient, wird im Komponenten-Objekt unter der Eigenschaft „Instance“ in Form einer Funktion angegeben.
 
-## Die render-Methode
+### Die render-Methode
 Bei einer ccm-Instanz dreht sich alles um die Gestaltung des ihr bei der Einbettung zugewiesenen Webseitenbereichs. Hierfür ist die Methode „render“ zuständig, die innerhalb der Klasse „Instance“ angegeben und automatisch von ccm beim Einbetten aufgerufen wird. Als Parameter erhält die render-Methode einen optionalen Callback, der von uns, falls gesetzt, aufzurufen ist, wenn die Gestaltung des Webseitenbereichs abgeschlossen ist. Über den Callback haben die Nutzer einer Komponente dann die Möglichkeit festzulegen, was nach abgeschlossener Einbettung passieren bzw. ausgeführt werden soll.
 
-## Ausgabe von „Hello World!"
+### Ausgabe von „Hello World!"
 Die erste Anweisung innerhalb der render-Methode ist typischerweise der Aufruf der Hilfsfunktion „ccm.helper.element“. Diese bereitet den Webseitenbereich für die Gestaltung vor, indem sie die bisherigen Inhalte entfernt und diese durch einen neuen inneren Webseitenbereich ersetzt der dann über per ccm-Konvention vordefinierte HTML-Klassen und eine HTML-ID verfügt. Als Ergebnis liefert die Hilfsfunktion diesen neu angelegten Webseitenbereich in Form eines jQuery-Elements zurück, über das wir nun mit der Gestaltung des Webseitenbereichs beginnen können. Beispielsweise kann als Inhalt nun der Text „Hello World!“ gesetzt werden.
