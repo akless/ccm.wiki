@@ -25,3 +25,6 @@ Bei der Einbettbarkeit ist auch die Mischung aus on-demand und cross-domain noch
 
 ### Welche Voraussetzungen? ###
 Um _ccm_ zu verwenden, wird lediglich ein moderner Webbrowser in einer aktuellen Version mit Internetzugang und aktiviertem JavaScript benötigt.
+
+### Welche Lizenzbedingungen? ###
+Komponenten können von deren Entwicklern unter beliebige Lizenzen gestellt werden. Die _ccm_-Laufzeitumgebung steht unter einer leicht abgewandelten MIT-Lizenz die lediglich deren Modifikation untersagt, um für einheitliche Schnittstellen zu sorgen.
