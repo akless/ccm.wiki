@@ -30,4 +30,4 @@ Bei der Einbettbarkeit ist auch die Mischung aus on-demand und cross-domain noch
 Um _ccm_ zu verwenden, wird lediglich ein moderner Webbrowser in einer aktuellen Version mit Internetzugang und aktiviertem JavaScript benötigt.
 
 ### Welche Lizenzbedingungen? ###
-Komponenten können generell von deren Entwicklern unter beliebige Lizenzen gestellt werden. Die _ccm_-Laufzeitumgebung (`ccm.min.js`, ~20KB) darf nicht verändert, aber frei verwendet werden. Sie steht unter einer leicht abgewandelten MIT-Lizenz, die lediglich deren Modifikation untersagt, um für einheitliche Schnittstellen zu sorgen.
+Komponenten können generell von deren Entwicklern unter beliebige Lizenzen gestellt werden. Die Laufzeitumgebung (`ccm.min.js`, ~20KB) darf nicht verändert, aber frei verwendet werden. Sie steht unter einer leicht abgewandelten MIT-Lizenz, die lediglich deren Modifikation untersagt, um für einheitliche Schnittstellen zu sorgen.
