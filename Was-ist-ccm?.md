@@ -13,7 +13,7 @@ _ccm_ ermöglicht es in beliebige Webseiten per JavaScript _ccm_-Komponenten _o
 Die als _ccm_-Komponente umsetzbaren Möglichkeiten reichen von einfachen statischen Inhalten über komplexe interaktive Webanwendungen bis hin zu mobilen Web-Apps mit Offlinefunktionalität und Echtzeitkommunikation. Die Echtzeitkommunikation ist dabei nicht nur zwischen Clients auf der gleichen Webseite möglich, sondern auch cross-domain mit Clients anderer Webseiten, bei denen _ccm_ ebenfalls eingebunden ist. Kurz gesagt: Alles mit HTML, CSS und JavaScript umsetzbare ist auch als ccm-Komponente umsetzbar und alles was in Form einer _ccm_-Komponente umgesetzt wird, kann in jeder Webseite (auch mehrfach) eingebettet werden.
 
 ### Unterschied zu iFrames?
-Das Layout und das Design der eingebetten Inhalte läßt sich, anders als bei iFrames (`<iframe>`-Tags), vom Webseitenentwickler nachträglich mittels CSS und responsivem Webdesign verändern, um trotz Einbindung externer Inhalte ein konsistentes Layout der Webseite zu erzielen. 
+Layout und Design der eingebetten Inhalte kann von der Webseite, anders als bei iFrames (`<iframe>`-Tags), selbst festgelegt oder angepasst werden. Dadurch wird trotz der Einbindung externer Inhalte ein konsistentes Layout der Webseite erzielt.
 
 ### Welche Voraussetzungen? ###
 Um _ccm_ zu verwenden, wird lediglich ein moderner Webbrowser in einer aktuellen Version mit Internetzugang und aktiviertem JavaScript benötigt.
