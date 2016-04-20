@@ -49,16 +49,10 @@ ccm.component( {
 Als Parameter erhält die render-Methode einen optionalen Callback, der von uns, falls gesetzt, aufzurufen ist, wenn die Gestaltung des Webseitenbereichs abgeschlossen ist.
 
 ```js
-/** blank.js */
-ccm.component( {
-  name: 'blank',
-  Instance: function () {
-    this.render = function ( callback ) {
-      ...
-      if ( callback ) callback();
-    }
-  }
-} );
+this.render = function ( callback ) {
+  ...
+  if ( callback ) callback();
+}
 ```
 
 Über den Callback haben die Nutzer einer Komponente dann die Möglichkeit festzulegen, was nach abgeschlossener Einbettung passieren bzw. ausgeführt werden soll.
