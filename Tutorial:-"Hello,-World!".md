@@ -91,3 +91,18 @@ this.render = function ( callback ) {
   if ( callback ) callback();
 }
 ```
+
+### Ergebnis im Browser ###
+
+Durch die Erstellung einer kleinen HTML-Datei, die wir anschließend im Browser öffnen, können wir uns das Ergebnis im anschauen:
+
+```html
+<!-- blank.html -->
+<!DOCTYPE html>
+<meta charset="utf-8">
+<script src="ccm.js"></script>
+<script>
+  ccm.render( 'blank.js' );
+</script>
+```
+Voraussetzung ist, das sich die `blank.html`, die `blank.js` und auch die `ccm.js` selben Ordner befinden.
