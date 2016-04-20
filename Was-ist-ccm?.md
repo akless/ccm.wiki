@@ -1,5 +1,3 @@
-Hier w
-
 ### Was bedeutet _ccm_? ###
 _ccm_ steht für **c**lientside **c**omponent **m**odel. Es handelt sich dabei also um ein clientseitiges Komponentenmodell.
 
