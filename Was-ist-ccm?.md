@@ -16,6 +16,11 @@ Die als _ccm_-Komponente umsetzbaren Möglichkeiten reichen von einfachen stati
 Layout und Design der eingebetten Inhalte können von der Webseite, anders als bei iFrames (`<iframe>`-Tags), selbst festgelegt oder angepasst werden. Dadurch kann trotz der Einbindung externer Inhalte ein konsistentes Layout der Webseite erzielt werden und die durch die Komponente eingebetteten Inhalte sind an ein bestehendes (insbesondere auch responsives) Corporate Design anpassbar. Zudem kennt eine Komponente zur Laufzeit die Höhe und Breite ihres Webseitenbereichs und kann ihre Inhalte so dem verfügbaren Platz automatisch anpassen.
 
 ### Weitere Vorteile? ###
+
+#### Modularität ####
+Der komponentenorientierte Ansatz erlaubt es Komponenten in anderen Komponenten wiederzuverwenden, also die Komposition von Komponenten. Dadurch implementiert eine Komponente selbst immer nur das, was nicht durch Komposition bereits abgedeckt wird. Eine einzelne lose gekoppelte Komponente verfügt dadurch immer über eine sehr geringe Komplexität (sofern professionell umgesetzt). Zudem kann (und sollte) dadurch eine Komponente von nur einem Entwickler umgesetzt werden.
+
+#### Einbettbarkeit ####
 Bei der Einbettbarkeit ist auch die Mischung aus on-demand und cross-domain noch einmal hervorzuheben. Ein Internetnutzer kann sich auf einer beliebigen Webseite befinden und dort jederzeit _ccm_-Komponenten nachträglich integrieren. Um an benötigte Inhalte und Anwendungen zu gelangen, muss somit nicht mehr eine bestimmte Webseite oder Plattform betreten werden.
 
 ### Welche Voraussetzungen? ###
