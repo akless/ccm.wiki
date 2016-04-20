@@ -1,4 +1,4 @@
-Dieses erste grundlegende Tutorial zeigt, wie wir eine einfache _ccm_-Komponente in Form einer JavaScript-Datei erstellen, die beim Einbetten in eine Webseite den Inhalt "Hello, World!" darstellt.
+Dieses erste grundlegende Tutorial zeigt, wie wir eine einfache _ccm_-Komponente in Form einer JavaScript-Datei erstellt wird, die beim Einbetten in eine Webseite den Inhalt "Hello, World!" darstellt.
 
 ### Inhalt der JavaScript-Datei
 Die JavaScript-Datei einer Komponente besteht im Grunde nur aus einer einzigen Anweisung:
