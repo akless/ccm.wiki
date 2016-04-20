@@ -93,7 +93,7 @@ Als Ergebnis liefert die Hilfsfunktion diesen neu angelegten Webseitenbereich in
 ```js
 this.render = function ( callback ) {
   var element = ccm.helper.element( this );
-  element.html('Hello, World!');
+  element.html( 'Hello, World!' );
   if ( callback ) callback();
 }
 ```
