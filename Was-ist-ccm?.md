@@ -18,7 +18,7 @@ Layout und Design der eingebetten Inhalte können von der Webseite, anders als b
 ### Weitere Vorteile? ###
 
 **Modularität**:
-Der komponentenorientierte Ansatz erlaubt es Komponenten in anderen Komponenten wiederzuverwenden, also die Komposition von Komponenten. Dadurch implementiert eine Komponente selbst immer nur das, was nicht durch Komposition bereits abgedeckt wird. Eine einzelne lose gekoppelte Komponente verfügt dadurch immer über eine sehr geringe Komplexität (sofern professionell umgesetzt), die von einem einzelnen Entwickler auch langfrisitg bewältigt werden kann (und sollte).
+Der komponentenorientierte Ansatz erlaubt es Komponenten in anderen Komponenten wiederzuverwenden, also die Komposition von Komponenten. Dadurch implementiert eine Komponente selbst immer nur das, was nicht durch Komposition bereits abgedeckt werden kann. Eine einzelne lose gekoppelte Komponente verfügt dadurch immer über eine sehr geringe Komplexität (< 1000 Zeilen), sofern professionell umgesetzt, die von einem einzelnen Entwickler ideal bewältigt werden kann.
 
 **Einbettbarkeit**:
 Bei der Einbettbarkeit ist auch die Mischung aus on-demand und cross-domain noch einmal hervorzuheben. Ein Internetnutzer kann sich auf einer beliebigen Webseite befinden und dort jederzeit _ccm_-Komponenten nachträglich integrieren. Um an benötigte Inhalte und Anwendungen zu gelangen, muss somit nicht mehr eine bestimmte Webseite oder Plattform betreten werden.
