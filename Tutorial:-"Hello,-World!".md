@@ -71,4 +71,29 @@ ccm.component( {
 ## Teil 3: Gestaltung des Webseitenbereichs
 
 ### Ausgabe von "Hello, World!"
-Die erste Anweisung innerhalb der render-Methode ist typischerweise der Aufruf der Hilfsfunktion `ccm.helper.element`. Diese bereitet den Webseitenbereich für die Gestaltung vor, indem sie die bisherigen Inhalte entfernt und diese durch einen neuen inneren Webseitenbereich ersetzt der dann über per _ccm_-Konvention vordefinierte HTML-Klassen und eine HTML-ID verfügt. Als Ergebnis liefert die Hilfsfunktion diesen neu angelegten Webseitenbereich in Form eines jQuery-Elements zurück, über das wir nun mit der Gestaltung des Webseitenbereichs beginnen können. Beispielsweise kann als Inhalt nun der Text "Hello, World!" gesetzt werden.
+Die erste Anweisung innerhalb der render-Methode ist typischerweise der Aufruf der Hilfsfunktion `ccm.helper.element`:
+
+```js
+this.render = function ( callback ) {
+  ccm.helper.element( this );
+  if ( callback ) callback();
+}
+```
+
+Die Hilfsfunktion bereitet den Webseitenbereich für die Gestaltung vor, indem sie die bisherigen Inhalte entfernt und diese durch einen neuen inneren Webseitenbereich ersetzt, der dann über per _ccm_-Konvention vordefinierte HTML-Klassen und eine HTML-ID verfügt:
+
+```html
+<body>
+  <div id="ccm-blank-1" class="ccm ccm-blank"></div>
+</body>
+```
+
+Als Ergebnis liefert die Hilfsfunktion diesen neu angelegten Webseitenbereich in Form eines jQuery-Elements zurück, über das wir nun mit der Gestaltung des Webseitenbereichs beginnen können. Beispielsweise kann als Inhalt nun der Text "Hello, World!" gesetzt werden:
+
+```js
+this.render = function ( callback ) {
+  var element = ccm.helper.element( this );
+  element.html('Hello, World!');
+  if ( callback ) callback();
+}
+```
