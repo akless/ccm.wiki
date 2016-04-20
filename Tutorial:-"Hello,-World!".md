@@ -28,7 +28,15 @@ ccm.component( {
 Eine nicht zu unterschätzende Herausforderung ist es hier einen möglichst kurzen einprägsamen Namen zu wählen, der noch nicht bereits für eine andere Komponente vergeben wurde.
 
 ### Bauplan für _ccm_-Instanzen
-Damit eine Komponente innerhalb einer Webseite auch mehrfach konfliktfrei eingebettet werden kann, besitzt jede Komponente eine Klasse, aus der voneinander unabhängige Instanzen erzeugt werden können. Bei der Einbettung in eine Webseite wird aus der Komponente dann automatisch eine solche _ccm_-Instanz erzeugt, die dann den ihr zugewiesenen Webseitenbereich unabhängig von anderen _ccm_-Instanzen der selben Komponente gestaltet. Diese Klasse, die uns nun im Folgenden  sozusagen als Bauplan für _ccm_-Instanzen dient, wird im Komponenten-Objekt unter der Eigenschaft `Instance` in Form einer Funktion angegeben.
+Damit eine Komponente innerhalb einer Webseite auch mehrfach konfliktfrei eingebettet werden kann, besitzt jede Komponente eine Klasse, aus der voneinander unabhängige Instanzen erzeugt werden können. Bei der Einbettung in eine Webseite wird aus der Komponente dann automatisch eine solche _ccm_-Instanz erzeugt, die dann den ihr zugewiesenen Webseitenbereich unabhängig von anderen _ccm_-Instanzen der selben Komponente gestaltet. Diese Klasse, die uns nun im Folgenden  sozusagen als Bauplan für _ccm_-Instanzen dient, wird im Komponenten-Objekt unter der Eigenschaft `Instance` in Form einer Funktion angegeben:
+
+```js
+/** blank.js */
+ccm.component( {
+  name: 'blank',
+  Instance: function () {...}
+} );
+```
 
 ### Die render-Methode
 Bei einer _ccm_-Instanz dreht sich alles um die Gestaltung des ihr bei der Einbettung zugewiesenen Webseitenbereichs. Hierfür ist die Methode `render` zuständig, die innerhalb der Klasse `Instance` angegeben und automatisch von _ccm_ beim Einbetten aufgerufen wird. Als Parameter erhält die render-Methode einen optionalen Callback, der von uns, falls gesetzt, aufzurufen ist, wenn die Gestaltung des Webseitenbereichs abgeschlossen ist. Über den Callback haben die Nutzer einer Komponente dann die Möglichkeit festzulegen, was nach abgeschlossener Einbettung passieren bzw. ausgeführt werden soll.
