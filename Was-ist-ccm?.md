@@ -16,4 +16,4 @@ Die als _ccm_-Komponente umsetzbaren Möglichkeiten reichen von einfachen stati
 Das Layout und das Design der eingebetten Inhalte läßt sich, anders als bei iFrames (`<iframe>`-Tags), vom Webseitenentwickler nachträglich mittels CSS und responsivem Webdesign verändern, um trotz Einbindung externer Inhalte ein konsistentes Layout der Webseite zu erzielen. 
 
 ### Welche Voraussetzungen? ###
-Um _ccm_ zu verwenden, wird lediglich ein moderner Webbrowser in einer aktuellen Version mit Internetzugang benötigt.
+Um _ccm_ zu verwenden, wird lediglich ein moderner Webbrowser in einer aktuellen Version mit Internetzugang und aktiviertem JavaScript benötigt.
