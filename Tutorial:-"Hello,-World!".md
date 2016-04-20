@@ -1,4 +1,9 @@
-## Aufbau einer Komponente
+## Teil 1: Das Komponentenmodell _ccm_
+
+### ... ###
+...
+
+## Teil 2: Aufbau einer Komponente
 
 ### Inhalt der JavaScript-Datei
 Die JavaScript-Datei einer _ccm_-Komponente besteht im Grunde nur aus einer einzigen Anweisung. Bei dieser Anweisung handelt es sich um einen Methodenaufruf, durch den die von der _ccm_-Laufzeitumgebung bereitgestellte Methode `ccm.component` aufgerufen wird. Über diese Methode kann eine neue Komponente definiert werden. Die auf diese Weise definierte Komponente wird dann in der Laufzeitumgebung registriert und kann von nun an innerhalb der Webseite verwendet werden. Die Komponente existiert innerhalb von _ccm_ in Form eines Objekts, das an die Methode als Parameter übergeben wird. Im Folgenden schauen wir uns nun genauer an, wie so ein Komponenten-Objekt aufgebaut ist und welche Möglichkeiten wir als Komponentenentwickler bei dessen Gestaltung haben.
@@ -11,6 +16,8 @@ Damit eine Komponente innerhalb einer Webseite auch mehrfach konfliktfrei eingeb
 
 ### Die render-Methode
 Bei einer _ccm_-Instanz dreht sich alles um die Gestaltung des ihr bei der Einbettung zugewiesenen Webseitenbereichs. Hierfür ist die Methode `render` zuständig, die innerhalb der Klasse `Instance` angegeben und automatisch von _ccm_ beim Einbetten aufgerufen wird. Als Parameter erhält die render-Methode einen optionalen Callback, der von uns, falls gesetzt, aufzurufen ist, wenn die Gestaltung des Webseitenbereichs abgeschlossen ist. Über den Callback haben die Nutzer einer Komponente dann die Möglichkeit festzulegen, was nach abgeschlossener Einbettung passieren bzw. ausgeführt werden soll.
+
+## Teil 3: Gestaltung des Webseitenbereichs
 
 ### Ausgabe von "Hello, World!"
 Die erste Anweisung innerhalb der render-Methode ist typischerweise der Aufruf der Hilfsfunktion `ccm.helper.element`. Diese bereitet den Webseitenbereich für die Gestaltung vor, indem sie die bisherigen Inhalte entfernt und diese durch einen neuen inneren Webseitenbereich ersetzt der dann über per _ccm_-Konvention vordefinierte HTML-Klassen und eine HTML-ID verfügt. Als Ergebnis liefert die Hilfsfunktion diesen neu angelegten Webseitenbereich in Form eines jQuery-Elements zurück, über das wir nun mit der Gestaltung des Webseitenbereichs beginnen können. Beispielsweise kann als Inhalt nun der Text "Hello, World!" gesetzt werden.
