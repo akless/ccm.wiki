@@ -24,7 +24,7 @@ Der komponentenorientierte Ansatz erlaubt es Komponenten in anderen Komponenten 
 Über den _ccm_-Service für die Datenhaltung können Datensätze auf einer von drei Ebenen verwaltet werden. Auf der ersten Ebene handelt es sich um flüchtige Daten, die nach dem Neuladen der Webseite wieder verloren gehen. Auf der zweiten Ebene bleiben die Daten auch nach dem Neuladen der Webseite erhalten. Auf der dritten Ebene werden die Daten serverseitig gespeichert, wobei alternativ statt HTTP auch das WebSocket-Protokoll für Echtzeitkommunikation genutzt werden kann. Ein Komponentenentwickler kann jederzeit auf eine andere Datenebene umschalten und arbeitet zu deren Verwendung einheitlich mit einer sehr schlanken Schnittstelle die lediglich aus den Methoden `get`, `set` und `del` besteht.
 
 **Einbettbarkeit**:
-Bei der Einbettbarkeit ist auch die Mischung aus on-demand und cross-domain noch einmal hervorzuheben. Ein Internetnutzer kann sich auf einer beliebigen Webseite befinden und dort jederzeit _ccm_-Komponenten nachträglich integrieren. Um an benötigte Inhalte und Anwendungen zu gelangen, muss somit nicht mehr eine bestimmte Webseite oder Plattform betreten werden.
+Bei der Einbettbarkeit ist auch die Mischung aus on-demand und cross-domain noch einmal hervorzuheben. Ein Internetnutzer kann sich auf einer beliebigen Webseite befinden und dort jederzeit _ccm_-Komponenten nachträglich integrieren. Um an benötigte Inhalte zu gelangen, muss somit nicht mehr eine bestimmte Webseite oder Plattform betreten werden.
 
 ### Welche Voraussetzungen? ###
 Um _ccm_ zu verwenden, wird lediglich ein moderner Webbrowser in einer aktuellen Version mit Internetzugang und aktiviertem JavaScript benötigt.
