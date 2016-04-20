@@ -6,7 +6,7 @@
 ## Teil 2: Aufbau einer Komponente
 
 ### Inhalt der JavaScript-Datei
-Die JavaScript-Datei einer _ccm_-Komponente besteht im Grunde nur aus einer einzigen Anweisung:
+Die JavaScript-Datei einer _ccm_-Komponente besteht im Grunde aus einer einzigen Anweisung:
 
 ```js
 /** blank.js */
