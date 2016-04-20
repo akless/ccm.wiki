@@ -9,7 +9,7 @@ Die Konzeption und Umsetzung des Komponentenmodells erfolgte erstmals im Jahr 20
 ### Was bringt _ccm_? ###
 _ccm_ ermöglicht es in beliebige Webseiten per JavaScript _ccm_-Komponenten _on-demand_ und _cross-domain_ einzubetten. On-demand bedeutet, dass Komponenten nicht nur beim Neuladen einer Webseite, sondern jederzeit auch im Nachhinein noch asynchron eingebunden werden können. Cross-domain bedeutet, dass Komponenten auch von Servern anderer Domänen einbindbar sind.
 
-### Was bringt so eine _ccm_-Komponente?
+### Was bringt eine _ccm_-Komponente?
 Die als _ccm_-Komponente umsetzbaren Möglichkeiten reichen von einfachen statischen Inhalten über komplexe interaktive Webanwendungen bis hin zu mobilen Web-Apps mit Offlinefunktionalität und Echtzeitkommunikation. Die Echtzeitkommunikation ist dabei nicht nur zwischen Clients auf der gleichen Webseite möglich, sondern auch cross-domain mit Clients anderer Webseiten, bei denen _ccm_ ebenfalls eingebunden ist. Kurz gesagt: Alles mit HTML, CSS und JavaScript umsetzbare ist auch als ccm-Komponente umsetzbar und alles was in Form einer _ccm_-Komponente umgesetzt wird, kann in jeder Webseite (auch mehrfach) eingebettet werden.
 
 ### Unterschied zu iFrames?
