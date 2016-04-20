@@ -6,7 +6,14 @@
 ## Teil 2: Aufbau einer Komponente
 
 ### Inhalt der JavaScript-Datei
-Die JavaScript-Datei einer _ccm_-Komponente besteht im Grunde nur aus einer einzigen Anweisung. Bei dieser Anweisung handelt es sich um einen Methodenaufruf, durch den die von der _ccm_-Laufzeitumgebung bereitgestellte Methode `ccm.component` aufgerufen wird. Über diese Methode kann eine neue Komponente definiert werden. Die auf diese Weise definierte Komponente wird dann in der Laufzeitumgebung registriert und kann von nun an innerhalb der Webseite verwendet werden. Die Komponente existiert innerhalb von _ccm_ in Form eines Objekts, das an die Methode als Parameter übergeben wird. Im Folgenden schauen wir uns nun genauer an, wie so ein Komponenten-Objekt aufgebaut ist und welche Möglichkeiten wir als Komponentenentwickler bei dessen Gestaltung haben.
+Die JavaScript-Datei einer _ccm_-Komponente besteht im Grunde nur aus einer einzigen Anweisung:
+
+```js
+/** blank.js */
+ccm.component( {...} );
+```
+
+Bei dieser Anweisung handelt es sich um einen Methodenaufruf, durch den die von der _ccm_-Laufzeitumgebung bereitgestellte Methode `ccm.component` aufgerufen wird. Über diese Methode kann eine neue Komponente definiert werden. Die auf diese Weise definierte Komponente wird dann in der Laufzeitumgebung registriert und kann von nun an innerhalb der Webseite verwendet werden. Die Komponente existiert innerhalb von _ccm_ in Form eines Objekts, das an die Methode als Parameter übergeben wird. Im Folgenden schauen wir uns nun genauer an, wie so ein Komponenten-Objekt aufgebaut ist und welche Möglichkeiten wir als Komponentenentwickler bei dessen Gestaltung haben.
 
 ### Festlegung eines eindeutigen Namens
 Die erste Aufgabe eines Komponentenentwicklers ist es, für die eigene Komponente einen eindeutigen Namen festzulegen. Der Name einer Komponente ist per _ccm_-Konvention identisch mit dem Namen der JavaScript-Datei (ohne Dateiendung) und besteht nur aus Kleinbuchstaben, wobei der Unterstrich als Wortbegrenzungszeichen erlaubt ist. Der gewählte Name wird im Komponenten-Objekt unter der Eigenschaft `name` angegeben. Eine nicht zu unterschätzende Herausforderung ist es hier einen möglichst kurzen einprägsamen Namen zu wählen, der noch nicht bereits für eine andere Komponente vergeben wurde.
