@@ -1,0 +1,1 @@
+_ccm_ steht für **c**lientside **c**omponent **m**odel, also clientseitiges Komponentenmodell.
