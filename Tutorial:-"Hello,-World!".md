@@ -39,7 +39,34 @@ ccm.component( {
 ```
 
 ### Die render-Methode
-Bei einer _ccm_-Instanz dreht sich alles um die Gestaltung des ihr bei der Einbettung zugewiesenen Webseitenbereichs. Hierfür ist die Methode `render` zuständig, die innerhalb der Klasse `Instance` angegeben und automatisch von _ccm_ beim Einbetten aufgerufen wird. Als Parameter erhält die render-Methode einen optionalen Callback, der von uns, falls gesetzt, aufzurufen ist, wenn die Gestaltung des Webseitenbereichs abgeschlossen ist. Über den Callback haben die Nutzer einer Komponente dann die Möglichkeit festzulegen, was nach abgeschlossener Einbettung passieren bzw. ausgeführt werden soll.
+Bei einer _ccm_-Instanz dreht sich alles um die Gestaltung des ihr bei der Einbettung zugewiesenen Webseitenbereichs. Hierfür ist die Methode `render` zuständig, die innerhalb der Klasse `Instance` angegeben und automatisch von _ccm_ beim Einbetten aufgerufen wird:
+
+```js
+/** blank.js */
+ccm.component( {
+  name: 'blank',
+  Instance: function () {
+    this.render = function () {...}
+  }
+} );
+```
+
+Als Parameter erhält die render-Methode einen optionalen Callback, der von uns, falls gesetzt, aufzurufen ist, wenn die Gestaltung des Webseitenbereichs abgeschlossen ist.
+
+```js
+/** blank.js */
+ccm.component( {
+  name: 'blank',
+  Instance: function () {
+    this.render = function ( callback ) {
+      ...
+      if ( callback ) callback();
+    }
+  }
+} );
+```
+
+Über den Callback haben die Nutzer einer Komponente dann die Möglichkeit festzulegen, was nach abgeschlossener Einbettung passieren bzw. ausgeführt werden soll.
 
 ## Teil 3: Gestaltung des Webseitenbereichs
 
