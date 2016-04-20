@@ -1,5 +1,5 @@
-### ... ###
-...
+### Was ist eine _ccm_-Komponente? ###
+Eine _ccm_-Komponente existiert in Form einer kleinen JavaScript-Datei. Damit die Komponente von jedem in der Welt verwendet werden kann, muss diese lediglich unter einer öffentlichen URL bereitgelegt werden. Bis es zur ersten Veröffenlichung kommt, wird die ...
 
 ### Inhalt der JavaScript-Datei
 Die JavaScript-Datei einer Komponente besteht im Grunde nur aus einer einzigen Anweisung:
@@ -105,4 +105,4 @@ Durch die Erstellung einer kleinen HTML-Datei, die wir anschließend im Browser 
   ccm.render( 'blank.js' );
 </script>
 ```
-Voraussetzung ist, das sich die `blank.html`, `blank.js` und auch die _ccm_-Laufzeitumgebung `ccm.js` im selben Ordner befinden. Sonst sind entsprechende Pfadangaben zu ergänzen.
+Voraussetzung ist, das sich die `blank.html`, `blank.js` und auch die _ccm_-Laufzeitumgebung `ccm.js` in dem selben Ordner befinden. Sonst sind entsprechende Pfadangaben zu ergänzen.
