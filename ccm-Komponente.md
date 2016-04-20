@@ -1,2 +1,2 @@
-### Was ist eine _ccm_-Komponente? ###
+# Was ist eine _ccm_-Komponente? #
 Eine _ccm_-Komponente existiert in Form einer kleinen JavaScript-Datei. Damit die Komponente von jedem in der Welt verwendet werden kann, muss diese lediglich unter einer öffentlichen URL bereitgelegt werden. Bis es zur ersten Veröffenlichung kommt, wird die ...
