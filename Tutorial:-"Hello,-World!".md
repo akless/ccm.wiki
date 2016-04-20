@@ -3,8 +3,6 @@
 ### ... ###
 ...
 
-## Teil 2: Aufbau einer _ccm_-Komponente
-
 ### Inhalt der JavaScript-Datei
 Die JavaScript-Datei einer Komponente besteht im Grunde nur aus einer einzigen Anweisung:
 
@@ -67,8 +65,6 @@ ccm.component( {
 ```
 
 Über den Callback haben die Nutzer einer Komponente dann die Möglichkeit festzulegen, was nach abgeschlossener Einbettung passieren bzw. ausgeführt werden soll.
-
-## Teil 3: Gestaltung des Webseitenbereichs
 
 ### Ausgabe von "Hello, World!"
 Die erste Anweisung innerhalb der render-Methode ist typischerweise der Aufruf der Hilfsfunktion `ccm.helper.element`:
