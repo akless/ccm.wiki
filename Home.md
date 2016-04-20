@@ -1,3 +1,3 @@
 Willkommen im _ccm_-Wiki!
 
-Das Wiki befindet noch im Aufbau.
+Das Wiki befindet sich noch im Aufbau.
