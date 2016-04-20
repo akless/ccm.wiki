@@ -94,7 +94,7 @@ this.render = function ( callback ) {
 
 ### Ergebnis im Browser ###
 
-Durch die Erstellung einer kleinen HTML-Datei, die wir anschließend im Browser öffnen, können wir uns das Ergebnis im anschauen:
+Durch die Erstellung einer kleinen HTML-Datei, die wir anschließend im Browser öffnen, können wir uns das Ergebnis nun anschauen:
 
 ```html
 <!-- blank.html -->
@@ -105,4 +105,4 @@ Durch die Erstellung einer kleinen HTML-Datei, die wir anschließend im Browser 
   ccm.render( 'blank.js' );
 </script>
 ```
-Voraussetzung ist, das sich die `blank.html`, die `blank.js` und auch die `ccm.js` selben Ordner befinden.
+Voraussetzung ist, das sich die `blank.html`, `blank.js` und auch die _ccm_-Laufzeitumgebung `ccm.js` im selben Ordner befinden. Sonst sind entsprechende Pfadangaben zu ergänzen.
