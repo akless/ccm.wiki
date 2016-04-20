@@ -1,4 +1,4 @@
-Wer noch nie von _ccm_ gehört hat erhält hier in aller Kürze Antworten auf die grundlegendsten Fragen.
+Hier finden Sie in aller Kürze die Antworten auf die grundlegensten Fragen.
 
 ### Was bedeutet _ccm_? ###
 _ccm_ steht für **c**lientside **c**omponent **m**odel, übersetzt also clientseitiges Komponentenmodell.
