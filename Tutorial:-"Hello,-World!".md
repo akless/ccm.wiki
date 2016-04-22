@@ -75,7 +75,7 @@ Die Hilfsfunktion bereitet den Webseitenbereich für die Gestaltung vor, indem s
 </body>
 ```
 
-Als Ergebnis liefert die Hilfsfunktion diesen neu angelegten Webseitenbereich in Form eines jQuery-Elements zurück, über das wir mit der Gestaltung des Webseitenbereichs beginnen können. Beispielsweise kann als Inhalt nun der Text "Hello, World!" gesetzt werden:
+Als Ergebnis liefert die Hilfsfunktion diesen neu angelegten Webseitenbereich in Form eines jQuery-Elements, über das wir mit der Gestaltung des Webseitenbereichs beginnen können. Beispielsweise kann als Inhalt nun der Text "Hello, World!" gesetzt werden:
 
 ```js
 this.render = function ( callback ) {
