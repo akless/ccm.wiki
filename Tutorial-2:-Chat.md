@@ -10,7 +10,7 @@ ccm.component( {
   Instance: function () {
     this.render = function ( callback ) {
       var element = ccm.helper.element( this );
-      
+      ...
       if ( callback ) callback();
     }
   }
