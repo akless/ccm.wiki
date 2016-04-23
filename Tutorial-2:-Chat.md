@@ -1,1 +1,1 @@
-In diesem Tutorial wird eine Chat-Komponente entwickelt. Dabei wird gezeigt wie in _ccm_ mit Datenspeichern, HTML-Templates, CSS und Echtzeitkommunikation gearbeitet wird.
+In diesem Tutorial wird eine Chat-Komponente entwickelt. Dabei wird gezeigt wie in _ccm_ mit HTML-Template, Datenspeichern, CSS und Echtzeitkommunikation gearbeitet wird.
