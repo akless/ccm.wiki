@@ -1,1 +1,1 @@
-In diesem Tutorial wird gezeigt, wie durch Komposition von Komponenten eine typische _ccm_-App mit Header, Home-Icon, Footer, Sidemenu und Feedback-Button entsteht.
+In diesem Tutorial wird gezeigt, wie durch Komposition von Komponenten eine typische _ccm_-App mit Header, Home-Icon, Login/Logout, Sidemenu, Footer und Feedback-Button entsteht.
