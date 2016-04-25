@@ -35,7 +35,7 @@ Als nächstes überlegen wir uns die HTML-Struktur für den Webseitenbereich der
     <div class="user">akless</div>
     <div>My second message.</div>
   </div>
-  <div class="message">
+  <div class="new_message">
     <div class="user">akless</div>
     <div>
       <input placeholder="Enter new message here...">
