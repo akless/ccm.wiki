@@ -17,7 +17,7 @@ ccm.component( {
 ```
 
 ### DOM-Struktur des Webseitenbereichs ###
-Für einen einfachen Chat soll im Webseitenbereich unserer Komponente der Verlauf der bisher ausgetauschten Nachrichten und ein Eingabefeld zum Absenden einer Nachricht gerendert werden. Unser Ziel ist also die folgende DOM-Struktur:
+Für einen einfachen Chat soll im Webseitenbereich unserer Komponente der Verlauf der bisherigen Nachrichten und ein Eingabefeld zum Absenden einer Nachricht gerendert werden. Unser Ziel ist also die folgende DOM-Struktur:
 
 ```html
 <div id="ccm-chat-1" class="ccm ccm-chat">
