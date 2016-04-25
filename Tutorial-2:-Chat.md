@@ -3,18 +3,17 @@ In diesem Tutorial wird eine Chat-Komponente entwickelt. Dabei wird gezeigt wie 
 ### Festlegung der Datenstruktur ###
 Eine _ccm_-Komponente visualisiert in der Regel eine Datenstruktur, die als erstes zu überlegen ist. Der Datensatz zu einem Chat könnte beispielsweise so aussehen:
 
-```js
-/** chat.json */
+```json
 {
-  key: "test",
-  messages: [
+  "key": "test",
+  "messages": [
     {
-      text: "Hello, World!",
-      user: "akless"
+      "text": "Hello, World!",
+      "user": "akless"
     },
     {
-      text: "My second message.",
-      user: "akless"
+      "text": "My second message.",
+      "user": "akless"
     }
   ]
 }
