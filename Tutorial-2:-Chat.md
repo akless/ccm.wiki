@@ -22,8 +22,28 @@ Eine _ccm_-Komponente visualisiert in der Regel eine Datenstruktur, die als erst
 
 Die zugrunde liegende Datenstruktur enthält also neben einem eindeutigen Schlüssel (`key`) den Verlauf der bisher im Chat gesendeten Nachrichten in Form eines einfachen Feldes (`messages`), wobei für jede Nachricht in dem Feld jeweils ein Objekt hinterlegt ist, welches den Text (`text`) und den Benutzernamen des Authors (`user`) der Nachricht beinhaltet.
 
-### Festlegung der HTML-Templates ###
-...
+### Festlegung der HTML-Struktur ###
+Als nächstes gilt es die HTML-Struktur für den Webseitenbereich unserer Komponente festzulegen.
+
+```html
+<div id="ccm-chat-1" class="ccm ccm-chat">
+  <div class="message">
+    <div class="user">akless</div>
+    <div class="text">Hello, World!</div>
+  </div>
+  <div class="message">
+    <div class="user">akless</div>
+    <div>My second message.</div>
+  </div>
+  <div class="message">
+    <div class="user">akless</div>
+    <div>
+      <input placeholder="Enter new message here...">
+      <button>Send</button>
+    </div>
+  </div>
+</div>
+```
 
 ### Grundgerüst der Komponente ###
 Wir starten mit dem im ersten Tutorial entwickelten Grundgerüst für unsere Chat-Komponente:
@@ -40,18 +60,3 @@ ccm.component( {
   }
 } );
 ```
-
-### DOM-Struktur des Webseitenbereichs ###
-Für einen einfachen Chat soll im Webseitenbereich unserer Komponente der Verlauf der bisherigen Nachrichten und ein Eingabefeld zum Absenden einer Nachricht gerendert werden. Unser Ziel ist also die folgende DOM-Struktur:
-
-```html
-<div id="ccm-chat-1" class="ccm ccm-chat">
-  <div>Hello, World!</div>
-  <div>My second message.</div>
-  <div>
-    <input placeholder="Enter new message here...">
-    <button>Send</button>
-  </div>
-</div>
-```
-
