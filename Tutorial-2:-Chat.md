@@ -23,7 +23,7 @@ Eine _ccm_-Komponente visualisiert in der Regel eine Datenstruktur, die als erst
 Die angestrebte Datenstruktur enthält also neben einem eindeutigen Schlüssel (`key`) den Verlauf der bisher im Chat gesendeten Nachrichten in Form eines einfachen Feldes (`messages`), wobei für jede Nachricht in dem Feld jeweils ein Objekt hinterlegt ist, welches den Text (`text`) und den Benutzernamen des Authors (`user`) der Nachricht beinhaltet.
 
 ### Festlegung der HTML-Struktur ###
-Als nächstes überlegen wir uns die HTML-Struktur für den Webseitenbereich der Komponente. Für den eben angegebenen beispielhaften Datensatz könnte diese zum Beispiel wie folgt aussehen:
+Als nächstes überlegen wir uns die HTML-Struktur für den Webseitenbereich der Komponente. Für den eben angegebenen Datensatz könnte die HTML-Struktur zum Beispiel wie folgt aussehen:
 
 ```html
 <div id="ccm-chat-1" class="ccm ccm-chat">
