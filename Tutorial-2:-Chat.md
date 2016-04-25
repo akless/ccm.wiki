@@ -1,7 +1,7 @@
 In diesem Tutorial wird eine Chat-Komponente entwickelt. Dabei wird gezeigt wie in _ccm_ mit HTML-Templates, _ccm_-Datenspeichern, CSS und Echtzeitkommunikation gearbeitet wird.
 
-### Planung ###
-Eine ccm-Komponente visualisiert in der Regel eine Datenstruktur, deren Entwicklung bei der Umsetzung einer Komponente der erste Schritt ist. Da wir eine Chat-Komponente bauen wollen, repräsentiert die Datenstruktur den aktuellen Zustand eines Chats. Für einen einfachen Chat genügen uns neben einem eindeutigen Schlüssel die bisher im Chat gesendeten Nachrichten in Form eines einfachen Feldes, wobei wir für jede Nachricht deren Text und den Benutzernamen des Authors hinterlegen. Der Datensatz zu einem Chat könnte also beispielsweise so aussehen:
+### Festlegung der Datenstruktur ###
+Eine _ccm_-Komponente visualisiert in der Regel eine Datenstruktur, die es als erstes festzulegen gilt. Der Datensatz zu einem Chat könnte beispielsweise so aussehen:
 
 ```js
 /** chat.json */
@@ -19,6 +19,8 @@ Eine ccm-Komponente visualisiert in der Regel eine Datenstruktur, deren Entwickl
   ]
 }
 ```
+
+Der Datensatz speichert also den Verlauf der bisher im Chat gesendeten Nachrichten in Form eines einfachen Feldes, wobei für jede Nachricht ein Objekt hinterlegt ist, welches den Text und den Benutzernamen des Authors der Nachricht enthält.
 
 ### Grundgerüst der Komponente ###
 Wir starten mit dem im ersten Tutorial entwickelten Grundgerüst für unsere Chat-Komponente:
