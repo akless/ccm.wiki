@@ -20,7 +20,7 @@ Eine _ccm_-Komponente visualisiert in der Regel eine Datenstruktur, die als erst
 }
 ```
 
-Der Datensatz enthält also neben einem eindeutigen Schlüssel (`key`) den Verlauf der bisher im Chat gesendeten Nachrichten in Form eines einfachen Feldes (`messages`), wobei für jede Nachricht in dem Feld ein Objekt hinterlegt ist, welches den Text (`text`) und den Benutzernamen des Authors (`user`) der Nachricht enthält.
+Der Datensatz enthält also neben einem eindeutigen Schlüssel (`key`) den Verlauf der bisher im Chat gesendeten Nachrichten in Form eines einfachen Feldes (`messages`), wobei für jede Nachricht in dem Feld ein Objekt hinterlegt ist, welches deren Text (`text`) und den Benutzernamen des Authors (`user`) enthält.
 
 ### Festlegung der HTML-Templates ###
 ...
