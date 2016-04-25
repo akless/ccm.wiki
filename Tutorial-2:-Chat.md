@@ -21,14 +21,8 @@ Für einen einfachen Chat soll im Webseitenbereich unserer Komponente der Verlau
 
 ```html
 <div id="ccm-chat-1" class="ccm ccm-chat">
-  <div>
-    <div>akless</div>
-    <div>Hello, World!</div>
-  </div>
-  <div>
-    <div>akless</div>
-    <div>My second message.</div>
-  </div>
+  <div>Hello, World!</div>
+  <div>My second message.</div>
   <div>
     <input placeholder="Enter new message here...">
     <button>Send</button>
