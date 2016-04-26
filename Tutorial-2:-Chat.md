@@ -39,8 +39,10 @@ Als nächstes überlegen wir uns die HTML-Struktur für den Webseitenbereich der
     <div class="new_message">
       <div class="user">akless</div>
       <div class="text">
-        <input placeholder="Enter new message here...">
-        <button>Send</button>
+        <form>
+          <input type="text" placeholder="Enter new message here...">
+          <input type="submit">Send</button>
+        </form>
       </div>
     </div>
   </div>
