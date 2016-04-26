@@ -68,8 +68,8 @@ Damit die von unserer Komponente zu erzeugende HTML-Struktur anpassbar, austausc
     "inner": [
       {
         "tag": "div",
-        "class": "name",
-        "inner": "%name%"
+        "class": "user",
+        "inner": "%user%"
       },
       {
         "tag": "div",
@@ -85,8 +85,8 @@ Damit die von unserer Komponente zu erzeugende HTML-Struktur anpassbar, austausc
     "inner": [
       {
         "tag": "div",
-        "class": "name",
-        "inner": "%name%"
+        "class": "user",
+        "inner": "%user%"
       },
       {
         "tag": "div",
