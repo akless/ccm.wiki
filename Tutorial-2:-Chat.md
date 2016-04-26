@@ -27,23 +27,30 @@ Als nächstes überlegen wir uns die HTML-Struktur für den Webseitenbereich der
 
 ```html
 <div id="ccm-chat-1" class="ccm ccm-chat">
-  <div class="message">
-    <div class="user">akless</div>
-    <div class="text">Hello, World!</div>
-  </div>
-  <div class="message">
-    <div class="user">akless</div>
-    <div>My second message.</div>
-  </div>
-  <div class="new_message">
-    <div class="user">akless</div>
-    <div>
-      <input placeholder="Enter new message here...">
-      <button>Send</button>
+  <div class="messages">
+    <div class="message">
+      <div class="user">akless</div>
+      <div class="text">Hello, World!</div>
+    </div>
+    <div class="message">
+      <div class="user">akless</div>
+      <div>My second message.</div>
+    </div>
+    <div class="new_message">
+      <div class="user">akless</div>
+      <div>
+        <input placeholder="Enter new message here...">
+        <button>Send</button>
+      </div>
     </div>
   </div>
 </div>
 ```
+
+Im Webseitenbereich soll also ein `<div class="messages">` angelegt werden, der für jede Nachricht einen weiteren `<div class="message">` und am Ende noch einen `<div class="new_message">` für das Abschicken einer neuen Nachricht enthält.
+
+### Erstellung von HTML-Templates ###
+...
 
 ### Grundgerüst der Komponente ###
 Wir starten mit dem im ersten Tutorial entwickelten Grundgerüst für unsere Chat-Komponente:
