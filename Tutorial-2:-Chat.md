@@ -130,3 +130,6 @@ ccm.component( {
   }
 } );
 ```
+
+### Ermitteln des Datensatzes ###
+Als erstes müssen wir den zu visualisierenden Datensatz ermitteln.
