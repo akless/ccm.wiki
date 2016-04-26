@@ -94,8 +94,16 @@ Damit die von unserer Komponente zu erzeugende HTML-Struktur anpassbar, austausc
         "inner": {
           "tag": "form",
           "inner": [
-            { "tag": "input", "placeholder": "%placeholder%", "oninput": "%oninput%" },
-            { "tag": "input", "type": "submit", "value": "%caption%" }
+            {
+              "tag": "input",
+              "placeholder": "Enter new message here...",
+              "oninput": "%oninput%"
+            },
+            {
+              "tag": "input",
+              "type": "submit",
+              "value": "Send"
+            }
           ],
           "onsubmit": "%onsubmit%"
         }
