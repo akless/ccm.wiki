@@ -38,7 +38,7 @@ Als nächstes überlegen wir uns die HTML-Struktur für den Webseitenbereich der
     </div>
     <div class="new_message">
       <div class="user">akless</div>
-      <div>
+      <div class="text">
         <input placeholder="Enter new message here...">
         <button>Send</button>
       </div>
@@ -47,7 +47,7 @@ Als nächstes überlegen wir uns die HTML-Struktur für den Webseitenbereich der
 </div>
 ```
 
-In dem Webseitenbereich der Komponente soll also ein `<div class="messages">` angelegt werden, der für jede Nachricht einen weiteren `<div class="message">` enthält. Abschließend folgt dann noch ein `<div class="new_message">` zum Abschicken einer neuen Nachricht.
+In dem Webseitenbereich der Komponente soll also ein `<div class="messages">` angelegt werden, der für jede Nachricht einen weiteren `<div class="message">` enthält. Abschließend folgt dann noch ein `<div class="new_message">` zum Abschicken einer neuen Nachricht. Jeder Bereiche für eine Nachricht verfügt dann nochmal über zwei Unterbereiche. Zum Einen `<div class="user">` der den Benutzernamen des Authors der Nachricht enthält und zum Anderen den `<div class="text">` für den Text der Nachricht.
 
 ### Erstellung von HTML-Templates ###
 ...
