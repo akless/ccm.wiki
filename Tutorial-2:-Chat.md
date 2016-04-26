@@ -47,7 +47,7 @@ Als nächstes überlegen wir uns die HTML-Struktur für den Webseitenbereich der
 </div>
 ```
 
-Im Webseitenbereich soll also ein `<div class="messages">` angelegt werden, der für jede Nachricht einen weiteren `<div class="message">` enthält. Em Ende folgt dann noch ein `<div class="new_message">` für das Abschicken einer neuen Nachricht enthält.
+Im Webseitenbereich soll also ein `<div class="messages">` angelegt werden, der für jede Nachricht einen weiteren `<div class="message">` enthält. Abschließend folgt dann noch ein `<div class="new_message">` zum Abschicken einer neuen Nachricht.
 
 ### Erstellung von HTML-Templates ###
 ...
