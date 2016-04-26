@@ -93,6 +93,7 @@ Damit diese von unserer Komponente zu erzeugende HTML-Struktur anpassbar, austau
         "class": "text",
         "inner": {
           "tag": "form",
+          "onsubmit": "%onsubmit%",
           "inner": [
             {
               "tag": "input",
@@ -104,8 +105,7 @@ Damit diese von unserer Komponente zu erzeugende HTML-Struktur anpassbar, austau
               "type": "submit",
               "value": "Send"
             }
-          ],
-          "onsubmit": "%onsubmit%"
+          ]
         }
       }
     ]
