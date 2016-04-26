@@ -69,12 +69,12 @@ Damit die von unserer Komponente zu erzeugende HTML-Struktur anpassbar, austausc
       {
         "tag": "div",
         "class": "name",
-        "inner": "%name"
+        "inner": "%name%"
       },
       {
         "tag": "div",
         "class": "text",
-        "inner": "%text"
+        "inner": "%text%"
       }
     ]
   },
