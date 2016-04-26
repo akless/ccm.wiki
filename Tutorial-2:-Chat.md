@@ -61,6 +61,7 @@ Damit die von unserer Komponente zu erzeugende HTML-Struktur anpassbar, austausc
     "tag": "div",
     "class": "messages"
   },
+
   "message": {
     "tag": "div",
     "class": "message",
@@ -77,6 +78,7 @@ Damit die von unserer Komponente zu erzeugende HTML-Struktur anpassbar, austausc
       }
     ]
   },
+
   "input": {
     "tag": "div",
     "class": "new_message",
