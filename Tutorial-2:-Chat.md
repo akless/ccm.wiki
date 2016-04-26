@@ -113,7 +113,7 @@ Damit diese von unserer Komponente zu erzeugende HTML-Struktur anpassbar, austau
 }
 ```
 
-Das erste HTML-Template `main` enthält die Grundstruktur für den Webseitenbereich unserer Komponente, das zweite Template `message` die HTML-Struktur für eine einzelne Nachricht und das Template `input` die Struktur für den Bereich mit dem Eingabeformular. An den Stellen an denen später die datensatz-spezifischen Daten wie Benutzername und Text einer Nachricht stehen müssen, sind Platzhalter (`%user%` und `%text%`) angegeben, die dann zur Laufzeit durch konkrete Werte dynamisch ersetzt werden können.
+Das erste HTML-Template `main` enthält die Grundstruktur für den Webseitenbereich unserer Komponente, das zweite Template `message` die HTML-Struktur für eine einzelne Nachricht und das Template `input` die Struktur für den Bereich mit dem Eingabeformular. An den Stellen an denen später die datensatz-spezifischen Daten wie Benutzername und Text einer Nachricht stehen müssen, sind Platzhalter (`%user%` und `%text%`) angegeben, die dann zur Laufzeit durch konkrete Werte dynamisch ersetzt werden können. Gleiches ist auch für Events möglich, weshalb für das onInput-Event des Eingabefeldes und das onSubmit-Event des Formulars auch hierfür Platzhalter hinterlegt angegeben sind (`%oninput%` und `%onsubmit%`).
 
 ### Grundgerüst der Komponente ###
 Wir starten mit dem im ersten Tutorial entwickelten Grundgerüst für unsere Chat-Komponente:
