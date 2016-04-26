@@ -90,7 +90,7 @@ this.render = function ( callback ) {
 Durch die Erstellung einer kleinen HTML-Datei, die wir anschließend in einem Browser öffnen, können wir uns das Ergebnis nun anschauen:
 
 ```html
-<!-- blank.html -->
+<!-- index.html -->
 <!DOCTYPE html>
 <meta charset="utf-8">
 <script src="ccm.js"></script>
