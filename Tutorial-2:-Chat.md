@@ -52,7 +52,7 @@ Als nächstes überlegen wir uns die HTML-Struktur für den Webseitenbereich der
 In dem Webseitenbereich der Komponente soll also ein `<div class="messages">` angelegt werden, der für jede Nachricht einen weiteren `<div class="message">` enthält. Jeder innere Bereich verfügt dann jeweils über zwei Unterbereiche: `<div class="user">` für den Benutzernamen des Authors und `<div class="text">` für den Text der Nachricht. Der unterste `<div class="new_message">` dient zum Abschicken einer neuen Nachricht und enthält hierzu deshalb statt dem Text einer Nachricht ein entsprechendes Eingabeformular. Der Vorteil eines Formulars ist hier, dass dadurch eine neue Nachricht auch mit ENTER abgeschickt werden kann.
 
 ### Erstellung der HTML-Templates ###
-...
+Damit die von unserer Komponente zu erzeugende HTML-Struktur anpassbar, austauschbar und frei von Redundanzen ist, empfielt es sich einen Datenspeicher mit HTML-Templates anzulegen. _ccm_ bietet hierzu die Möglichkeit der Datenhaltung und der Angabe von HTML-Templates in Form von JSON, auch `ccm html data' genannt.
 
 ### Grundgerüst der Komponente ###
 Wir starten mit dem im ersten Tutorial entwickelten Grundgerüst für unsere Chat-Komponente:
