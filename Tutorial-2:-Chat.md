@@ -179,11 +179,21 @@ this.render = function ( callback ) {
 }
 ```
 
-Dadurch kann der Schlüssel beim Einbetten der Komponente über die Instanzkonfiguration festgelegt werden und ist somit austauschbar.
+Dadurch kann der Schlüssel beim Einbetten der Komponente über die Instanzkonfiguration festgelegt werden und ist somit austauschbar. Zusätzlich können wir in der Standardkonfiguration noch einen Standardwert für `this.key` angeben:
 
 ```js
 config: {
   store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/index.js', store: 'chat' } ],
   key: 'test'
 },
+```
+
+Da wir den Datensatz aus einer servierseitigen Datenbank abfragen, stellt diese Operation einen asynchronen Vorgang dar. Aus diesem Grund müssen wir der get-Methode noch einen Callback übergeben, der nach Abschluss der Operation aufgerufen und den ermittelten Datensatz übergeben bekommt:
+
+```js
+this.render = function ( callback ) {
+  var element = ccm.helper.element( this );
+  this.store.get( this.key, function ( dataset ) {...} );
+  if ( callback ) callback();
+}
 ```
