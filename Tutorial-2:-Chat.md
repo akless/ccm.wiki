@@ -132,7 +132,7 @@ ccm.component( {
 ```
 
 ### Einbindung eines Datenspeichers ###
-Um den Webseitenbereich gestalten zu können, benötigt die render-Methode zunächst den zu visualisierenden Datensatz, dessen Datenstruktur wir uns im ersten Schritt bereits überlegt haben. Um an den Datensatz zu gelagen verwenden wir einen _ccm_-Datenspeicher, über den wir Datensätze bequem verwalten können. Ein solcher Datenspeicher stellt eine lose gekoppelte Ressource dar, zu der unsere Chat-Komponente eine Abhängigkeit hat. Abhängigkeiten sind in _ccm_ grundsätzlich austauschbar und werden innerhalb einer Instanzkonfiguration in Form eines Feldes angegeben. Im Komponenten-Objekt kann unter der Eigenschaft `config` eine Standardkonfiguration für aus der Komponenten erzeugte _ccm_-Instanzen hinterlegt werden.
+Um den Webseitenbereich gestalten zu können, benötigt die render-Methode zunächst den zu visualisierenden Datensatz, dessen Datenstruktur wir uns im ersten Schritt bereits überlegt haben. Um an den Datensatz zu gelagen verwenden wir einen _ccm_-Datenspeicher, über den wir Datensätze bequem verwalten können. Ein solcher Datenspeicher stellt eine lose gekoppelte Ressource dar, zu der unsere Chat-Komponente eine Abhängigkeit hat. Abhängigkeiten sind in _ccm_ grundsätzlich austauschbar und werden innerhalb einer Instanzkonfiguration in Form von Aktionsdaten angegeben. Im Komponenten-Objekt kann unter der Eigenschaft `config` für aus ihr erzeugte _ccm_-Instanzen eine Standardkonfiguration hinterlegt werden. Dort geben wir nun die Abhängigkeit zum von uns benötigten Datenspeicher wie folgt an:
 
 ```js
 /** chat.js */
