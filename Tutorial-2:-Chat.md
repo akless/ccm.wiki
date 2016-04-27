@@ -148,8 +148,12 @@ ccm.component( {
 Alle im Komponenten-Objekt unter der Eigenschaft `config` angegebenen Abhängigkeiten werden von _ccm_ bei der Erzeugung einer _ccm_-Instanz automatisch aufgelöst und das Ergebnis wird der Instanz dann über eine Instanzvariable zur Verfügung gestellt. In diesem Fall erhält eine aus unserer Chat-Komponente erzeugte _ccm_-Instanz die Instanzvariable `store`, über die wir auf den Datenspeicher zugreifen können.
 
 ### Wahl der Datenebene ###
-Bei der Einbindung des Datenspeichers ist von uns noch die Datenebene festzulegen, auf der die Daten dann verwaltet werden. Im Falle unseres Chats sollen die Daten in einer serverseitigen Datenbank liegen, wobei wir über neue Nachrichten vom Server automatisch informiert werden wollen, ohne Nachfragen zu müssen. Deshalb entscheiden wir uns für einen _ccm_-Datenspeicher der Ebene 3 mit Websocket-Protokoll. Hierzu geben wir in dem Feld für die Abhängigkeit die URL zur Serverschnittstelle an, welche die von _ccm_ gesendeten Daten entgegen nimmt und an die serverseitige Datenbank weiterleitet.
+Bei der Einbindung des Datenspeichers ist von uns noch die Datenebene festzulegen, auf der die Daten dann verwaltet werden. Im Falle unseres Chats sollen die Daten in einer serverseitigen Datenbank liegen, wobei wir über neue Nachrichten vom Server automatisch informiert werden wollen, ohne Nachfragen zu müssen. Deshalb entscheiden wir uns für einen _ccm_-Datenspeicher der Ebene 3 mit Websocket-Protokoll. Hierzu geben wir in dem Feld für die Abhängigkeit ein Objekt mit den entsprechenden Einstellungen für den Datenspeicher an:
 
-***
+```js
+  config: {
+    store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/index.js', store: 'chat' } ]
+  },
+```
 
-`{ store: 'chat', url: 'http://ccm.inf.h-brs.de:8080/index.js' }`
+Unter der Eigenschaft `url` haben wir die URL zur Serverschnittstelle angegeben, welche die von _ccm_ gesendeten Daten entgegen nimmt und an die serverseitige Datenbank weiterleitet. Unter der Eigenschaft `store` geben wird zudem noch den Namen des Datenspeichers an, den wir in der serverseitigen Datenbank nutzen wollen. Bei einer klassischen relationalen Datenbank wäre dies beispielsweise der Name der Datenbanktabelle.
