@@ -188,7 +188,7 @@ config: {
 },
 ```
 
-Da wir den Datensatz aus einer servierseitigen Datenbank abfragen, stellt diese Operation einen asynchronen Vorgang dar. Aus diesem Grund müssen wir der get-Methode noch einen Callback übergeben, der nach Abschluss der Operation aufgerufen und den ermittelten Datensatz übergeben bekommt:
+Da wir den Datensatz aus einer servierseitigen Datenbank abfragen, handelt es sich bei dem Aufruf der gei-methode um eine asynchrone Operation. Aus diesem Grund müssen wir der get-Methode noch einen Callback übergeben, der nach Abschluss der Operation aufgerufen und den ermittelten Datensatz übergeben bekommt:
 
 ```js
 this.render = function ( callback ) {
