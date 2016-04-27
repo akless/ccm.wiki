@@ -164,7 +164,7 @@ In der render-Methode können wir nun über die Instanzvariable `this.store` auf
 ```js
 this.render = function ( callback ) {
   var element = ccm.helper.element( this );
-  this.store.get(...);                       // Aufruf der get-Methode des ccm-Datenspeichers
+  this.store.get(...);                       // Aufruf der get-Methode des Datenspeichers
   if ( callback ) callback();
 }
 ```
