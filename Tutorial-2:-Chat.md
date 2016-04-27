@@ -145,4 +145,7 @@ ccm.component( {
 } );
 ```
 
-Alle im Komponenten-Objekt unter der Eigenschaft `config` angegebenen Abhängigkeiten werden von _ccm_ bei der Erzeugung einer _ccm_-Instanz automatisch aufgelöst und das Ergebnis wird der Instanz dann über eine Instanzvariable zur Verfügung gestellt. In diesem Fall erhält eine aus unserer Chat-Komponente erzeugte _ccm_-Instanz die Instanzvariable `store`, über die wir auf den Datenspeicher zugreifen können. Durch die Angabe von `{ store: 'chat', url: 'http://ccm.inf.h-brs.de:8080/index.js' }` haben wir festgelegt, das wir einen _ccm_-Datenspeicher der Ebene 3 mit Websocket-Protokoll verwenden wollen.
+Alle im Komponenten-Objekt unter der Eigenschaft `config` angegebenen Abhängigkeiten werden von _ccm_ bei der Erzeugung einer _ccm_-Instanz automatisch aufgelöst und das Ergebnis wird der Instanz dann über eine Instanzvariable zur Verfügung gestellt. In diesem Fall erhält eine aus unserer Chat-Komponente erzeugte _ccm_-Instanz die Instanzvariable `store`, über die wir auf den Datenspeicher zugreifen können.
+
+### Wahl der Datenebene ###
+Durch die Angabe von `{ store: 'chat', url: 'http://ccm.inf.h-brs.de:8080/index.js' }` haben wir festgelegt, das wir einen _ccm_-Datenspeicher der Ebene 3 mit Websocket-Protokoll verwenden wollen.
