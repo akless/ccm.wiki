@@ -132,4 +132,4 @@ ccm.component( {
 ```
 
 ### Nutzung eines _ccm_-Datenspeichers ###
-Um den Webseitenbereich gestalten zu können, benötigt die render-Funktion zunächst den zu visualisierenden Datensatz, dessen Datenstruktur wir uns im ersten Schritt bereits überlegt hatten. Hierzu nehmen wir den _ccm_-Service für die Datenhaltung in Anspruch und Verwenden einen _ccm_-Datenspeicher.
+Um den Webseitenbereich gestalten zu können, benötigt die render-Funktion zunächst den zu visualisierenden Datensatz, dessen Datenstruktur wir uns im ersten Schritt bereits überlegt hatten. Um an den Datensatz zu gelagen verwenden wir einen _ccm_-Datenspeicher, über den wir Datensätze bequem verwalten können. Ein solcher Datenspeicher stellt eine lose gekoppelte Ressource da, zu der unsere Chat-Komponente eine Abhängigkeit hat. Abhängigkeiten werden in der Standardkonfiguration einer Komponente angegeben.
