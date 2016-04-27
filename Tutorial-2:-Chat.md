@@ -156,4 +156,4 @@ Bei der Einbindung des Datenspeichers ist von uns noch die Datenebene festzulege
   },
 ```
 
-Unter der Eigenschaft `url` haben wir die URL zur Serverschnittstelle angegeben, welche die von _ccm_ gesendeten Daten entgegen nimmt und dann an die serverseitige Datenbank weiterleitet. Unter der Eigenschaft `store` geben wird zudem noch den Namen des Datenspeichers an, den wir in der serverseitigen Datenbank nutzen wollen. Bei einer klassischen relationalen Datenbank wäre dies beispielsweise der Name der Datenbanktabelle.
+Unter der Eigenschaft `url` haben wir die URL zur Serverschnittstelle angegeben, welche die von _ccm_ gesendeten Daten entgegen nimmt und dann an die serverseitige Datenbank weiterleitet. Unter der Eigenschaft `store` setzen wir den Namen des Datenspeichers, den wir in der serverseitigen Datenbank nutzen wollen. Bei einer klassischen relationalen Datenbank wäre das beispielsweise der Name der Datenbanktabelle.
