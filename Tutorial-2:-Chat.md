@@ -193,7 +193,7 @@ Da wir den Datensatz aus einer serverseitigen Datenbank abfragen, handelt es sic
 ```js
 this.render = function ( callback ) {
   var element = ccm.helper.element( this );
-  this.store.get( this.key, function ( dataset ) {  // Callback
+  this.store.get( this.key, function ( dataset ) {  // Callback mit ermittelten Datensatz
     ...
     if ( callback ) callback();
   } );
