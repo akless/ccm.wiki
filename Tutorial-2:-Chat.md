@@ -193,7 +193,9 @@ Da wir den Datensatz aus einer serverseitigen Datenbank abfragen, handelt es sic
 ```js
 this.render = function ( callback ) {
   var element = ccm.helper.element( this );
-  this.store.get( this.key, function ( dataset ) {...} );
-  if ( callback ) callback();
+  this.store.get( this.key, function ( dataset ) {
+    ...
+    if ( callback ) callback();
+  } );
 }
 ```
