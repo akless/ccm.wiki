@@ -169,7 +169,7 @@ this.render = function ( callback ) {
 }
 ```
 
-Der get-Methode müssen wir den Schlüssel des Datensatzes übergeben, den wir haben wollen. Da jeder im Datenspeicher enthaltene Datensatz einen eigenen Chat (bzw. dessen Zustand) darstellt, legen wir mit der Wahl des Schlüssels also auch fest, welcher Chat gerendert wird. Anstatt hier also einen festen Wert anzugeben, geben wir lieber die Instanzvariable `this.key` an. Der Schlüssel kann dann beim Einbetten unserer Komponente über die Instanzkonfiguration unter der Eigenschaft `key` angegeben werden. In der Standardkonfiguration der Komponente können noch einen Standardwert hinterlegen.
+Der get-Methode müssen wir den Schlüssel des Datensatzes übergeben, den wir haben wollen. Da jeder im Datenspeicher enthaltene Datensatz einen eigenen Chat (bzw. dessen Zustand) darstellt, legen wir mit der Wahl des Schlüssels also auch fest, welcher Chat gerendert wird. Damit von unserer Komponente nicht immer nur der selbe Chat gerendert werden kann, übergeben wir an die get-Methode statt einem festen Wert die Instanzvariable `this.key`. Dadurch kann der Schlüssel beim Einbetten der Komponente über die Instanzkonfiguration festgelegt werden und ist damit austauschbar.
 
 ```js
 config: {
