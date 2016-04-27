@@ -139,7 +139,7 @@ Um den Webseitenbereich gestalten zu können, benötigt die render-Methode zunä
 ccm.component( {
   name: 'chat',
   config: {
-    store: [ ccm.store, {...} ]
+    store: [ ccm.store ]
   },
   Instance: function () {...}
 } );
