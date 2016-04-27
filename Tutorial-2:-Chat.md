@@ -132,4 +132,4 @@ ccm.component( {
 ```
 
 ### Ermittelung des Datensatzes ###
-Um den Webseitenbereich gestalten zu können, benötigt die render-Funktion zunächst den zu visualisierenden Datensatz.
+Um den Webseitenbereich gestalten zu können, benötigt die render-Funktion zunächst den zu visualisierenden Datensatz, dessen Datenstruktur wir uns anfangs überlegt hatten.
