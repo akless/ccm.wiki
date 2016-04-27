@@ -138,14 +138,14 @@ Um den Webseitenbereich gestalten zu können, benötigt die render-Methode zunä
 /** chat.js */
 ccm.component( {
   name: 'chat',
-  config: {
-    store: [ ccm.store ]
+  config: {                    // Standardkonfiguration
+    store: [ ccm.store ]       // Abhängigkeit zu einem ccm-Datenspeicher
   },
   Instance: function () {...}
 } );
 ```
 
-Alle im Komponenten-Objekt unter der Eigenschaft `config` angegebenen Abhängigkeiten werden von _ccm_ bei der Erzeugung einer _ccm_-Instanz automatisch aufgelöst und das Ergebnis wird der Instanz dann über eine Instanzvariable zur Verfügung gestellt. In diesem Fall erhält eine aus unserer Chat-Komponente erzeugte _ccm_-Instanz die Instanzvariable `store`, über die wir auf den Datenspeicher zugreifen können.
+Alle im Komponenten-Objekt unter der Eigenschaft `config` angegebenen Abhängigkeiten werden von _ccm_ bei der Erzeugung einer _ccm_-Instanz automatisch aufgelöst und die danach in der Standardkonfiguration enthaltenen Eigenschaften Ergebnis wird der Instanz dann über eine Instanzvariable zur Verfügung gestellt. In diesem Fall erhält eine aus unserer Chat-Komponente erzeugte _ccm_-Instanz die Instanzvariable `store`, über die wir auf den Datenspeicher zugreifen können.
 
 ### Konfiguration des Datenspeichers ###
 Bei der Einbindung des Datenspeichers ist von uns noch die Datenebene festzulegen, auf der die Daten dann verwaltet werden. Im Falle unseres Chats sollen die Daten in einer serverseitigen Datenbank liegen, wobei wir über neue Nachrichten vom Server automatisch informiert werden wollen, ohne Nachfragen zu müssen. Deshalb entscheiden wir uns für einen _ccm_-Datenspeicher der Ebene 3 mit Websocket-Protokoll. Hierzu geben wir in dem Feld für die Abhängigkeit ein Objekt an, welches die nötigen Einstellungen für den Datenspeicher enthält:
@@ -164,7 +164,7 @@ In der render-Methode können wir nun über die Instanzvariable `this.store` auf
 ```js
 this.render = function ( callback ) {
   var element = ccm.helper.element( this );
-  this.store.get(...);
+  this.store.get(...);                       // Aufruf der get-Methode
   if ( callback ) callback();
 }
 ```
@@ -174,7 +174,7 @@ Der get-Methode müssen wir den Schlüssel des Datensatzes übergeben, den wir h
 ```js
 this.render = function ( callback ) {
   var element = ccm.helper.element( this );
-  this.store.get( this.key );
+  this.store.get( this.key );                // Angabe des Datensatz-Schlüssels
   if ( callback ) callback();
 }
 ```
@@ -184,7 +184,7 @@ Dadurch kann der Schlüssel beim Einbetten der Komponente über die Instanzkonfi
 ```js
 config: {
   store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/index.js', store: 'chat' } ],
-  key: 'test'
+  key: 'test'  // Standardwert für den Schlüssel des zu visualisierenden Datensatzes
 },
 ```
 
@@ -193,7 +193,7 @@ Da wir den Datensatz aus einer serverseitigen Datenbank abfragen, handelt es sic
 ```js
 this.render = function ( callback ) {
   var element = ccm.helper.element( this );
-  this.store.get( this.key, function ( dataset ) {
+  this.store.get( this.key, function ( dataset ) {  // Callback
     ...
     if ( callback ) callback();
   } );
