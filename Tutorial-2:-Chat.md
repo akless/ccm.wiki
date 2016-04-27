@@ -139,7 +139,7 @@ Um den Webseitenbereich gestalten zu können, benötigt die render-Methode zunä
 ccm.component( {
   name: 'chat',
   config: {
-    store: [ ccm.store, { store: 'chat', url: 'http://ccm.inf.h-brs.de:8080/index.js', db: 'redis' } ]
+    store: [ ccm.store, { store: 'chat', url: 'http://ccm.inf.h-brs.de:8080/index.js' } ]
   },
   Instance: function () {...}
 } );
