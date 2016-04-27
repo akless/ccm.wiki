@@ -132,4 +132,4 @@ ccm.component( {
 ```
 
 ### Nutzung eines _ccm_-Datenspeichers ###
-Um den Webseitenbereich gestalten zu können, benötigt die render-Funktion zunächst den zu visualisierenden Datensatz, dessen Datenstruktur wir uns im ersten Schritt bereits überlegt hatten.
+Um den Webseitenbereich gestalten zu können, benötigt die render-Funktion zunächst den zu visualisierenden Datensatz, dessen Datenstruktur wir uns im ersten Schritt bereits überlegt hatten. Hierzu nehmen wir den _ccm_-Service für die Datenhaltung in Anspruch und Verwenden einen _ccm_-Datenspeicher.
