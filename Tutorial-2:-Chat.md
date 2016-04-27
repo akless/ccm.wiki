@@ -138,7 +138,7 @@ Um den Webseitenbereich gestalten zu können, benötigt die render-Methode zunä
 /** chat.js */
 ccm.component( {
   name: 'chat',
-  config: {                    // Standardkonfiguration für aus dieser Komponente erzeugte ccm-Instanzen
+  config: {                    // Standardkonfiguration für ccm-Instanzen
     store: [ ccm.store ]       // Abhängigkeit zu einem ccm-Datenspeicher
   },
   Instance: function () {...}
