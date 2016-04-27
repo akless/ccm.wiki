@@ -132,20 +132,20 @@ ccm.component( {
 ```
 
 ### Einbindung eines Datenspeichers ###
-Um den Webseitenbereich gestalten zu können, benötigt die render-Methode zunächst den zu visualisierenden Datensatz, dessen Datenstruktur wir uns im ersten Schritt bereits überlegt haben. Um an den Datensatz zu gelagen verwenden wir einen _ccm_-Datenspeicher, über den wir Datensätze bequem verwalten können. Ein solcher Datenspeicher stellt eine lose gekoppelte Ressource dar, zu der unsere Chat-Komponente eine Abhängigkeit hat. Abhängigkeiten sind in _ccm_ grundsätzlich austauschbar und werden innerhalb einer Instanzkonfiguration in Form von Aktionsdaten angegeben. Im Komponenten-Objekt kann unter der Eigenschaft `config` für aus ihr erzeugte _ccm_-Instanzen eine Standardkonfiguration hinterlegt werden. Dort geben wir nun die Abhängigkeit zum von uns benötigten Datenspeicher wie folgt an:
+Um den Webseitenbereich gestalten zu können, benötigt die render-Methode zunächst den zu visualisierenden Datensatz, dessen Datenstruktur wir uns im ersten Schritt bereits überlegt haben. Um an den Datensatz zu gelagen verwenden wir einen _ccm_-Datenspeicher, über den wir Datensätze bequem verwalten können. Ein solcher Datenspeicher stellt eine lose gekoppelte Ressource dar, zu der unsere Chat-Komponente eine Abhängigkeit hat. Abhängigkeiten sind in _ccm_ grundsätzlich austauschbar und werden innerhalb einer Instanzkonfiguration in Form von Aktionsdaten angegeben. Im Komponenten-Objekt kann unter der Eigenschaft `config` für aus ihr erzeugte _ccm_-Instanzen eine Standardkonfiguration hinterlegt werden. In dem darin enthaltenen Objekt geben wir nun unter der Eigenschaft `store` die Abhängigkeit zu dem von uns benötigten Datenspeicher wie folgt an:
 
 ```js
 /** chat.js */
 ccm.component( {
   name: 'chat',
   config: {                    // Standardkonfiguration für ccm-Instanzen
-    store: [ ccm.store ]       // Abhängigkeit zu einem ccm-Datenspeicher
+    store: [ ccm.store ]       // Abhängigkeit zum ccm-Datenspeicher
   },
   Instance: function () {...}
 } );
 ```
 
-Alle im Komponenten-Objekt unter der Eigenschaft `config` angegebenen Abhängigkeiten werden von _ccm_ bei der Erzeugung einer _ccm_-Instanz automatisch aufgelöst und die danach in der Standardkonfiguration enthaltenen Eigenschaften Ergebnis wird der Instanz dann über eine Instanzvariable zur Verfügung gestellt. In diesem Fall erhält eine aus unserer Chat-Komponente erzeugte _ccm_-Instanz die Instanzvariable `store`, über die wir auf den Datenspeicher zugreifen können.
+Alle in der Standardkonfiguration angegebenen Eigenschaften `config` angegebenen Abhängigkeiten werden von _ccm_ bei der Erzeugung einer _ccm_-Instanz automatisch aufgelöst und die danach in der Standardkonfiguration enthaltenen Eigenschaften Ergebnis wird der Instanz dann über eine Instanzvariable zur Verfügung gestellt. In diesem Fall erhält eine aus unserer Chat-Komponente erzeugte _ccm_-Instanz die Instanzvariable `store`, über die wir auf den Datenspeicher zugreifen können.
 
 ### Konfiguration des Datenspeichers ###
 Bei der Einbindung des Datenspeichers ist von uns noch die Datenebene festzulegen, auf der die Daten dann verwaltet werden. Im Falle unseres Chats sollen die Daten in einer serverseitigen Datenbank liegen, wobei wir über neue Nachrichten vom Server automatisch informiert werden wollen, ohne Nachfragen zu müssen. Deshalb entscheiden wir uns für einen _ccm_-Datenspeicher der Ebene 3 mit Websocket-Protokoll. Hierzu geben wir in dem Feld für die Abhängigkeit ein Objekt an, welches die nötigen Einstellungen für den Datenspeicher enthält:
