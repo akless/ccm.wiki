@@ -131,5 +131,5 @@ ccm.component( {
 } );
 ```
 
-### Ermittelung des Datensatzes ###
-Um den Webseitenbereich gestalten zu können, benötigt die render-Funktion zunächst den zu visualisierenden Datensatz, dessen zugrunde liegende Datenstruktur wir uns anfangs überlegt hatten.
+### Nutzung eines _ccm_-Datenspeichers ###
+Um den Webseitenbereich gestalten zu können, benötigt die render-Funktion zunächst den zu visualisierenden Datensatz, dessen Struktur wir uns bereits anfangs überlegt hatten.
