@@ -169,7 +169,7 @@ this.render = function ( callback ) {
 }
 ```
 
-Der get-Methode müssen wir nun noch den Schlüssel des Datensatzes übergeben, den wir abfragen wollen. Da jeder Datensatz im Datenspeicher den Zustand eines eigenen Chats darstellt, legen wir mit dem Schlüssel also fest, welche Chat gerendert wird. Am Beispiel unseres zu Beginn angegebenen Datensatzen wäre jetzt der Schlüssel `test` anzugeben.
+Der get-Methode müssen wir den Schlüssel des Datensatzes übergeben, den wir abfragen wollen. Da jeder Datensatz im Datenspeicher den Zustand eines eigenen Chats darstellt, legen wir mit dem Schlüssel also fest, welche Chat gerendert wird. Am Beispiel unseres zu Beginn angegebenen Datensatzen wäre jetzt der Schlüssel `test` anzugeben.
 
 ```js
 config: {
