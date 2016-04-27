@@ -131,5 +131,5 @@ ccm.component( {
 } );
 ```
 
-### Ermitteln des Datensatzes ###
-Als erstes müssen wir den zu visualisierenden Datensatz ermitteln.
+### Ermittelung des Datensatzes ###
+Um den Webseitenbereich gestalten zu können, benötigt die render-Funktion zunächst den zu visualisierenden Datensatz.
