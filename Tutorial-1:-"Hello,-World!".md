@@ -23,7 +23,7 @@ ccm.component( {
 Eine nicht zu unterschätzende Herausforderung ist es hier einen möglichst kurzen einprägsamen Namen zu wählen, der noch nicht bereits für eine andere Komponente vergeben wurde.
 
 ### Bauplan für _ccm_-Instanzen
-Damit eine Komponente innerhalb einer Webseite auch mehrfach konfliktfrei eingebettet werden kann, besitzt jede Komponente eine Klasse, aus der voneinander unabhängige Instanzen erzeugt werden können. Bei der Einbettung in eine Webseite wird aus der Komponente dann automatisch eine solche _ccm_-Instanz erzeugt, die dann den ihr zugewiesenen Webseitenbereich unabhängig von anderen _ccm_-Instanzen der selben Komponente gestaltet. Diese Klasse, die uns nun im Folgenden  sozusagen als Bauplan für _ccm_-Instanzen dient, wird im Komponenten-Objekt unter der Eigenschaft `Instance` in Form einer Funktion angegeben:
+Damit eine Komponente innerhalb einer Webseite auch mehrfach konfliktfrei eingebettet werden kann, besitzt jede Komponente eine Klasse, aus der voneinander unabhängige Instanzen erzeugt werden können. Bei der Einbettung in eine Webseite wird aus der Komponente dann automatisch eine solche _ccm_-Instanz erzeugt, die dann den ihr zugewiesenen Webseitenbereich unabhängig von anderen _ccm_-Instanzen gestaltet. Diese Klasse, die uns nun im Folgenden  sozusagen als Bauplan für _ccm_-Instanzen dient, wird im Komponenten-Objekt unter der Eigenschaft `Instance` in Form einer Funktion angegeben:
 
 ```js
 /** blank.js */
