@@ -200,5 +200,31 @@ this.render = function ( callback ) {
 }
 ```
 
+### self-Variable anlegen ###
+Allerdings ist nun zu beachten, das innerhalb des Callbacks das Schlüsselwort `this` jetzt nicht mehr auf die _ccm_-Instanz, sondern auf das globale Objekt `window` verweist. Um diese dennoch verfügbar zu haben ist es in JavaScript üblich eine private Instanzvariable _self_ zu deklarieren, die mit `this` initialisiert wird. Über diese Variable können wir dann auch innerhalb von inneren Funktionen weiterhin auf die _ccm_-Instanz und deren Eigenschaften zugreifen. Damit uns beim Umgang mit `this` und `self` kein Fehler unterläuft, verwenden wir nun einheitlich überall `self`:
+
+```js
+Instance: function () {
+  var self = this;  // Hilfsvariable für einheitlichen Zugriff auf die _ccm_-Instanz
+  this.render = function ( callback ) {
+    var element = ccm.helper.element( this );
+    if ( callback ) callback();
+  }
+}
+```
+
 ### Prüfung des Datensatzes ###
-...
+Im Falle das der Datensatz noch nicht existiert, müssen wir einen Neuen durch den Aufruf von `self.store.set` anlegen.
+
+```js
+this.render = function ( callback ) {
+  var element = ccm.helper.element( this );
+  this.store.get( this.key, function ( dataset ) {
+    if ( dataset === null ) self.store.set( { key: self.key, messages: [] }, proceed ); else proceed( dataset );
+    function proceed( dataset ) {
+      self.key = dataset.key;
+      if ( callback ) callback();
+    }
+  } );
+}
+```
