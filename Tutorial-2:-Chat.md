@@ -216,7 +216,7 @@ Instance: function () {
 }
 ```
 
-### Prüfung des Datensatzes ###
+### Anlegen eines neuen Chats ###
 Im Falle das der Datensatz noch nicht existiert, müssen wir einen neuen Datensatz mit einem leeren Feld für die bisher im Chat gesendeten Nachrichten anlegen, um einen neuen leeren Chat zu erhalten. Zum Anlegen eines neuen Datensatzes verwenden wir die set-Methode des Datenspeichers. Da wir nur unter der Bedingung, dass der Datensatz nicht existiert, eine asynchrone Operation (das Anlegen des Datensatzes) ausführen, kommt dabei auch das "Asynchron Selection"-Pattern zum Einsatz:
 
 ```js
@@ -231,3 +231,4 @@ self.store.get( self.key, function ( dataset ) {
   }
 } );
 ```
+
