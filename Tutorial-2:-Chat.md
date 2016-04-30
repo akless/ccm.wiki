@@ -6,7 +6,7 @@ Eine _ccm_-Komponente visualisiert in der Regel eine Datenstruktur, die als erst
 ```js
 /** dataset.json */
 {
-  "key": "test",
+  "key": "myfirstchat",
   "messages": [
     {
       "text": "Hello, World!",
