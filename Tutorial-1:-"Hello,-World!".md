@@ -55,7 +55,7 @@ this.render = function ( callback ) {
 }
 ```
 
-Über den Callback haben die Nutzer einer Komponente dann die Möglichkeit festzulegen, was nach abgeschlossener Einbettung passieren bzw. ausgeführt werden soll.
+Über den Callback haben die Nutzer einer Komponente dann die Möglichkeit festzulegen, was nach abgeschlossener Einbettung passieren bzw. ausgeführt werden soll. Ein Komponentenentwickler hat darauf zu achten, dass der Callback erst aufgerufen wird, wenn alle Inhalte im Webseitenbereich fertig dargestellt sind.
 
 ### Ausgabe von "Hello, World!"
 Die erste Anweisung innerhalb der render-Methode ist typischerweise der Aufruf der Hilfsfunktion `ccm.helper.element`:
