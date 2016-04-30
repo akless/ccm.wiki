@@ -221,9 +221,10 @@ Im Falle das der Datensatz noch nicht existiert, müssen wir einen neuen Datensa
 
 ```js
 self.store.get( self.key, function ( dataset ) {
-  if ( dataset === null ) self.store.set( { key: self.key, messages: [] }, proceed );
-  else proceed( dataset );
-
+  if ( dataset === null )
+    self.store.set( { key: self.key, messages: [] }, proceed );
+  else
+    proceed( dataset );
   function proceed( dataset ) {
     if ( callback ) callback();
   }
