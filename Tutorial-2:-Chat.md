@@ -205,10 +205,13 @@ Allerdings ist nun zu beachten, das innerhalb des Callbacks das Schlüsselwort `
 
 ```js
 Instance: function () {
-  var self = this;       // Hilfsvariable für einheitlichen Zugriff auf die ccm-Instanz
-  this.render = function ( callback ) {
-    var element = ccm.helper.element( this );
-    if ( callback ) callback();
+  var self = this;  // Hilfsvariable für einheitlichen Zugriff auf die ccm-Instanz
+  self.render = function ( callback ) {
+    var element = ccm.helper.element( self );
+    self.store.get( self.key, function ( dataset ) {  // Callback mit ermittelten Datensatz
+      ...
+      if ( callback ) callback();
+    } );
   }
 }
 ```
