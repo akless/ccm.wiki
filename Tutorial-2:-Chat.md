@@ -226,6 +226,7 @@ self.store.get( self.key, function ( dataset ) {
   else
     proceed( dataset );
   function proceed( dataset ) {
+    ...
     if ( callback ) callback();
   }
 } );
