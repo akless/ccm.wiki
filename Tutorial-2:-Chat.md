@@ -1,7 +1,7 @@
 In diesem Tutorial wird eine Chat-Komponente entwickelt. Dabei wird gezeigt wie in _ccm_ mit HTML-Templates, _ccm_-Datenspeichern, CSS und mit Echtzeitkommunikation gearbeitet wird.
 
 ## Teil 1: Daten- und HTML-Struktur ##
-Im ersten Teil werden neben einleitenden Überlegungen und HTML-Templates vorbereitet.
+Im ersten Teil werden einleitenden Überlegungen angestellt und HTML-Templates vorbereitet.
 
 ### Festlegung der Datenstruktur ###
 Eine _ccm_-Komponente visualisiert in der Regel eine Datenstruktur, die als erstes zu überlegen ist. Gemeint ist hier die Datenstruktur eines Datensatzes, der den aktuellen Zustand eines konkreten Chats beschreibt. Der Datensatz zu einem Chat könnte beispielsweise so aussehen:
