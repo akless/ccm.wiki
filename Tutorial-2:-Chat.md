@@ -208,7 +208,7 @@ Instance: function () {
   var self = this;  // Hilfsvariable für einheitlichen Zugriff auf die ccm-Instanz
   self.render = function ( callback ) {
     var element = ccm.helper.element( self );
-    self.store.get( self.key, function ( dataset ) {  // Callback mit ermittelten Datensatz
+    self.store.get( self.key, function ( dataset ) {
       ...
       if ( callback ) callback();
     } );
@@ -220,14 +220,10 @@ Instance: function () {
 Im Falle das der Datensatz noch nicht existiert, müssen wir einen Neuen durch den Aufruf von `self.store.set` anlegen.
 
 ```js
-this.render = function ( callback ) {
-  var element = ccm.helper.element( this );
-  this.store.get( this.key, function ( dataset ) {
-    if ( dataset === null ) self.store.set( { key: self.key, messages: [] }, proceed ); else proceed( dataset );
-    function proceed( dataset ) {
-      self.key = dataset.key;
-      if ( callback ) callback();
-    }
-  } );
-}
+self.store.get( self.key, function ( dataset ) {
+  if ( dataset === null ) self.store.set( { key: self.key, messages: [] }, proceed ); else proceed( dataset );
+  function proceed( dataset ) {
+    if ( callback ) callback();
+  }
+} );
 ```
