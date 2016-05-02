@@ -11,4 +11,4 @@ Zu jedem Teil gibt es auch einen Screencast. (...TODO...)
 
 ***
 
-[← Zurück zu Tutorial 1](Tutorial-1%3A-"Hello, World!") &nbsp;**|**&nbsp; [Weiter im Chat-Tutorial →](Tutorial-2%3A-Chat %231)
+[← Zurück zu Tutorial 1](Tutorial-1%3A-"Hello, World!") &nbsp;**|**&nbsp; [Weiter mit Tutorial 2 →](Tutorial-2%3A-Chat %231)
