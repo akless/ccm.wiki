@@ -16,6 +16,8 @@ ccm.component( {
 } );
 ```
 
+Über die dadurch eingeführte Instanzvariable `html` können wir 
+
 ## Teil 4: Echtzeitkommunikation ##
 
 ### ... ###
