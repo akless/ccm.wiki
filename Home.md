@@ -4,4 +4,4 @@ Das Wiki befindet sich noch im Aufbau.
 
 Wer noch nie von _ccm_ gehört hat, kann sich auf der [Einstiegsseite "Was ist ccm?"](Einstieg%3A-Was-ist-ccm%3F) über die grundlegendsten Fragen rund um _ccm_ informieren.
 
-Für den ersten Einstieg in die Komponentenentwicklung gibt es einführende Tutorials, in denen die wichtigsten Grundlagen erklärt werden.
+Für den ersten Einstieg in die Komponentenentwicklung gibt es einführende Tutorials, in denen die wichtigsten Grundlagen vermittelt werden.
