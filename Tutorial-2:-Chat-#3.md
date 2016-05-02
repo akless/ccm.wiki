@@ -24,6 +24,7 @@ Innerhalb der Funktion `proceed` k√∂nnen wir nun als erstes die Grundstruktur f√
 ```js
 proceed( dataset ) {
   element.html( ccm.helper.html( self.html.get( 'main' ) ) );
+  if ( callback ) callback();
 }
 ```
 
