@@ -1,7 +1,7 @@
 ## Teil 2: Grundgerüst und Datenspeicher ##
 
 ### Grundgerüst der Komponente ###
-Wir starten mit dem aus dem ersten Tutorial bereits bekannten Grundgerüst:
+In diesem Teil beginnen wir nun mit der Entwicklung der eigentlichen Chat-Komponente `chat.js`. Wir starten mit dem aus dem ersten Tutorial bereits bekannten Grundgerüst:
 
 ```js
 /** chat.js */
