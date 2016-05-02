@@ -16,7 +16,7 @@ ccm.component( {
 } );
 ```
 
-Durch die Eigenschaft `local` erhalten wir einen _ccm_-Datenspeicher der Ebene 1, der initial die in der JSON-Datei angegebenen Datensätzen enthält. Sollte die `templates.json` nicht im selben Ordner liegen, ist der Pfad entsprechend zu ergänzen. Eine _ccm_-Instanz unserer Komponente erhält nun bei ihrer Erzeugung automatisch eine Instanzvariable `html`, über die wir auf den Datenspeicher und somit auch auf dessen get-Methode zugreifen können, um an ein Template zu gelangen.
+Durch die Eigenschaft `local` erhalten wir einen _ccm_-Datenspeicher der Ebene 1, der initial die in der JSON-Datei angegebenen Datensätzen enthält. Sollte die `templates.json` nicht im selben Ordner liegen, ist der Pfad entsprechend zu ergänzen. Eine _ccm_-Instanz unserer Komponente erhält nun bei ihrer Erzeugung automatisch eine Instanzvariable `html`, über die wir auf den Datenspeicher, der die von uns benötigten HTML-Templates enthät, zuzugreifen.
 
 ### Grundstruktur des Webseitenbereichs ###
 ...
