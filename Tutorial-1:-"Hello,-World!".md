@@ -85,8 +85,7 @@ this.render = function ( callback ) {
 }
 ```
 
-### Ergebnis im Browser ###
-
+### Ergebnis im Browser
 Durch die Erstellung einer kleinen HTML-Datei, die wir anschließend in einem Browser öffnen, können wir uns das Ergebnis nun anschauen:
 
 ```html
