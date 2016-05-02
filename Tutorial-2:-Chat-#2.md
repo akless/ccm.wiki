@@ -121,13 +121,3 @@ self.store.get( self.key, function ( dataset ) {
 ```
 
 Innerhalb der Funktion `proceed` haben wir in der lokalen Variable `dataset` nun in jedem Fall einen gültigen Datensatz entsprechend der von uns anfangs überlegten Datenstruktur für einen Chats. Mit diesen Informationen können wir nun den Webseitenbereich unserer Komponente gestalten.
-
-## Teil 3: Gestaltung des Webseitenbereichs ##
-
-### Rendern der Nachrichten ###
-Nun haben wir in jedem Fall einen Datensatz den wir auswerten und unseren Webseitenbereich entsprechend gestalten können. Als erstes rendern wir hierzu alle bisher im Chat gesendeten Nachrichten, indem wir im Datensatz über das Feld `messages` iterieren und ...
-
-## Teil 4: Echtzeitkommunikation ##
-
-### ... ###
-...
