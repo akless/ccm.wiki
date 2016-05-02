@@ -120,6 +120,8 @@ self.store.get( self.key, function ( dataset ) {
 } );
 ```
 
+Innerhalb der Funktion `proceed` haben wir in der lokalen Variable `dataset` nun in jedem Fall einen gültigen Datensatz entsprechend der von uns anfangs überlegten Datenstruktur, den wir nun visualisieren können.
+
 ## Teil 3: Gestaltung des Webseitenbereichs ##
 
 ### Rendern der Nachrichten ###
