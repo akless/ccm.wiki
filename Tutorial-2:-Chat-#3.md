@@ -1,7 +1,7 @@
 ## Teil 3: Gestaltung des Webseitenbereichs ##
 
 ### Einbindung der HTML-Templates ###
-Um den Webseitenbereich gestalten zu können, benötigen wir unsere vorbereiteten HTML-Templates. Hierzu binden wir einen weiteren _ccm_-Datenspeicher der Ebene 1 ein, den wir mit den in der _templates.json_ enthaltenen Datensätzen initialisieren:
+Um den Webseitenbereich gestalten zu können, benötigen wir die vorbereiteten HTML-Templates. Hierzu binden wir einen weiteren _ccm_-Datenspeicher der Ebene 1 ein, den wir mit den in der _templates.json_ enthaltenen Datensätzen initialisieren:
 
 ```js
 config: {
