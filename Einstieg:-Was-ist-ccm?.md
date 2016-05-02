@@ -1,12 +1,12 @@
 Hier gibt es in aller Kürze die Antworten auf die grundlegensten Fragen.
 
-### Was bedeutet _ccm_? ###
+### Was bedeutet _ccm_?
 _ccm_ steht für **c**lientside **c**omponent **m**odel, übersetzt also clientseitiges Komponentenmodell.
 
-### Woher stammt _ccm_? ###
+### Woher stammt _ccm_?
 Die Konzeption und Umsetzung des Komponentenmodells erfolgte erstmals im Jahr 2015 in der Master-Thesis "Eingebettetes kollaboratives E-Learning" von André Kless an der Hochschule Bonn-Rhein-Sieg im Studiengang "Master Informatik". Seitdem wird _ccm_ von ihm als wissenschaftlicher Mitarbeiter im Rahmen des Forschungsprojektes "Work&Study" an der Hochschule kontinuierlich weiterentwickelt.
 
-### Was bringt _ccm_? ###
+### Was bringt _ccm_?
 _ccm_ ermöglicht es in beliebige Webseiten per JavaScript _ccm_-Komponenten _on-demand_ und _cross-domain_ einzubetten. On-demand bedeutet, dass Komponenten nicht nur beim Neuladen einer Webseite, sondern jederzeit im Nachhinein noch asynchron eingebunden werden können. Cross-domain bedeutet, dass Komponenten auch von Servern anderer Domänen einbindbar sind.
 
 ### Was bringt eine _ccm_-Komponente?
@@ -15,7 +15,7 @@ Die als _ccm_-Komponente umsetzbaren Möglichkeiten reichen von einfachen stati
 ### Unterschied zu iFrames?
 Layout und Design der eingebetten Inhalte können von der Webseite, anders als bei iFrames (`<iframe>`-Tags), selbst festgelegt oder angepasst werden. Dadurch kann trotz der Einbindung externer Inhalte ein konsistentes Layout der Webseite erzielt werden und die durch die Komponente eingebetteten Inhalte sind an ein bestehendes (insbesondere auch responsives) Corporate Design anpassbar. Zudem kennt eine Komponente zur Laufzeit die Höhe und Breite ihres Webseitenbereichs und kann ihre Inhalte so dem verfügbaren Platz dynamisch anpassen.
 
-### Weitere Vorteile? ###
+### Weitere Vorteile?
 
 **Modularität**:
 Der komponentenorientierte Ansatz erlaubt es Komponenten andere Komponenten wiederzuverwenden, also deren Komposition. Dadurch implementiert eine Komponente selbst immer nur das, was nicht durch Komposition bereits abgedeckt werden kann. Eine einzelne lose gekoppelte Komponente verfügt dadurch über eine sehr geringe Komplexität, die von einem einzelnen Entwickler ideal bewältigt werden kann. Bei einer Komponente handelt es sich stets um eine einzelne kleine JavaScript-Datei (unter 100KB, weniger als 1000 Zeilen).
@@ -26,10 +26,10 @@ Der komponentenorientierte Ansatz erlaubt es Komponenten andere Komponenten wied
 **Einbettbarkeit**:
 Bei der Einbettbarkeit ist auch die Mischung aus on-demand und cross-domain noch einmal hervorzuheben. Ein Internetnutzer kann sich auf einer beliebigen Webseite befinden und dort jederzeit _ccm_-Komponenten nachträglich integrieren. Um an benötigte Inhalte zu gelangen, muss somit nicht mehr eine bestimmte Webseite oder Plattform betreten werden.
 
-### Welche Voraussetzungen? ###
+### Welche Voraussetzungen?
 Um _ccm_ zu verwenden, wird lediglich ein moderner Webbrowser in einer aktuellen Version mit Internetzugang und aktiviertem JavaScript benötigt.
 
-### Welche Lizenzbedingungen? ###
+### Welche Lizenzbedingungen?
 Komponenten können generell von deren Entwicklern unter beliebige Lizenzen gestellt werden. Die _ccm_-Laufzeitumgebung (`ccm.js`, ~20KB) darf nicht verändert, aber frei verwendet werden. Sie steht unter einer leicht abgewandelten MIT-Lizenz, die lediglich deren Modifikation untersagt, um für einheitliche Schnittstellen zu sorgen.
 
 ***
