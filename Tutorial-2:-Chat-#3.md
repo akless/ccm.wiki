@@ -27,7 +27,7 @@ proceed( dataset ) {
 }
 ```
 
-Mit `element.html(...)` legen wir den Inhalt unseres Webseitenbereichs neu fest. Durch den Aufruf von `self.html.get( 'main' )` erhalten wir den Datensatz, der unser main-Template enthält. Um das Template von JSON nach HTML zu überführen, gibt es die Hilfsfunktion `ccm.helper.html`, die das Template dann als jQuery-Element zurückgibt. Die von dem jQuery-Element repräsentierte HTML-Struktur wird dann druch die Übergabe an `element.html(...)` im DOM eingefügt.
+Durch den Aufruf von `self.html.get( 'main' )` erhalten wir den Datensatz, der unser main-Template enthält. Um aus der in einem Template enthaltenen JSON wieder HTML zu machen, wird sie der Hilfsfunktion `ccm.helper.html` übergeben. Der Rückgabewert ist dann ein jQuery-Element, dessen repräsentierte DOM-Struktur anschließend durch die Übergabe an `element.html(...)` als neuer Inhalt für unseren Webseitenbreich festgelegt wird.
 
 ## Teil 4: Echtzeitkommunikation ##
 
