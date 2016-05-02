@@ -27,7 +27,7 @@ proceed( dataset ) {
 }
 ```
 
-Durch den Aufruf von `self.html.get( 'main' )` erhalten wir unser main-Template. Um aus dem in einem Template enthaltenen JSON-Format wieder HTML zu machen, wird das Template der Hilfsfunktion `ccm.helper.html` übergeben. Der Rückgabewert ist dann ein jQuery-Element, dessen repräsentierte DOM-Struktur anschließend durch die Übergabe an `element.html` als neuer Inhalt für unseren Webseitenbreich festgelegt wird. Im Frontend erhalten wir dadurch für unseren Webseitenbereich die folgende HTML-Struktur:
+Durch den Aufruf von `self.html.get( 'main' )` erhalten wir unser main-Template. Um aus dem in einem Template enthaltenen JSON-Format wieder HTML zu machen, wird das Template der Hilfsfunktion `ccm.helper.html` übergeben. Der Rückgabewert ist dann ein jQuery-Element, dessen repräsentierte DOM-Struktur anschließend durch die Übergabe an `element.html()` als neuer Inhalt für unseren Webseitenbreich festgelegt wird. Im Frontend erhalten wir dadurch für unseren Webseitenbereich die folgende HTML-Struktur:
 
 ```html
 <div id="ccm-chat-1" class="ccm ccm-chat">
