@@ -120,3 +120,7 @@ self.store.get( self.key, function ( dataset ) {
 ```
 
 Innerhalb der Funktion `proceed` haben wir nun in der lokalen Variable `dataset` in jedem Fall einen gültigen Datensatz entsprechend der von uns anfangs überlegten Datenstruktur für einen Chat. Damit ist alles bereit, um den Webseitenbereich unserer Komponente gestalten zu können.
+
+***
+
+[← Zurück zu Teil 1: Daten- und HTML-Struktur](Tutorial-2%3A-Chat %231) &nbsp;**|**&nbsp; [Weiter zu Teil 3: Gestaltung des Webseitenbereichs →](Tutorial-2%3A-Chat %233)
