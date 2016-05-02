@@ -119,4 +119,4 @@ self.store.get( self.key, function ( dataset ) {
 } );
 ```
 
-Innerhalb der Funktion `proceed` haben wir nun in der lokalen Variable `dataset` in jedem Fall einen gültigen Datensatz entsprechend der von uns anfangs überlegten Datenstruktur für einen Chats. Mit diesen Informationen können wir nun den Webseitenbereich unserer Komponente gestalten.
+Innerhalb der Funktion `proceed` haben wir nun in der lokalen Variable `dataset` in jedem Fall einen gültigen Datensatz entsprechend der von uns anfangs überlegten Datenstruktur für einen Chat. Mit diesen Informationen können wir jetzt den Webseitenbereich unserer Komponente gestalten.
