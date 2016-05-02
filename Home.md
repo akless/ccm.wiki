@@ -11,4 +11,4 @@ Für den ersten Einstieg in die Komponentenentwicklung gibt es einführende Tuto
 
 ***
 
-Weiter zu [Einstiegsseite "Was ist ccm?"](Einstieg%3A-Was-ist-ccm%3F) →
+[Weiter zur Einstiegsseite "Was ist ccm?" →](Einstieg%3A-Was-ist-ccm%3F)
