@@ -11,4 +11,4 @@ Zu jedem Teil gibt es auch einen Screencast. (...TODO...)
 
 ***
 
-[← Zurück zu Tutorial 1: "Hello, World!"](Tutorial-1%3A-"Hello, World!") &nbsp;**|**&nbsp; [Weiter zu Tutorial 2: Chat - Teil 1 →](Tutorial-2%3A-Chat)
+[← Zurück zu Tutorial 1: "Hello, World!"](Tutorial-1%3A-"Hello, World!") &nbsp;**|**&nbsp; [Weiter zu Teil 1: Daten- und HTML-Struktur →](Tutorial-2%3A-Chat%231)
