@@ -99,3 +99,7 @@ Durch die Erstellung einer kleinen HTML-Datei, die wir anschließend in einem Br
 </script>
 ```
 Voraussetzung ist, dass die `blank.html`, `blank.js` und auch die _ccm_-Laufzeitumgebung `ccm.js` im selben Ordner liegen. Sonst sind entsprechende Pfadangaben zu ergänzen. Da wir in diesem Beispiel der Komponente bei der Einbettung keinen Webseitenbereich zuweisen, wird per default der Inhalt der gesamten Webseite, also der Inhalt des `body`-Tags, gestaltet.
+
+***
+
+[← Zurück zur Einstiegsseite "Was ist ccm?"](Einstieg%3A-Was-ist-ccm%3F) &nbsp;**|**&nbsp; [Weiter zu Tutorial 2: Chat →](Tutorial-2%3A-Chat)
