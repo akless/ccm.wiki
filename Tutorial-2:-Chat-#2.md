@@ -76,13 +76,13 @@ config: {
 },
 ```
 
-Da wir den Datensatz aus einer serverseitigen Datenbank abfragen, handelt es sich bei dem Aufruf der get-Methode um eine asynchrone Operation. Aus diesem Grund erhalten wir den angeforderten Datensatz nicht als Rückgabewert der Methodenaufrufs. Stattdessen müssen wir der get-Methode einen Callback übergeben, der nach Abschluss der Operation aufgerufen und den ermittelten Datensatz übergeben bekommt. Hierzu geben wir eine anonyme Funktion an:
+Da wir den Datensatz aus einer serverseitigen Datenbank abfragen, handelt es sich bei dem Aufruf der get-Methode um eine asynchrone Operation. Aus diesem Grund erhalten wir den angeforderten Datensatz nicht als Rückgabewert der Methodenaufrufs. Stattdessen müssen wir der get-Methode einen Callback übergeben, der nach Abschluss der Operation aufgerufen und den ermittelten Datensatz übergeben bekommt:
 
 ```js
 this.render = function ( callback ) {
   var element = ccm.helper.element( this );
-  this.store.get( this.key, function ( dataset ) {  // Callback mit ermittelten Datensatz
-    ...
+  this.store.get( this.key, function ( dataset ) {  // Angabe einer anonymen Funktion als Callback,
+    ...                                             // welche den ermittelten Datensatz übergeben bekommt.
     if ( callback ) callback();
   } );
 }
