@@ -31,3 +31,7 @@ Um _ccm_ zu verwenden, wird lediglich ein moderner Webbrowser in einer aktuellen
 
 ### Welche Lizenzbedingungen? ###
 Komponenten können generell von deren Entwicklern unter beliebige Lizenzen gestellt werden. Die _ccm_-Laufzeitumgebung (`ccm.js`, ~20KB) darf nicht verändert, aber frei verwendet werden. Sie steht unter einer leicht abgewandelten MIT-Lizenz, die lediglich deren Modifikation untersagt, um für einheitliche Schnittstellen zu sorgen.
+
+***
+
+[← Zurück zur Startseite](Home) | (Tutorial-1%3A-"Hello, World!"%3F) [Weiter zu Tutorial 1: "Hello, World!" →](Tutorial-1%3A-"Hello, World!"%3F)
