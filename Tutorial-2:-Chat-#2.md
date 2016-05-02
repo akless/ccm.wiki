@@ -81,9 +81,9 @@ Da wir den Datensatz aus einer serverseitigen Datenbank abfragen, handelt es sic
 ```js
 this.render = function ( callback ) {
   var element = ccm.helper.element( this );
-  this.store.get( this.key, function ( dataset ) {  // Angabe einer anonymen Funktion als Callback,
-    ...                                             // welche den ermittelten Datensatz übergeben bekommt.
-    if ( callback ) callback();
+  this.store.get( this.key, function ( dataset ) {  // Angabe einer anonymen Funktion,
+    ...                                             // die den angeforderten Datensatz
+    if ( callback ) callback();                     // als Parameter übergeben bekommt.
   } );
 }
 ```
