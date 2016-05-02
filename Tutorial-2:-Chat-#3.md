@@ -10,7 +10,7 @@ ccm.component( {
   config: {
     store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/sandbox.js', store: 'chat' } ],
     key:   'test'
-    html:  [ ccm.store, 'templates.json' ]  // Einbindung der vorebereiteten HTML-Templates
+    html:  [ ccm.store, 'templates.json' ]  // Einbindung der HTML-Templates
   },
   Instance: function () {...}
 } );
