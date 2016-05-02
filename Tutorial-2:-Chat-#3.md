@@ -16,7 +16,10 @@ ccm.component( {
 } );
 ```
 
-Durch die Eigenschaft `local` erhalten wir einen _ccm_-Datenspeicher der Ebene 1, der mit den in der JSON-Datei angegebenen Datensätzen vorbelegt wird. Sollte die `templates.json` nicht im selben Ordner liegen, ist der Pfad entsprechend zu ergänzen. Eine _ccm_-Instanz unserer Chat-Komponente erhält nun bei ihrer Erzeugung automatisch eine Instanzvariable `html`, über die wir auf den Datenspeicher zugreifen können.
+Durch die Eigenschaft `local` erhalten wir einen _ccm_-Datenspeicher der Ebene 1, der initial die in der JSON-Datei angegebenen Datensätzen enthält. Sollte die `templates.json` nicht im selben Ordner liegen, ist der Pfad entsprechend zu ergänzen. Eine _ccm_-Instanz unserer Chat-Komponente erhält nun bei ihrer Erzeugung automatisch eine Instanzvariable `html`, über die wir auf den Datenspeicher zugreifen können.
+
+### Grundstruktur des Webseitenbereichs ###
+...
 
 ## Teil 4: Echtzeitkommunikation ##
 
