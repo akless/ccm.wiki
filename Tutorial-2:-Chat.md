@@ -11,4 +11,4 @@ Zu jedem Teil gibt es auch einen Screencasts. (...TODO...)
 
 ***
 
-[Weiter zu Teil 1](Tutorial-2%3A-Chat-%231)
+[Weiter zu Teil 1 -->](Tutorial-2%3A-Chat-%231)
