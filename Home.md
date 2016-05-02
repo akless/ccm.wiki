@@ -9,4 +9,6 @@ Für den ersten Einstieg in die Komponentenentwicklung gibt es einführende Tuto
 * Tutorial 2: Chat
 * Tutorial 3: App
 
-Weiter zu [Einstiegsseite "Was ist ccm?"](Einstieg%3A-Was-ist-ccm%3F) ->
+***
+
+Weiter zu [Einstiegsseite "Was ist ccm?"](Einstieg%3A-Was-ist-ccm%3F) →
