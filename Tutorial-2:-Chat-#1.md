@@ -117,4 +117,4 @@ Das erste HTML-Template `main` enthält die Grundstruktur für den Webseitenbere
 
 ***
 
-[← Zurück zu Tutorial 2: Chat](Tutorial-2%3A-Chat) &nbsp;**|**&nbsp; [Weiter zu Teil 2: Grundgerüst und Datenspeicher →](Tutorial-2%3A-Chat %232)
+[← Zurück zum Überblick](Tutorial-2%3A-Chat) &nbsp;**|**&nbsp; [Weiter zu Teil 2 →](Tutorial-2%3A-Chat %232)
