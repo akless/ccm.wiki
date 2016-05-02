@@ -102,4 +102,4 @@ Voraussetzung ist, dass die `blank.html`, `blank.js` und auch die _ccm_-Laufzeit
 
 ***
 
-[← Zurück zur Einstiegsseite "Was ist ccm?"](Einstieg%3A-Was-ist-ccm%3F) &nbsp;**|**&nbsp; [Weiter zu Tutorial 2: Chat →](Tutorial-2%3A-Chat)
+[← Zurück zur Einstiegsseite](Einstieg%3A-Was-ist-ccm%3F) &nbsp;**|**&nbsp; [Weiter zu Tutorial 2 →](Tutorial-2%3A-Chat)
