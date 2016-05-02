@@ -10,13 +10,13 @@ ccm.component( {
   config: {
     store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/sandbox.js', store: 'chat' } ],
     key:   'test'
-    html:  [ ccm.store, 'templates.json' ]  // Einbindung der HTML-Templates
+    html:  [ ccm.store, { local: 'templates.json' ]  // Einbindung der HTML-Templates
   },
   Instance: function () {...}
 } );
 ```
 
-Über die dadurch eingeführte Instanzvariable `html` können wir 
+Durch die Eigenschaft `local` erhalten wir einen _ccm_-Datenspeicher der Ebene 1, der mit den in der JSON-Datei angegebenen Datensätzen vorbelegt wird. Sollte die `templates.json` nicht im selben Ordner liegen, ist der Pfad entsprechend zu ergänzen. Eine _ccm_-Instanz unserer Chat-Komponente erhält nun bei ihrer Erzeugung automatisch eine Instanzvariable `html`, über die wir auf den Datenspeicher zugreifen können.
 
 ## Teil 4: Echtzeitkommunikation ##
 
