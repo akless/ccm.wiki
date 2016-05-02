@@ -34,4 +34,4 @@ Komponenten können generell von deren Entwicklern unter beliebige Lizenzen gest
 
 ***
 
-[← Zurück zur Startseite](Home) | [Weiter zu Tutorial 1: "Hello, World!" →](Tutorial-1%3A-"Hello, World!"%3F)
+[← Zurück zur Startseite](Home) &nbsp;**|**&nbsp; [Weiter zu Tutorial 1: "Hello, World!" →](Tutorial-1%3A-"Hello, World!"%3F)
