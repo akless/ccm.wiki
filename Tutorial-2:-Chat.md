@@ -7,4 +7,4 @@ Das Tutorial besteht aus mehreren Teilen:
 * [Teil 3: Gestaltung des Webseitenbereichs](Tutorial-2%3A-Chat-%233)
 * Teil 4: Echtzeitkommunikation
 
-Zu jedem Teil gibt es auch einen Screencasts. (2DO)
+Zu jedem Teil gibt es auch einen Screencasts. (TODO)
