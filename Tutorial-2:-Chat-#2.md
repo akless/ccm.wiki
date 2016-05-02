@@ -123,4 +123,4 @@ Innerhalb der Funktion `proceed` haben wir nun in der lokalen Variable `dataset`
 
 ***
 
-[← Zurück zu Teil 1: Daten- und HTML-Struktur](Tutorial-2%3A-Chat %231) &nbsp;**|**&nbsp; [Weiter zu Teil 3: Gestaltung des Webseitenbereichs →](Tutorial-2%3A-Chat %233)
+[← Zurück zu Teil 1](Tutorial-2%3A-Chat %231) &nbsp;**|**&nbsp; [Weiter zu Teil 3 →](Tutorial-2%3A-Chat %233)
