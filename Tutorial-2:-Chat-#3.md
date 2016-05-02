@@ -19,7 +19,7 @@ ccm.component( {
 Durch die Eigenschaft `local` erhalten wir einen _ccm_-Datenspeicher der Ebene 1, der initial die in der JSON-Datei angegebenen Datensätzen enthält. Sollte die `templates.json` nicht im selben Ordner liegen, ist der Pfad entsprechend zu ergänzen. Eine _ccm_-Instanz unserer Komponente erhält nun bei ihrer Erzeugung automatisch eine Instanzvariable `html`, über die wir auf den Datenspeicher zugreifen können, der die von uns benötigten HTML-Templates enthält.
 
 ### Rendern der Grundstruktur ###
-Innerhalb der Funktion `proceed` können wir nun als erstes die Grundstruktur für unseren Webseitenbereich rendern, indem wir unser main-Template einsetzen:
+Innerhalb der Funktion `proceed` können wir nun als erstes die Grundstruktur für unseren Webseitenbereich rendern, indem wir unser main-Template verwenden:
 
 ```js
 proceed( dataset ) {
