@@ -1,6 +1,6 @@
-## Teil 1: Daten- und HTML-Struktur ##
+## Teil 1: Daten- und HTML-Struktur
 
-### Festlegung der Datenstruktur ###
+### Festlegung der Datenstruktur
 Eine _ccm_-Komponente visualisiert in der Regel eine Datenstruktur, die als erstes zu überlegen ist. Gemeint ist hier die Datenstruktur eines Datensatzes, der den aktuellen Zustand eines konkreten Chats beschreibt. Der Datensatz zu einem Chat könnte beispielsweise so aussehen:
 
 ```js
@@ -22,7 +22,7 @@ Eine _ccm_-Komponente visualisiert in der Regel eine Datenstruktur, die als erst
 
 Die von uns angestrebte Datenstruktur für einen Chat enthält also neben einem eindeutigen Schlüssel (`key`) den Verlauf der bisher im Chat gesendeten Nachrichten in Form eines einfachen Feldes (`messages`), wobei für jede Nachricht in dem Feld jeweils ein Objekt hinterlegt ist, welches den Text (`text`) und den Benutzernamen des Authors (`user`) der Nachricht beinhaltet.
 
-### Festlegung der HTML-Struktur ###
+### Festlegung der HTML-Struktur
 Als nächstes überlegen wir uns die HTML-Struktur für den Webseitenbereich der Komponente. Für den eben gezeigten Datensatz könnte diese zum Beispiel so aussehen:
 
 ```html
@@ -51,7 +51,7 @@ Als nächstes überlegen wir uns die HTML-Struktur für den Webseitenbereich der
 
 In dem Webseitenbereich der Komponente soll also ein `<div class="messages">` angelegt werden, der für jede Nachricht einen weiteren `<div class="message">` enthält. Jeder innere Bereich verfügt dann jeweils über zwei Unterbereiche: `<div class="user">` für den Benutzernamen des Authors und `<div class="text">` für den Text der Nachricht. Der unterste `<div class="new_message">` dient zum Abschicken einer neuen Nachricht und enthält hierzu deshalb statt dem Text einer Nachricht ein entsprechendes Eingabeformular. Der Vorteil eines Formulars ist hier, dass dadurch eine neue Nachricht auch mit ENTER abgeschickt werden kann.
 
-### Erstellung der HTML-Templates ###
+### Erstellung der HTML-Templates
 Damit diese von unserer Komponente zu erzeugende HTML-Struktur anpassbar, austauschbar, wiederverwendbar und frei von Redundanz ist, empfielt es sich mit HTML-Templates zu arbeiten. _ccm_ bietet hierzu die Möglichkeit HTML in Form von JSON anzugeben. Dadurch lassen sich Templates in einem _ccm_-Datenspeicher als Datensätze ablegen, was zusätzliche Vorteile gegenüber klassischen statischen HTML-Templates bringt. Im Folgenden werden daher drei Templates in einer JSON-Datei wie folgt definiert:
 
 ```js
