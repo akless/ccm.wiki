@@ -49,13 +49,10 @@ ccm.component( {
 Als Parameter erhält die render-Methode einen optionalen Callback, der von uns, falls gesetzt, aufzurufen ist, wenn die Gestaltung des Webseitenbereichs abgeschlossen ist.
 
 ```js
-/** blank.js */
-...
 this.render = function ( callback ) {
   ...
   if ( callback ) callback();
 }
-...
 ```
 
 Über den Callback haben die Komponentennutzer dann die Möglichkeit festzulegen, was nach abgeschlossener Einbettung passieren bzw. ausgeführt werden soll. Komponentenentwickler haben deshalb darauf zu achten, dass der Callback erst aufgerufen wird, wenn alle Inhalte im Webseitenbereich fertig dargestellt sind.
@@ -64,13 +61,10 @@ this.render = function ( callback ) {
 Die erste Anweisung innerhalb der render-Methode ist typischerweise der Aufruf der Hilfsfunktion `ccm.helper.element`:
 
 ```js
-/** blank.js */
-...
 this.render = function ( callback ) {
   ccm.helper.element( this );
   if ( callback ) callback();
 }
-...
 ```
 
 Die Hilfsfunktion bereitet den Webseitenbereich für die Gestaltung vor, indem sie die bisherigen Inhalte entfernt und diese durch einen neuen inneren Webseitenbereich ersetzt, der dann über per _ccm_-Konvention vordefinierte HTML-Klassen und eine HTML-ID verfügt:
@@ -84,14 +78,11 @@ Die Hilfsfunktion bereitet den Webseitenbereich für die Gestaltung vor, indem s
 Als Ergebnis liefert die Hilfsfunktion diesen neu angelegten Webseitenbereich in Form eines jQuery-Elements, über das wir mit der Gestaltung des Webseitenbereichs beginnen können. Beispielsweise kann als Inhalt nun der Text "Hello, World!" gesetzt werden:
 
 ```js
-/** blank.js */
-...
 this.render = function ( callback ) {
   var element = ccm.helper.element( this );
   element.html( 'Hello, World!' );
   if ( callback ) callback();
 }
-...
 ```
 
 ### Ergebnis im Browser ###
