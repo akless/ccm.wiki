@@ -1,7 +1,8 @@
 ## Teil 2: Grundgerüst und Datenspeicher ##
+In diesem Teil beginnen wir nun mit der eigentlichen Chat-Komponente.
 
 ### Grundgerüst der Komponente ###
-Kommen wir nun zur eigentlichen Chat-Komponente und starten mit dem Grundgerüst:
+Wir starten mit dem bereits bekannten Grundgerüst:
 
 ```js
 /** chat.js */
@@ -15,6 +16,8 @@ ccm.component( {
   }
 } );
 ```
+
+Als Namen für die Komponente wurde dabei `chat` gewählt. Wer vor hat seine Chat-Komponente später auch zu veröffentlichen, sollte hier einen anderen Namen nach dem im ersten Tutorial genannten Kriterien vergeben.
 
 ### Einbindung eines Datenspeichers ###
 Um den Webseitenbereich gestalten zu können, benötigt die render-Methode zunächst den zu visualisierenden Datensatz, dessen Datenstruktur wir uns im ersten Schritt bereits überlegt haben. Um an den Datensatz zu gelagen verwenden wir einen _ccm_-Datenspeicher, über den wir Datensätze bequem verwalten können. Ein solcher Datenspeicher stellt eine lose gekoppelte Ressource dar, zu der unsere Chat-Komponente eine Abhängigkeit hat. Abhängigkeiten sind in _ccm_ grundsätzlich austauschbar und werden innerhalb einer Instanzkonfiguration in Form von Aktionsdaten angegeben. Im Komponenten-Objekt kann von uns unter der Eigenschaft `config` für die erzeugbaren _ccm_-Instanzen eine Standardkonfiguration hinterlegt werden. In dem darin enthaltenen Objekt geben wir nun die Abhängigkeit zum benötigten Datenspeicher wie folgt an:
