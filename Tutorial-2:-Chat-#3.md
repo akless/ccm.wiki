@@ -1,6 +1,6 @@
-## Teil 3: Gestaltung des Webseitenbereichs ##
+## Teil 3: Gestaltung des Webseitenbereichs
 
-### Einbindung der HTML-Templates ###
+### Einbindung der HTML-Templates
 Um den Webseitenbereich gestalten zu können, benötigen wir die vorbereiteten HTML-Templates. In der Standardkonfiguration  binden wir hierzu einen weiteren Datenspeicher ein, den wir mit den in der `templates.json` enthaltenen Datensätzen, also den HTML-Templates, initialisieren:
 
 ```js
@@ -36,13 +36,13 @@ Durch den Aufruf von `self.html.get( 'main' )` erhalten wir unser main-Template.
 </div>
 ```
 
-### Rendern der Nachrichten ###
+### Rendern der Nachrichten
 ...
 
-### Rendern des Eingabefelds ###
+### Rendern des Eingabefelds
 ...
 
-## Teil 4: Echtzeitkommunikation ##
+## Teil 4: Echtzeitkommunikation
 
-### ... ###
+### ...
 ...
