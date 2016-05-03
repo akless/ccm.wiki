@@ -12,7 +12,22 @@ ccm.component( {
     key:   'test'
     html:  [ ccm.store, { local: 'templates.json' ]  // Einbindung der HTML-Templates
   },
-  Instance: function () {...}
+  Instance: function () {
+    var self = this;
+    self.render = function ( callback ) {
+      var element = ccm.helper.element( self );
+      self.store.get( self.key, function ( dataset ) {
+        if ( dataset === null )
+          self.store.set( { key: self.key, messages: [] }, proceed );
+        else
+          proceed( dataset );
+        function proceed( dataset ) {
+          ...
+          if ( callback ) callback();
+        }
+      } );
+    }
+  }
 } );
 ```
 
