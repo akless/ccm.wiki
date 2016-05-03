@@ -8,9 +8,9 @@ Um den Webseitenbereich gestalten zu können, benötigen wir die vorbereiteten H
 ccm.component( {
   name: 'chat',
   config: {
-    store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/sandbox.js', store: 'chat' } ],
+    html:  [ ccm.store, { local: 'templates.json' ],  // Einbindung der HTML-Templates
     key:   'test'
-    html:  [ ccm.store, { local: 'templates.json' ]  // Einbindung der HTML-Templates
+    store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/sandbox.js', store: 'chat' } ]
   },
   Instance: function () {
     var self = this;
