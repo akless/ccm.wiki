@@ -70,8 +70,8 @@ Dadurch kann der Schlüssel beim Einbetten der Komponente über die Instanzkonfi
 
 ```js
 config: {
-  store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/sandbox.js', store: 'chat' } ],
-  key: 'test'  // Standardwert für den Schlüssel des zu visualisierenden Datensatzes
+  key: 'test',  // Standardwert für den Schlüssel des zu visualisierenden Datensatzes
+  store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/sandbox.js', store: 'chat' } ]
 },
 ```
 
