@@ -88,7 +88,7 @@ this.render = function ( callback ) {
 ```
 
 ### Wechsel von `this` nach `self`
-Allerdings ist nun zu beachten, das innerhalb des Callbacks das Schlüsselwort `this` jetzt nicht mehr auf die _ccm_-Instanz, sondern auf das globale Objekt `window` verweist. Um diese dennoch verfügbar zu haben ist es in JavaScript üblich eine private Instanzvariable _self_ zu deklarieren, die mit `this` initialisiert wird. Über diese Variable können wir dann auch innerhalb von inneren Funktionen weiterhin auf die _ccm_-Instanz und deren Eigenschaften zugreifen. Damit uns beim Umgang mit `this` und `self` kein Fehler unterläuft, verwenden wir nun einheitlich überall `self`:
+Allerdings ist nun zu beachten, dass innerhalb des Callbacks das Schlüsselwort `this` jetzt nicht mehr auf die _ccm_-Instanz, sondern auf das globale Objekt `window` verweist. Um diese dennoch verfügbar zu haben ist es in JavaScript üblich eine private Instanzvariable _self_ zu deklarieren, die mit `this` initialisiert wird. Über diese Variable können wir dann auch innerhalb von inneren Funktionen weiterhin auf die _ccm_-Instanz und deren Eigenschaften zugreifen. Damit uns beim Umgang mit `this` und `self` kein Fehler unterläuft, verwenden wir nun einheitlich überall `self`:
 
 ```js
 Instance: function () {
