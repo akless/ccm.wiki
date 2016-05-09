@@ -43,7 +43,7 @@ onsubmit: function () {
 
 Mit der Anweisung `self.user.login` fordern wir zur Authentifizierung auf, falls der Benutzer noch nicht eingeloggt ist. Als ersten Parameter übergeben wir einen Callback, über den wir festlegen was nach erfolgreicher Authentifizierung ausgeführt werden soll. Im Callback befinden sich dann die beiden Anweisungen zum Speichern der neuen Nachricht. Dort geben wir diesmal auch den Benutzernamen an, den wir nun mit `self.user.data().key` ermitteln können.
 
-### Layout
+### Optische Gestaltung des Webseitenbereichs
 Im Frontend haben wir nun genau die HTML-Struktur erreicht, die wir eingangs überlegt hatten. Um die Gestaltung des Webseitenbereichs abzuschließen, fehlt allerdings noch das CSS für die optische Gestaltung. Hierzu binden wir über die Standardkonfiguration eine CSS-Datei ein:
 
 ```js
