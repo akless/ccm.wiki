@@ -144,13 +144,15 @@ Dabei ersetzen wir den im Template enthaltenen Platzhalter `%onsubmit%` durch ei
 
 ```js
 onsubmit: function () {
-  var value = ccm.helper.val( ccm.helper.find( self, 'input' ).val() ).trim();
+  var value = ccm.helper.val( ccm.helper.find( self, 'input' ).val().trim() );
   if ( value === '' ) return;
   dataset.messages.push( { user: ..., text: value } );
   self.store.set( dataset, function () { self.render(); } );
   return false;
 }
 ```
+
+Als erstes wird der im Eingabefeld vom Benutzer eingetragene Wert ermittelt und in der privaten Variable `value` abgelegt. Hierzu wird das Eingabefeld zunächst mit `ccm.helper.find( self, 'input' )` selektiert und mit der jQuery-Methode `.val()` dessen Wert abgefragt. Im Wert am Anfang und Ende enthaltene Leerzeichen werden mit `.trim()` entfernt.
 
     self.user.login( function () {
       dataset.messages.push( { user: self.user.data().key, text: value } );
