@@ -104,7 +104,7 @@ self.init = function ( callback ) {
 };
 ```
 
-Innerhalb der onChange-Funktion sparen wir uns hier die genauere Auswertung, welche Daten sich genau wie geändert haben und rendern den Webseitenbereich einfach neu, so dass dadurch wieder der aktuellste Zustand des Chats dargestellt wird.
+Innerhalb der onChange-Funktion sparen wir uns hier die genauere Auswertung, welche Daten sich genau wie geändert haben und rendern unseren Webseitenbereich einfach neu, so dass dadurch wieder der aktuellste Zustand des Chats dargestellt wird.
 
 ***
 
