@@ -152,7 +152,7 @@ onsubmit: function () {
 }
 ```
 
-Als erstes wird der im Eingabefeld eingetragene Wert ermittelt und in der privaten Variable `value` abgelegt. Hierzu wird das Eingabefeld zunächst mit `ccm.helper.find( self, 'input' )` selektiert und mit der jQuery-Methode `.val()` dessen Wert abgefragt. Im Wert am Anfang und Ende enthaltene Leerzeichen werden mit `.trim()` entfernt.
+Als erstes wird der im Eingabefeld eingetragene Wert in der privaten Variable `value` abgelegt. Hierzu wird das Eingabefeld zunächst mit `ccm.helper.find( self, 'input' )` selektiert und mit der jQuery-Methode `.val()` dessen Wert abgefragt. Im Wert am Anfang und Ende enthaltene Leerzeichen werden mit `.trim()` entfernt.
 
     self.user.login( function () {
       dataset.messages.push( { user: self.user.data().key, text: value } );
