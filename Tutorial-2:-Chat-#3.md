@@ -79,17 +79,12 @@ function proceed( dataset ) {
 ...
 
 ```js
-function proceed( dataset ) {
-  element.html( ccm.helper.html( self.html.get( 'main' ) ) );
-  var messages = ccm.helper.find( self, '.messages' );
-  for ( var i = 0; i < dataset.messages.length; i++ ) {
-    var message = dataset.messages[ i ];
-    messages.append( ccm.helper.html( self.html.message, {
-      name: ccm.helper.val( message.user ),
-      text: ccm.helper.val( message.text, true )
-    } ) );
-  }
-  if ( callback ) callback();
+for ( var i = 0; i < dataset.messages.length; i++ ) {
+  var message = dataset.messages[ i ];
+  messages.append( ccm.helper.html( self.html.message, {
+    name: ccm.helper.val( message.user ),
+    text: ccm.helper.val( message.text, true )
+  } ) );
 }
 ```
 
