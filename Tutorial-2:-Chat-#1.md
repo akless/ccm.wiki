@@ -40,7 +40,7 @@ Als nächstes überlegen wir uns die HTML-Struktur für den Webseitenbereich der
       <div class="name"></div>
       <div class="text">
         <form>
-          <input type="text" placeholder="Enter new message here...">
+          <input type="text" placeholder="Enter message here...">
           <input type="submit">Send</button>
         </form>
       </div>
@@ -95,7 +95,7 @@ Damit diese von unserer Komponente zu erzeugende HTML-Struktur anpassbar, austau
           "inner": [
             {
               "tag": "input",
-              "placeholder": "Enter new message here..."
+              "placeholder": "Enter message here..."
             },
             {
               "tag": "input",
