@@ -8,8 +8,8 @@ Um den Webseitenbereich gestalten zu können, benötigen wir die vorbereiteten H
 ccm.component( {
   name: 'chat',
   config: {
-    html:  [ ccm.store, { local: 'templates.json' ],  // Einbindung der HTML-Templates
-    key:   'test'
+    html:  [ ccm.store, { local: 'templates.json' } ],  // Einbindung der HTML-Templates
+    key:   'test',
     store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/sandbox.js', store: 'chat' } ]
   },
   Instance: function () {
@@ -37,7 +37,7 @@ Durch die Eigenschaft `local` erhalten wir einen _ccm_-Datenspeicher der Ebene 1
 Innerhalb der Funktion `proceed` können wir nun als erstes die Grundstruktur für unseren Webseitenbereich rendern, indem wir unser main-Template verwenden:
 
 ```js
-proceed( dataset ) {
+function proceed( dataset ) {
   element.html( ccm.helper.html( self.html.get( 'main' ) ) );
   if ( callback ) callback();
 }
@@ -52,7 +52,7 @@ Durch den Aufruf von `self.html.get( 'main' )` erhalten wir unser main-Template.
 ```
 
 ### Rendern der Nachrichten
-...
+Als nächstes wollen wir in dem Bereich `<div class="messages">` die bisher im Chat gesendeten Nachrichten rendern. Hierzu merken wir uns diesen Bereich in einer privaten Variable als jQuery-Element, um direkt darauf zugreifen zu können und iterieren über die im angeforderten Datensatz enthaltenen Nachrichten. Für jede 
 
 ### Rendern des Eingabefelds
 ...
