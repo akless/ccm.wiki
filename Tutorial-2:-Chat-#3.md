@@ -51,7 +51,7 @@ Durch den Aufruf von `self.html.get( 'main' )` erhalten wir unser main-Template.
 </div>
 ```
 
-### Selektieren eines inneren Webseitenbereichs
+### Selektieren eines inneren HTML-Tags
 Den durch die Verwendung des Templates entstandenen Bereich `<div class="messages">` wollen wir uns nun in einer privaten Variable merken, um künftig direkt darauf zugreifen zu können:
 
 ```js
