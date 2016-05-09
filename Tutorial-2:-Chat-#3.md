@@ -57,7 +57,7 @@ Den durch die Verwendung des Templates entstandenen Bereich `<div class="message
 ```js
 function proceed( dataset ) {
   element.html( ccm.helper.html( self.html.get( 'main' ) ) );
-  var messages = ccm.helper.find( self, '.messages' );         // private Variable
+  var messages = ccm.helper.find( self, '.messages' );         // neue private Variable
   if ( callback ) callback();
 }
 ```
