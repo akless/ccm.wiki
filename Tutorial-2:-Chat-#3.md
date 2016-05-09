@@ -164,7 +164,7 @@ onsubmit: function () {
   if ( value === '' ) return;
   dataset.messages.push( { user: ..., text: value } );        // Lokale Aktualisierung
   self.store.set( dataset, function () { self.render(); } );  // Aktualisierung im ccm-
-  return false;                                               // Datenspeicher bzw. in DB
+  return false;                                               // Datenspeicher/Datenbank
 }
 ```
 
