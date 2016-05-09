@@ -178,7 +178,7 @@ config: {
   html:  [ ccm.store, { local: 'templates.json' } ],
   key:   'test',
   store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/sandbox.js', store: 'chat' } ],
-  user:  [ ccm.instance, 'http://kaul.inf.h-brs.de/ccm/components/user.js' ]  // *new*
+  user:  [ ccm.instance, 'http://kaul.inf.h-brs.de/ccm/components/user.js' ]  // *neu*
 },
 ```
 
