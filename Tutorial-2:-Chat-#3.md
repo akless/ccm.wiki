@@ -57,7 +57,7 @@ Den durch die Verwendung des Templates entstandenen Bereich `<div class="message
 ```js
 function proceed( dataset ) {
   element.html( ccm.helper.html( self.html.get( 'main' ) ) );
-  var messages = ccm.helper.find( self, '.messages' );         // neue private Variable
+  var messages_div = ccm.helper.find( self, '.messages' );     // neue private Variable
   if ( callback ) callback();
 }
 ```
@@ -70,7 +70,7 @@ Nun können wir im selektierten Bereich `<div class="messages">` die bisher im C
 ```js
 function proceed( dataset ) {
   element.html( ccm.helper.html( self.html.get( 'main' ) ) );
-  var messages = ccm.helper.find( self, '.messages' );
+  var messages_div = ccm.helper.find( self, '.messages' );
   for ( var i = 0; i < dataset.messages.length; i++ ) {...}  // Iterierung
   if ( callback ) callback();
 }
@@ -81,7 +81,7 @@ Für jede Nachricht können wir diese nun über unser vorab definiertes message-
 ```js
 for ( var i = 0; i < dataset.messages.length; i++ ) {
   var message = dataset.messages[ i ];
-  messages.append( ccm.helper.html( self.html.get( 'message' ), {
+  messages_div.append( ccm.helper.html( self.html.get( 'message' ), {
     name: ccm.helper.val( message.user ),
     text: ccm.helper.val( message.text, true )
   } ) );
