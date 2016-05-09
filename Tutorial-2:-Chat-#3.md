@@ -162,9 +162,9 @@ Zum Speichern der nichtleeren Eingabe ergänzen wir nun die beiden folgenden Anw
 onsubmit: function () {
   var value = ccm.helper.val( ccm.helper.find( self, 'input' ).val().trim() );
   if ( value === '' ) return;
-  dataset.messages.push( { user: ..., text: value } );        // lokale Aktualisierung
-  self.store.set( dataset, function () { self.render(); } );  // Aktualisierung im ccm-Datenspeicher
-  return false;
+  dataset.messages.push( { user: ..., text: value } );        // Lokale Aktualisierung
+  self.store.set( dataset, function () { self.render(); } );  // Aktualisierung im
+  return false;                                               // ccm-Datenspeicher
 }
 ```
 
