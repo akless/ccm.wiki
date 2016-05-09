@@ -13,7 +13,7 @@ config: {
 },
 ```
 
-In der eingebundenen CSS-Datei können wir nun das CSS für die optische Gestaltung unseren Webseitenbereichs angeben:
+In der eingebundenen CSS-Datei können wir nun das CSS für die optische Gestaltung unseres Webseitenbereichs angeben:
 
 ```css
 .ccm-chat > .messages {
