@@ -6,7 +6,7 @@ Wer noch nie von _ccm_ gehört hat, kann sich auf der [Einstiegsseite "Was ist c
 
 Für den ersten Einstieg in die Komponentenentwicklung gibt es einführende Tutorials, in denen die wichtigsten Grundlagen vermittelt werden:
 * [Tutorial 1: "Hello, World!"](Tutorial-1%3A-"Hello,-World!")
-* [Tutorial 2: Chat](Tutorial-2%3A-Chat) (...in progress...)
+* [Tutorial 2: Chat](Tutorial-2%3A-Chat)
 
 ***
 
