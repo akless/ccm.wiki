@@ -96,7 +96,7 @@ for ( var i = 0; i < dataset.messages.length; i++ ) {
 }
 ```
 
-Generell kann nie ausgeschlossen werden, dass im Datensatz enthaltene Werte manipuliert sind. Um darin eventuell enthaltene Skripte herauszufiltern, empfiehlt es sich grundsätzlich die in Datensätzen enthaltenen Werte vor ihrer Verwendung an `ccm.helper.val` zu übergeben:
+Generell kann nie ausgeschlossen werden, dass im Datensatz enthaltene Werte manipuliert sind. Um darin eventuell enthaltene Skripte herauszufiltern, empfiehlt es sich grundsätzlich die in Datensätzen gespeicherten Werte vor ihrer Verwendung an `ccm.helper.val` zu übergeben:
 
 ```js
 for ( var i = 0; i < dataset.messages.length; i++ ) {
