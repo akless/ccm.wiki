@@ -32,5 +32,7 @@ In der eingebundenen CSS-Datei können wir nun das CSS für die optische Gestalt
 }
 ```
 
+Bei CSS-Regeln zur Gestaltung des Webseitenbereichs einer _ccm_-Instanz gilt es zu beachten, das diese Regeln andere Webseitenbereiche per _ccm_-Konvention nicht beeinflussen dürfen. Jemand der eine _ccm_-Komponente in eine Webseite einbettet, muss sich darauf verlassen können, das dies nur Einfluss auf den ihr dabei zugewiesenen Webseitenbereich hat. Hält sich eine Komponente nicht daran, ohne darauf ausdrücklich in deren Dokumentation hinzuweisen, kann sich dies sehr schnell auf die Akzeptanz auswirken und die Komponente wird nicht im Zweifelsfall nicht genutzt.
+
 ### Echtzeitkommunikation
 ...
