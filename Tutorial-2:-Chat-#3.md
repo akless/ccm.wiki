@@ -188,8 +188,8 @@ Die eingebundene user-Instanz steht uns nun über die Instanzvariable `user` zur
 onsubmit: function () {
   var value = ccm.helper.val( ccm.helper.find( self, 'input' ).val().trim() );
   if ( value === '' ) return;
-  self.user.login( function () {
-    dataset.messages.push( { user: self.user.data().key, text: value } );
+  self.user.login( function () {  // Nutzung der user-Instanz für Login und Ermittlung des
+    dataset.messages.push( { user: self.user.data().key, text: value } );  // Benutzernamens
     self.store.set( dataset, function () { self.render(); } );
   } );
   return false;
