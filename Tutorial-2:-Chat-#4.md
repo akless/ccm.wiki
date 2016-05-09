@@ -13,5 +13,31 @@ config: {
 },
 ```
 
+In der eingebundenen CSS-Datei können wir nun das CSS für die optische Gestaltung unseren Webseitenbereichs angeben:
+
+```css
+.ccm-chat > .messages {
+  display: table;
+  padding: 0.5em;
+}
+
+.ccm-chat > .messages > div > .text {
+  border: 0;
+}
+
+.ccm-chat > .messages > div {
+  display: table-row;
+}
+
+.ccm-chat > .messages > div > div {
+  display: table-cell;
+}
+
+.ccm-chat > .messages > .message > .name:after {
+  content: ':';
+  padding-right: 0.5em;
+}
+```
+
 ### Echtzeitkommunikation
 ...
