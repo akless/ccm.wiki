@@ -39,11 +39,11 @@ Bei der Einbindung des Datenspeichers ist von uns noch die Datenebene festzulege
 
 ```js
 config: {
-  store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/sandbox.js', store: 'chat' } ]
+  store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:808/sandbox.js', store: 'chat' } ]
 },
 ```
 
-Unter der Eigenschaft `url` haben wir die URL zur Serverschnittstelle angegeben, welche die von _ccm_ gesendeten Daten entgegennimmt und dann an die serverseitige Datenbank weiterleitet. Dadurch, dass wir die URL nicht mit "http" sondern mit "ws" beginnen, signalisieren wir, dass statt HTTP das WebSocket-Protokoll zu verwenden ist. Unter der Eigenschaft `store` geben wir dann noch den Namen des Datenspeichers an, den wir innerhalb der Datenbank nutzen wollen. Im Falle von einer klassischen relationalen Datenbank wäre das beispielsweise der Tabellenname. Die hier angegebene Serverschnittstelle `ws://ccm.inf.h-brs.de:8080/sandbox.js`, sowie der Server auf dem diese liegt und die dort installierte Datenbank sind eigens für _ccm_-Tutorials bereitgestellt. Außerhalb dieses Rahmens ist entweder eine andere Datenebene, ein eigener Server oder ein Cloud-Service für _ccm_-Datenhaltung zu verwenden.
+Unter der Eigenschaft `url` haben wir die URL zur Serverschnittstelle angegeben, welche die von _ccm_ gesendeten Daten entgegennimmt und dann an die serverseitige Datenbank weiterleitet. Dadurch, dass wir die URL nicht mit "http" sondern mit "ws" beginnen, signalisieren wir, dass statt HTTP das WebSocket-Protokoll zu verwenden ist. Unter der Eigenschaft `store` geben wir dann noch den Namen des Datenspeichers an, den wir innerhalb der Datenbank nutzen wollen. Im Falle von einer klassischen relationalen Datenbank wäre das beispielsweise der Tabellenname. Die hier angegebene Serverschnittstelle `ws://ccm.inf.h-brs.de:808/sandbox.js`, sowie der Server auf dem diese liegt und die dort installierte Datenbank sind eigens für _ccm_-Tutorials bereitgestellt. Außerhalb dieses Rahmens ist entweder eine andere Datenebene, ein eigener Server oder ein Cloud-Service für _ccm_-Datenhaltung zu verwenden.
 
 ### Ermittlung des Datensatzes
 In der render-Methode können wir nun über die Instanzvariable `this.store` auf den eingebundenen _ccm_-Datenspeicher zugreifen und über dessen get-Methode den zu visualisierenden Datensatz ermitteln:
@@ -71,7 +71,7 @@ Dadurch kann der Schlüssel beim Einbetten der Komponente über die Instanzkonfi
 ```js
 config: {
   key: 'test',  // Standardwert für den Schlüssel des zu visualisierenden Datensatzes
-  store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/sandbox.js', store: 'chat' } ]
+  store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:808/sandbox.js', store: 'chat' } ]
 },
 ```
 
