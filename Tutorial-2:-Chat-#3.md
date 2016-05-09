@@ -108,8 +108,6 @@ for ( var i = 0; i < dataset.messages.length; i++ ) {
 }
 ```
 
-Für den anfangs beispielhaft angegebenen Datensatz würden wir im Moment die folgende HTML-Struktur erhalten:
-
 Im Frontend würden wir für unseren am Anfang des Tutorials beispielhaft angegebenen Datensatz nun die folgende HTML-Struktur erhalten:
 
 ```html
