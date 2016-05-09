@@ -133,8 +133,8 @@ function proceed( dataset ) {
   element.html( ccm.helper.html( self.html.get( 'main' ) ) );
   var messages_div = ccm.helper.find( self, '.messages' );
   for ( var i = 0; i < dataset.messages.length; i++ ) {...}
-  messages_div.append( ccm.helper.html( self.html.get( 'input' ), {
-    onsubmit: function () {...}
+  messages_div.append( ccm.helper.html( self.html.get( 'input' ), {  // Anhängen des
+    onsubmit: function () {...}                                      // input-Templates
   } ) );
   if ( callback ) callback();
 }
