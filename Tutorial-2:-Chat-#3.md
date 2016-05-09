@@ -71,7 +71,7 @@ Nun können wir im selektierten Bereich `<div class="messages">` die bisher im C
 function proceed( dataset ) {
   element.html( ccm.helper.html( self.html.get( 'main' ) ) );
   var messages = ccm.helper.find( self, '.messages' );
-  for ( var i = 0; i < dataset.messages.length; i++ ) {...}  // Iterieren über Nachrichten
+  for ( var i = 0; i < dataset.messages.length; i++ ) {...}  // Iterierung
   if ( callback ) callback();
 }
 ```
