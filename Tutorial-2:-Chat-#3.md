@@ -80,11 +80,23 @@ Für jede Nachricht können wir diese nun über unser vorab definiertes message-
 
 ```js
 for ( var i = 0; i < dataset.messages.length; i++ ) {
-  messages_div.append( ccm.helper.html( self.html.get( 'message' ), {...} ) );
+  messages_div.append( ccm.helper.html( self.html.get( 'message' ) ) );
 }
 ```
 
-...
+In unserem message-Template befinden sich die Platzhalter `%user%` und `%text%`, die nun durch konkrete Werte dynamisch zu ersetzen sind. Hierzu übergeben wir an `ccm.helper.html` ein Objekt als zweiten Parameter, in dem wir angeben welcher Platzhalter durch welchen Wert zu ersetzen ist:
+
+```js
+for ( var i = 0; i < dataset.messages.length; i++ ) {
+  var message = dataset.messages[ i ];
+  messages_div.append( ccm.helper.html( self.html.get( 'message' ), {
+    name: message.user,
+    text: message.text
+  } ) );
+}
+```
+
+Durch die Verwendung der Hilfsfunktion `ccm.helper.val` sichergestellt, dass die im Datensatz enthaltenen Werte keine Skripte enthalten.
 
 ```js
 for ( var i = 0; i < dataset.messages.length; i++ ) {
