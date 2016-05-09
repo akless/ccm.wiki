@@ -167,12 +167,15 @@ onsubmit: function () {
 }
 ```
 
+### Speichern der neuen Eingabe
+...
+
     self.user.login( function () {
       dataset.messages.push( { user: self.user.data().key, text: value } );
       self.store.set( dataset, function () { self.render(); } );
     } );
 
-### Login/Logout
+### Ermittlung des Benutzernamens
 ...
 
 ### Layout
