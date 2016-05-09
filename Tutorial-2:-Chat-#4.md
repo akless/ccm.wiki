@@ -39,4 +39,4 @@ Aus diesem Grund beginnt jede CSS-Regel mit der HTML-Klasse des Webseitenbereich
 
 
 ### Echtzeitkommunikation
-...
+Als letztes fehlt nun noch die Echtzeitkommunikation.
