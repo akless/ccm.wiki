@@ -168,7 +168,7 @@ onsubmit: function () {
 }
 ```
 
-Zum Speichern der Eingabe aktualisieren wir zunächst lokal den Datensatz, indem wir mittels `.push()` eine neue Nachricht, gemäß der von uns am Anfang des Tutorials definierten Datenstruktur, hinzufügen. Anschließend aktualisieren wir den Datensatz dann im _ccm_-Datenspeicher (und damit in der serverseitigen Datenbank) über dessen set-Methode, an die wir den lokal aktualisierten Datensatz und eine anonyme Funktion als Callback übergeben. Über den Callback lassen wir dann unsere _ccm_-Instanz den Webseitenbereich neu rendern, wodurch dann auch wieder der aktuellste Zustand des Chats dargestellt wird. Das ganze sieht dann so aus:
+Zum Speichern der Eingabe aktualisieren wir zunächst lokal den Datensatz, indem wir mittels `.push()` eine neue Nachricht, gemäß der von uns eingangs definierten Datenstruktur, hinzufügen. Anschließend aktualisieren wir den Datensatz dann im _ccm_-Datenspeicher (und damit in der serverseitigen Datenbank) über dessen set-Methode, an die wir den lokal aktualisierten Datensatz und eine anonyme Funktion als Callback übergeben. Über den Callback lassen wir dann unsere _ccm_-Instanz den Webseitenbereich neu rendern, wodurch dann auch wieder der aktuellste Zustand des Chats dargestellt wird. Das ganze sieht dann so aus:
 
     self.user.login( function () {
       dataset.messages.push( { user: self.user.data().key, text: value } );
