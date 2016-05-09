@@ -1,6 +1,6 @@
 ## Teil 4: Speicherung, Layout und Echtzeit
 
-### Speichern der neuen Eingabe
+### Aktualisierung des Datensatzes
 Zum Speichern der nichtleeren Eingabe ergänzen wir nun die beiden folgenden Anweisungen:
 
 ```js
