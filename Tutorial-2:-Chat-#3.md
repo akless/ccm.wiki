@@ -65,7 +65,36 @@ function proceed( dataset ) {
 Zum Selektieren dieses Bereichs verwenden wir statt jQuery die Hilfsfunktion `ccm.helper.find`. Diese wichtige Hilfsfunktion stellt sicher, dass nur von einer bestimmten _ccm_-Instanz erzeugte HTML-Tags selektierbar sind. Werden innerhalb einer Webseite beispielsweise mehrere Chats über unsere Komponente eingebettet, die dann von verschiedenen _ccm_-Instanzen verwaltet werden, wollen wir ja nur den Bereich `<div class="messages">` unserer _ccm_-Instanz selektieren. Auch wollen wir nicht Bereiche der Webseite selektieren, für die zufällig auch die HTML-Klasse `messages` vergeben wurde. Da wir ja zur Entwicklungszeit noch nicht wissen in welche Webseite wir später eingebettet werden, sollte zum Selektieren innerer HTML-Tags stets `ccm.helper.find` verwendet werden, damit zur Laufzeit keine unerwünschten Seiteneffekte entstehen.
 
 ### Rendern der Nachrichten
-Als nächstes wollen wir in dem Bereich `<div class="messages">` die bisher im Chat gesendeten Nachrichten rendern. Hierzu merken wir uns diesen Bereich in einer privaten Variable als jQuery-Element, um direkt darauf zugreifen zu können und iterieren über die im angeforderten Datensatz enthaltenen Nachrichten. Für jede 
+Als nächstes wollen wir in dem selektierten Bereich `<div class="messages">` die bisher im Chat gesendeten Nachrichten rendern. Hierzu iterieren wir über die im Datensatz enthaltenen Nachrichten:
+
+```js
+function proceed( dataset ) {
+  element.html( ccm.helper.html( self.html.get( 'main' ) ) );
+  var messages = ccm.helper.find( self, '.messages' );
+  for ( var i = 0; i < dataset.messages.length; i++ ) {
+    var message = dataset.messages[ i ];
+  }
+  if ( callback ) callback();
+}
+```
+
+...
+
+```js
+function proceed( dataset ) {
+  element.html( ccm.helper.html( self.html.get( 'main' ) ) );
+  var messages = ccm.helper.find( self, '.messages' );
+  for ( var i = 0; i < dataset.messages.length; i++ ) {
+    var message = dataset.messages[ i ];
+    messages.append( ccm.helper.html( self.html.message, {
+      name: ccm.helper.val( message.user ),
+      date: message.date ? ccm.helper.val( self.time( message.date ) ) : '',
+      text: ccm.helper.val( message.text, true )
+    } ) );
+  }
+  if ( callback ) callback();
+}
+```
 
 ### Rendern des Eingabefelds
 ...
