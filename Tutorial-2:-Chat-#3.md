@@ -73,6 +73,7 @@ function proceed( dataset ) {
   var messages = ccm.helper.find( self, '.messages' );
   for ( var i = 0; i < dataset.messages.length; i++ ) {
     var message = dataset.messages[ i ];
+    ...
   }
   if ( callback ) callback();
 }
