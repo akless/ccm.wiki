@@ -82,7 +82,32 @@ Aus diesem Grund beginnt jede CSS-Regel mit der HTML-Klasse des Webseitenbereich
 
 
 ### Echtzeitkommunikation
-Als letztes fehlt nun noch die Echtzeitkommunikation.
+Als letztes fehlt noch die Echtzeitkommunikation, damit wir neue Nachrichten anderer Benutzer direkt angezeigt bekommen. Den ersten Schritt hierzu haben wir bereits getan, indem wir in der Standardkonfiguration bei der Einbindung des _ccm_-Datenspeichers, der den zu visualisierenden Datensatz enthält, als Präfix für die URL zur Serverschnittstelle `ws` statt `http` angegeben haben. Damit haben wir dem Server signalisiert, dass unsere _ccm_-Instanz vom Server über neue Daten zu informieren ist. Unsere Aufgabe ist es also nur noch auf neue Daten zu reagieren, diese auszuwerten und den Webseitenbereich entsprechend zu aktualisieren. Hierzu müssen wir einmalig im _ccm_-Datenspeicher eine onChange-Funktion hinterlegen, an die dann die neuen Daten übergeben werden. Damit diese Funktion nicht bei jedem Aufruf unserer render-Methode neu gesetzt wird, geben wir eine init-Methode an, die von _ccm_ automatisch einmalig beim Erzeugen der _ccm_-Instanz aufgerufen wird:
+
+```js
+Instance: function () {
+  var self = this;
+  self.init = function ( callback ) {
+    ...
+    callback();
+  };
+  self.render = function ( callback ) {...}
+}
+```
+
+Die init-Methode dient üblicherweise zur weiteren nachträglichen Konfiguration der _ccm_-Instanz. In diesem Fall wollen wir hier für den ccm-Datenspeicher die onChange-Funktion festlegen:
+
+```js
+self.init = function ( callback ) {
+  self.store.onChange = function () { self.render(); };
+  callback();
+};
+```
+
+Innerhalb der Funktion lassen wir lediglich den Inhalt des Webseitenbereichs neu rendern.
+
+     * Called one-time when this <i>ccm</i> instance is created, all dependencies are solved and before dependent <i>ccm</i> components, instances and datastores are initialized.
+     * This method will be removed by <i>ccm</i> after the one-time call.
 
 ***
 
