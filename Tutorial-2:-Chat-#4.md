@@ -106,6 +106,21 @@ self.init = function ( callback ) {
 
 Innerhalb der onChange-Funktion sparen wir uns hier die genauere Auswertung, welche Daten sich genau wie geändert haben und rendern unseren Webseitenbereich einfach neu, so dass dadurch wieder der aktuellste Zustand des Chats dargestellt wird.
 
+### Ergebnis im Browser
+Durch die Erstellung einer kleinen HTML-Datei, die wir anschließend in einem Browser öffnen, können wir uns das Ergebnis nun anschauen:
+
+```html
+<!-- index.html -->
+<!DOCTYPE html>
+<meta charset="utf-8">
+<script src="ccm.js"></script>
+<script>
+  ccm.render( 'chat.js' );
+</script>
+```
+
+Voraussetzung ist, dass die `index.html`, `chat.js` und auch die _ccm_-Laufzeitumgebung `ccm.js` im selben Ordner liegen. Sonst sind entsprechende Pfadangaben zu ergänzen. Da wir in diesem Beispiel der Komponente bei der Einbettung keinen Webseitenbereich zuweisen, wird per default der Inhalt der gesamten Webseite, also der Inhalt des `body`-Tags, gestaltet.
+
 ***
 
 [← Zurück zu Teil 3](Tutorial-2%3A-Chat %233)
