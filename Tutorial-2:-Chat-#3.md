@@ -133,12 +133,19 @@ function proceed( dataset ) {
   element.html( ccm.helper.html( self.html.get( 'main' ) ) );
   var messages_div = ccm.helper.find( self, '.messages' );
   for ( var i = 0; i < dataset.messages.length; i++ ) {...}
-  messages_div.append( ccm.helper.html( self.html.get( 'input' ), { onsubmit: function () {...} } ) );
+  messages_div.append( ccm.helper.html( self.html.get( 'input' ), {
+    onsubmit: function () {...}
+  } ) );
   if ( callback ) callback();
 }
 ```
 
-Dabei ersetzen wir den im Template enthaltenen Platzhalter `%onsubmit%` durch eine anonyme Funktion, um das onSubmit-Event des Formulars festzulegen. Innerhalb dieser Funktion können wir im Folgenden nun angeben, was beim Abschicken einer neuen Nachricht passieren soll.
+Dabei ersetzen wir den im Template enthaltenen Platzhalter `%onsubmit%` durch eine anonyme Funktion, um das onSubmit-Event des Formulars festzulegen. Innerhalb dieser Funktion können wir im Folgenden nun angeben, was beim Abschicken einer neuen Nachricht passieren soll:
+
+```js
+messages_div.append( ccm.helper.html( self.html.get( 'input' ), { onsubmit: function () {
+} } ) );
+```
 
             var value = ccm.helper.val( ccm.helper.find( self, 'input' ).val() ).trim();
 
