@@ -156,7 +156,7 @@ Als erstes wird der im Eingabefeld eingetragene Wert in der privaten Variable `v
 Durch die Anweisung `if ( value === '' ) return;` werden nur nichtleere Eingaben akzeptiert. Sobald uns eine nichtleere Eingabe vorliegt, gilt es nun diese zu speichern. Das abschließende `return false;` verhindert, dass durch das Abschicken des Formulars die Seite neu geladen wird. 
 
 ### Speichern der neuen Eingabe
-Zum Speichern der nichtleeren Eingabe ergänzen wir nun die folgenden Anweisungen:
+Zum Speichern der nichtleeren Eingabe ergänzen wir nun die beiden folgenden Anweisungen:
 
 ```js
 onsubmit: function () {
