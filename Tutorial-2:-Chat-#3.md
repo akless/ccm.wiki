@@ -76,7 +76,7 @@ function proceed( dataset ) {
 }
 ```
 
-Für jede Nachricht können wir diese nun über unser vorab definiertes HTML-Template `message` an den Inhalt von `<div class="messages">` anhängen:
+Für jede Nachricht können wir diese nun über unser vorab definiertes message-Template an den Inhalt von `<div class="messages">` anhängen:
 
 ```js
 for ( var i = 0; i < dataset.messages.length; i++ ) {
