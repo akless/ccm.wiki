@@ -26,6 +26,10 @@ In der eingebundenen CSS-Datei können wir nun das CSS für die optische Gestalt
 .ccm-chat > .messages > div > div {
   display: table-cell;
 }
+.ccm-chat > .messages > .message > .name:after {
+  content: ':';
+  padding-right: 0.5em;
+}
 ```
 
 ### Echtzeitkommunikation
