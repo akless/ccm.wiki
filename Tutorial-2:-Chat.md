@@ -4,8 +4,8 @@ In diesem Tutorial wird eine Chat-Komponente entwickelt. Dabei wird gezeigt wie 
 Das Tutorial besteht aus mehreren Teilen:
 * [Teil 1: Daten- und HTML-Struktur](Tutorial-2%3A-Chat-%231)
 * [Teil 2: Grundgerüst und Datenspeicher](Tutorial-2%3A-Chat-%232)
-* [Teil 3: Gestaltung des Webseitenbereichs](Tutorial-2%3A-Chat-%233) (...in progress...)
-* Teil 4: Echtzeitkommunikation (...TODO...)
+* [Teil 3: Rendern der HTML-Struktur](Tutorial-2%3A-Chat-%233)
+* [Teil 4: Speicherung, Layout und Echtzeit](Tutorial-2%3A-Chat-%234)
 
 Zu jedem Teil gibt es auch einen Screencast. (...TODO...)
 
