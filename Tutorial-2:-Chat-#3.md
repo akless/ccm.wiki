@@ -81,6 +81,15 @@ Für jede Nachricht können wir diese nun über unser vorab definiertes message-
 ```js
 for ( var i = 0; i < dataset.messages.length; i++ ) {
   var message = dataset.messages[ i ];
+  messages_div.append( ccm.helper.html( self.html.get( 'message' ), {...} ) );
+}
+```
+
+...
+
+```js
+for ( var i = 0; i < dataset.messages.length; i++ ) {
+  var message = dataset.messages[ i ];
   messages_div.append( ccm.helper.html( self.html.get( 'message' ), {
     name: ccm.helper.val( message.user ),
     text: ccm.helper.val( message.text, true )
