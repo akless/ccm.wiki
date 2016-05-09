@@ -16,6 +16,7 @@ config: {
 In der eingebundenen CSS-Datei können wir nun das CSS für die optische Gestaltung unseres Webseitenbereichs angeben:
 
 ```css
+/* style.css */
 .ccm-chat > .messages {
   display: table;
   padding: 0.5em;
