@@ -155,49 +155,6 @@ Als erstes wird der im Eingabefeld eingetragene Wert in der privaten Variable `v
 
 Durch die Anweisung `if ( value === '' ) return;` werden nur nichtleere Eingaben akzeptiert. Sobald uns eine nichtleere Eingabe vorliegt, gilt es nun diese zu speichern. Das abschließende `return false;` verhindert, dass durch das Abschicken des Formulars die Seite neu geladen wird. 
 
-### Speichern der neuen Eingabe
-Zum Speichern der nichtleeren Eingabe ergänzen wir nun die beiden folgenden Anweisungen:
-
-```js
-onsubmit: function () {
-  var value = ccm.helper.val( ccm.helper.find( self, 'input' ).val().trim() );
-  if ( value === '' ) return;
-  dataset.messages.push( { name: ..., text: value } );        // Lokale Aktualisierung
-  self.store.set( dataset, function () { self.render(); } );  // Aktualisierung im ccm-
-  return false;                                               // Datenspeicher/Datenbank
-}
-```
-
-Zum Speichern der Eingabe aktualisieren wir zunächst lokal den Datensatz, indem wir mittels `.push()` eine neue Nachricht, gemäß der von uns eingangs definierten Datenstruktur, hinzufügen. Anschließend aktualisieren wir den Datensatz dann im _ccm_-Datenspeicher (und damit in der serverseitigen Datenbank) über dessen set-Methode, an die wir den lokal aktualisierten Datensatz und eine anonyme Funktion als Callback übergeben. Über den Callback lassen wir dann unsere _ccm_-Instanz den Webseitenbereich neu rendern, wodurch dann auch wieder der aktuellste Zustand des Chats dargestellt wird.
-
-### Ermittlung des Benutzernamens
-Beim Speichern einer neuen Nachricht muss auch der Benutzername des Autoren der Nachricht angegeben werden. Um an diesen zu gelangen, binden wir über die Standardkonfiguration unserer Komponente eine Instanz der _ccm_-Komponente `user` ein, über die wir den Benutzer beim Abschicken einer neuen Nachricht zur Authentifizierung (falls noch nicht erfolgt) auffordern und den Benutzernamen ermitteln wollen:
-
-```js
-config: {
-  html:  [ ccm.store, { local: 'templates.json' } ],
-  key:   'test',
-  store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/sandbox.js', store: 'chat' } ],
-  user:  [ ccm.instance, 'http://kaul.inf.h-brs.de/ccm/components/user.js' ]
-},
-```
-
-Die eingebundene user-Instanz steht uns nun über die Instanzvariable `user` zur Verfügung und wir können sie beim Speichern einer neuen Eingabe wie folgt einsetzen:
-
-```js
-onsubmit: function () {
-  var value = ccm.helper.val( ccm.helper.find( self, 'input' ).val().trim() );
-  if ( value === '' ) return;
-  self.user.login( function () {  // Nutzung der user-Instanz für Authentifizierung
-    dataset.messages.push( { user: self.user.data().key, text: value } );
-    self.store.set( dataset, function () { self.render(); } );
-  } );
-  return false;
-}
-```
-
-Mit der Anweisung `self.user.login` fordern wir zur Authentifizierung auf, falls der Benutzer noch nicht eingeloggt ist. Als ersten Parameter übergeben wir einen Callback, über den wir festlegen was nach erfolgreicher Authentifizierung ausgeführt werden soll. Im Callback befinden sich dann die beiden Anweisungen zum Speichern der neuen Nachricht. Dort geben wir diesmal auch den Benutzernamen an, den wir nun mit `self.user.data().key` ermitteln können.
-
 ***
 
 [← Zurück zu Teil 2](Tutorial-2%3A-Chat %232) &nbsp;**|**&nbsp; [Weiter zu Teil 4 →](Tutorial-2%3A-Chat %234)
