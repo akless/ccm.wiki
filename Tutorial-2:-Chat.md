@@ -7,8 +7,6 @@ Das Tutorial besteht aus mehreren Teilen:
 * [Teil 3: Rendern der HTML-Struktur](Tutorial-2%3A-Chat-%233)
 * [Teil 4: Speicherung, Layout und Echtzeit](Tutorial-2%3A-Chat-%234)
 
-Zu jedem Teil gibt es auch einen Screencast. (...in progress...)
-
 ***
 
 [← Zurück zu Tutorial 1](Tutorial-1%3A-"Hello, World!") &nbsp;**|**&nbsp; [Weiter mit Tutorial 2 →](Tutorial-2%3A-Chat %231)
