@@ -182,10 +182,19 @@ config: {
 },
 ```
 
-    self.user.login( function () {
-      dataset.messages.push( { user: self.user.data().key, text: value } );
-      self.store.set( dataset, function () { self.render(); } );
-    } );
+Die eingebundene user-Instanz steht uns nun über die Instanzvariable `user` zur Verfügung, diese können wir nun wie folgt einsetzen:
+
+```js
+onsubmit: function () {
+  var value = ccm.helper.val( ccm.helper.find( self, 'input' ).val().trim() );
+  if ( value === '' ) return;
+  self.user.login( function () {
+    dataset.messages.push( { user: self.user.data().key, text: value } );
+    self.store.set( dataset, function () { self.render(); } );
+  } );
+  return false;
+}
+```
 
 ### Layout
 ...
