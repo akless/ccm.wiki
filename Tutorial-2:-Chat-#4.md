@@ -82,7 +82,7 @@ Aus diesem Grund beginnt jede CSS-Regel mit der HTML-Klasse des Webseitenbereich
 
 
 ### Echtzeitkommunikation
-Als letztes fehlt noch die Echtzeitkommunikation, damit wir neue Nachrichten anderer Benutzer direkt angezeigt bekommen. Den ersten Schritt hierzu haben wir bereits getan, indem wir in der Standardkonfiguration bei der Einbindung des _ccm_-Datenspeichers, der den zu visualisierenden Datensatz enthält, als Präfix für die URL zur Serverschnittstelle `ws` statt `http` angegeben haben. Damit haben wir dem Server signalisiert, dass unsere _ccm_-Instanz vom Server über neue Daten zu informieren ist. Unsere Aufgabe ist es also nur noch auf neue Daten zu reagieren, diese auszuwerten und den Webseitenbereich entsprechend zu aktualisieren. Hierzu müssen wir einmalig im _ccm_-Datenspeicher eine onChange-Funktion hinterlegen, die bei neuen vom Server erhaltenen Daten automatisch aufgerufen wird und diese entgegennimmt. Damit diese Funktion nicht bei jedem Aufruf unserer render-Methode neu gesetzt wird, geben wir für unsere _ccm_-Instanz eine init-Methode an, die von _ccm_ automatisch beim Erzeugen der Instanz einmalig aufgerufen wird:
+Als letztes fehlt noch die Echtzeitkommunikation, damit wir neue Nachrichten anderer Benutzer direkt angezeigt bekommen. Den ersten Schritt hierzu haben wir bereits getan, indem wir in der Standardkonfiguration bei der Einbindung des _ccm_-Datenspeichers, der den zu visualisierenden Datensatz enthält, als Präfix für die URL zur Serverschnittstelle `ws` statt `http` angegeben haben. Damit haben wir dem Server signalisiert, dass unsere _ccm_-Instanz vom Server über neue Daten zu informieren ist. Unsere Aufgabe ist es also nur noch auf neue Daten zu reagieren, diese auszuwerten und den Webseitenbereich entsprechend zu aktualisieren. Hierzu müssen wir einmalig im _ccm_-Datenspeicher eine onChange-Funktion hinterlegen, die bei neuen vom Server erhaltenen Daten automatisch aufgerufen wird und diese entgegennimmt. Um dies zu tun, geben wir für unsere _ccm_-Instanz zunächst eine init-Methode an, die von _ccm_ automatisch beim Erzeugen der Instanz einmalig aufgerufen wird:
 
 ```js
 Instance: function () {
@@ -95,7 +95,7 @@ Instance: function () {
 }
 ```
 
-Die init-Methode dient üblicherweise zur weiteren nachträglichen Konfiguration der _ccm_-Instanz. In diesem Fall wollen wir hier für den ccm-Datenspeicher die onChange-Funktion festlegen:
+Genau wie die render-Methode erhält sie als ersten Parameter einen (diesmal nicht optionalen) Callback, der nach Abschluss aller hier definierten Anweisungen von uns aufzurufen ist. Die init-Methode dient üblicherweise zur weiteren nachträglichen Konfiguration der _ccm_-Instanz. In diesem Fall wollen wir hier für den _ccm_-Datenspeicher die onChange-Funktion festlegen:
 
 ```js
 self.init = function ( callback ) {
@@ -104,10 +104,7 @@ self.init = function ( callback ) {
 };
 ```
 
-Innerhalb der Funktion lassen wir lediglich den Inhalt des Webseitenbereichs neu rendern.
-
-     * Called one-time when this <i>ccm</i> instance is created, all dependencies are solved and before dependent <i>ccm</i> components, instances and datastores are initialized.
-     * This method will be removed by <i>ccm</i> after the one-time call.
+Innerhalb der onChange-Funktion sparen wir uns hier die genauere Auswertung, welche Daten sich genau wie geändert haben und rendern den Webseitenbereich einfach neu, so dass dadurch wieder der aktuellste Zustand des Chats dargestellt wird.
 
 ***
 
