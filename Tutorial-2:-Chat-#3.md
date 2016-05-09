@@ -152,7 +152,7 @@ onsubmit: function () {
 }
 ```
 
-Als erstes wird der im Eingabefeld eingetragene Wert in der privaten Variable `value` abgelegt. Hierzu wird das Eingabefeld zunächst mit `ccm.helper.find( self, 'input' )` selektiert und mit der jQuery-Methode `.val()` dessen Wert abgefragt. Im ermittelten Wert werden dann noch am Anfang und Ende eventuell enthaltene Leerzeichen mit der jQuery-Methode `.trim()` entfernt. Damit wird verhindert, dass ein Benutzer eine nur aus Leerzeichen bestehende Nachricht abschicken kann. Abschließend wird der resultierende Wert dann noch an `ccm.helper.val` übergeben, um im Wert eventuell eingeschmuggelte Funktionen herauszufiltern, damit diese nicht in die Datenbank gelangen.
+Als erstes wird der im Eingabefeld eingetragene Wert in der privaten Variable `value` abgelegt. Hierzu wird das Eingabefeld zunächst mit `ccm.helper.find( self, 'input' )` selektiert und mit der jQuery-Methode `.val()` dessen Wert abgefragt. Im ermittelten Wert werden dann noch am Anfang und Ende eventuell enthaltene Leerzeichen mit der jQuery-Methode `.trim()` entfernt. Damit wird verhindert, dass ein Benutzer eine nur aus Leerzeichen bestehende Nachricht abschicken kann. Abschließend wird der resultierende Wert dann noch an `ccm.helper.val` übergeben, um im Wert eventuell eingeschmuggelte Funktionen herauszufiltern, damit diese nicht in die Datenbank gelangen können.
 
 Durch die Anweisung `if ( value === '' ) return;` werden nur nichtleere Eingaben akzeptiert. Haben wir eine nicht 
 
