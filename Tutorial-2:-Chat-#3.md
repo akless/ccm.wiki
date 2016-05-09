@@ -71,10 +71,7 @@ Nun können wir im selektierten Bereich `<div class="messages">` die bisher im C
 function proceed( dataset ) {
   element.html( ccm.helper.html( self.html.get( 'main' ) ) );
   var messages = ccm.helper.find( self, '.messages' );
-  for ( var i = 0; i < dataset.messages.length; i++ ) {
-    var message = dataset.messages[ i ];
-    ...
-  }
+  for ( var i = 0; i < dataset.messages.length; i++ ) {...}  // Iterieren über Nachrichten
   if ( callback ) callback();
 }
 ```
@@ -89,7 +86,6 @@ function proceed( dataset ) {
     var message = dataset.messages[ i ];
     messages.append( ccm.helper.html( self.html.message, {
       name: ccm.helper.val( message.user ),
-      date: message.date ? ccm.helper.val( self.time( message.date ) ) : '',
       text: ccm.helper.val( message.text, true )
     } ) );
   }
