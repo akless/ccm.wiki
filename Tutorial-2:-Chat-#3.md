@@ -102,8 +102,8 @@ Generell kann nie ausgeschlossen werden, dass im Datensatz enthaltenen Werte man
 for ( var i = 0; i < dataset.messages.length; i++ ) {
   var message = dataset.messages[ i ];
   messages_div.append( ccm.helper.html( self.html.get( 'message' ), {
-    name: ccm.helper.val( message.user ),
-    text: ccm.helper.val( message.text )
+    name: ccm.helper.val( message.user ),  // Herausfiltern von Skripten,
+    text: ccm.helper.val( message.text )   // falls Datensatz manipuliert ist.
   } ) );
 }
 ```
