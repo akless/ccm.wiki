@@ -163,8 +163,8 @@ onsubmit: function () {
   var value = ccm.helper.val( ccm.helper.find( self, 'input' ).val().trim() );
   if ( value === '' ) return;
   dataset.messages.push( { user: ..., text: value } );        // Lokale Aktualisierung
-  self.store.set( dataset, function () { self.render(); } );  // Aktualisierung im
-  return false;                                               // ccm-Datenspeicher
+  self.store.set( dataset, function () { self.render(); } );  // Aktualisierung im..
+  return false;                                               // ..ccm-Datenspeicher
 }
 ```
 
