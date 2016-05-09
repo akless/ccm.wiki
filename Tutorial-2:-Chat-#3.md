@@ -182,7 +182,7 @@ config: {
 },
 ```
 
-Die eingebundene user-Instanz steht uns nun über die Instanzvariable `user` zur Verfügung, diese können wir nun wie folgt einsetzen:
+Die eingebundene user-Instanz steht uns nun über die Instanzvariable `user` zur Verfügung und wir können sie beim Speichern einer neuen Eingabe wie folgt einsetzen:
 
 ```js
 onsubmit: function () {
