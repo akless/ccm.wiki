@@ -188,13 +188,15 @@ Die eingebundene user-Instanz steht uns nun über die Instanzvariable `user` zur
 onsubmit: function () {
   var value = ccm.helper.val( ccm.helper.find( self, 'input' ).val().trim() );
   if ( value === '' ) return;
-  self.user.login( function () {  // Nutzung der user-Instanz für Login und Ermittlung des
-    dataset.messages.push( { user: self.user.data().key, text: value } );  // Benutzernamens
+  self.user.login( function () {  // Nutzung der user-Instanz für Authentifizierung
+    dataset.messages.push( { user: self.user.data().key, text: value } );
     self.store.set( dataset, function () { self.render(); } );
   } );
   return false;
 }
 ```
+
+Mit der Anweisung `self.user.login` fordern wir zur Authentifizierung auf, falls der Benutzer noch nicht eingeloggt ist. Als ersten Parameter übergeben wir einen Callback, über den wir festlegen was nach erfolgreicher Authentifizierung ausgeführt werden soll. Im Callback befinden sich dann die beiden Anweisungen zum Speichern der neuen Nachricht. Dort geben wir diesmal auch den Benutzernamen an, den wir nun über die user-Instanz mit `self.user.data().key` ermitteln können.
 
 ### Layout
 ...
