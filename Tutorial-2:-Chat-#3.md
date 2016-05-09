@@ -108,6 +108,24 @@ for ( var i = 0; i < dataset.messages.length; i++ ) {
 }
 ```
 
+Für den anfangs beispielhaft angegebenen Datensatz würden wir im Moment die folgende HTML-Struktur erhalten:
+
+Im Frontend würden wir für unseren am Anfang des Tutorials beispielhaft angegebenen Datensatz nun die folgende HTML-Struktur erhalten:
+
+```html
+<div id="ccm-chat-1" class="ccm ccm-chat">
+  <div class="messages"></div>
+  <div class="message">
+    <div class="user">akless</div>
+    <div class="text">Hello, World!</div>
+  </div>
+  <div class="message">
+    <div class="user">akless</div>
+    <div>My second message.</div>
+  </div>
+</div>
+```
+
 ### Rendern des Eingabefelds
 ...
 
