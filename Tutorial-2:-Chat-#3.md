@@ -51,6 +51,19 @@ Durch den Aufruf von `self.html.get( 'main' )` erhalten wir unser main-Template.
 </div>
 ```
 
+### Selektieren eines inneren Webseitenbereichs
+Den durch die Verwendung des Templates entstandenen Bereich `<div class="messages">` wollen wir uns nun in einer privaten Variable merken, um künftig direkt darauf zugreifen zu können:
+
+```js
+function proceed( dataset ) {
+  element.html( ccm.helper.html( self.html.get( 'main' ) ) );
+  var messages = ccm.helper.find( self, '.messages' );         // private Variable
+  if ( callback ) callback();
+}
+```
+
+Zum Selektieren des Webseitenbereichs verwenden wir die Hilfsfunktion `ccm.helper.find`. Diese wichtige Hilfsfunktion stellt sicher, dass nur die von einer bestimmten _ccm_-Instanz erzeugten HTML-Tags selektierbar sind. Sind beispielsweise innerhalb einer Webseite mehrere Chats über unsere Komponente eingebunden, die von verschiedenen _ccm_-Instanzen verwaltet werden, wollen wir ja nur den Bereich `<div class="messages">` unserer _ccm_-Instanz selektieren. Auch wollen wir nicht Bereiche der Webseite selektieren, für die zufällig auch die HTML-Klasse `messages` vergeben wurde.
+
 ### Rendern der Nachrichten
 Als nächstes wollen wir in dem Bereich `<div class="messages">` die bisher im Chat gesendeten Nachrichten rendern. Hierzu merken wir uns diesen Bereich in einer privaten Variable als jQuery-Element, um direkt darauf zugreifen zu können und iterieren über die im angeforderten Datensatz enthaltenen Nachrichten. Für jede 
 
