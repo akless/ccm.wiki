@@ -96,14 +96,14 @@ for ( var i = 0; i < dataset.messages.length; i++ ) {
 }
 ```
 
-Durch die Verwendung der Hilfsfunktion `ccm.helper.val` sichergestellt, dass die im Datensatz enthaltenen Werte keine Skripte enthalten.
+Es kann allerdings nie ausgeschlossen werden, dass im Datensatz enthaltenen Werte manipuliert sind. Um eventuell enthaltene bösartige Skripte herauszufiltern, empfiehlt es sich grundsätzlich die in Datensätzen enthaltenen Werte vor ihrer Verwendung an die Hilfsfunktion `ccm.helper.val` zu übergeben:
 
 ```js
 for ( var i = 0; i < dataset.messages.length; i++ ) {
   var message = dataset.messages[ i ];
   messages_div.append( ccm.helper.html( self.html.get( 'message' ), {
     name: ccm.helper.val( message.user ),
-    text: ccm.helper.val( message.text, true )
+    text: ccm.helper.val( message.text )
   } ) );
 }
 ```
