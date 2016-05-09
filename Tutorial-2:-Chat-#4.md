@@ -22,7 +22,7 @@ Beim Speichern einer neuen Nachricht muss auch der Benutzername des Autoren der 
 config: {
   html:  [ ccm.store, { local: 'templates.json' } ],
   key:   'test',
-  store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/sandbox.js', store: 'chat' } ],
+  store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:808/sandbox.js', store: 'chat' } ],
   user:  [ ccm.instance, 'http://kaul.inf.h-brs.de/ccm/components/user.js' ]
 },
 ```
@@ -50,7 +50,7 @@ Im Frontend haben wir bereits genau die HTML-Struktur erreicht, die wir eingangs
 config: {
   html:  [ ccm.store, { local: 'templates.json' } ],
   key:   'test',
-  store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:8080/sandbox.js', store: 'chat' } ],
+  store: [ ccm.store, { url: 'ws://ccm.inf.h-brs.de:808/sandbox.js', store: 'chat' } ],
   style: [ ccm.load, 'style.css' ],  // Einbindung einer CSS-Datei
   user:  [ ccm.instance, 'http://kaul.inf.h-brs.de/ccm/components/user.js' ]
 },
