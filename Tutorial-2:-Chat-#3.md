@@ -126,7 +126,21 @@ Im Frontend würden wir für unseren am Anfang des Tutorials beispielhaft angege
 ```
 
 ### Rendern des Eingabefelds
-...
+Als nächstes wollen wir nun noch das Eingabefeld an den Inhalt von `<div class="messages">` durch die Verwendung unseres input-Templates anhängen:
+
+```js
+function proceed( dataset ) {
+  element.html( ccm.helper.html( self.html.get( 'main' ) ) );
+  var messages_div = ccm.helper.find( self, '.messages' );
+  for ( var i = 0; i < dataset.messages.length; i++ ) {...}
+  messages_div.append( ccm.helper.html( self.html.get( 'input' ), {
+    onsubmit: function () {...}
+  } ) );
+  if ( callback ) callback();
+}
+```
+
+Dabei ersetzen wir den im Template enthaltenen Platzhalter `%onsubmit%` durch eine anonyme Funktion, um das onSubmit-Event des Formulars festzulegen. Innerhalb dieser Funktion können wir im Folgenden nun angeben, was beim Abschicken einer neuen Nachricht passieren soll.
 
 ### Login/Logout
 ...
