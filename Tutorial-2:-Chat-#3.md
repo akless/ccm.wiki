@@ -156,7 +156,7 @@ Als erstes wird der im Eingabefeld eingetragene Wert in der privaten Variable `v
 Durch die Anweisung `if ( value === '' ) return;` werden nur nichtleere Eingaben akzeptiert. Sobald uns eine nichtleere Eingabe vorliegt, gilt es nun diese zu speichern. Das abschließende `return false;` verhindert, dass durch das Abschicken des Formulars die Seite neu geladen wird. 
 
 ### Speichern der neuen Eingabe
-Zum Speichern der Eingabe aktualisieren wir zunächst lokal den Datensatz, indem wir mittels `.push()` eine neue Nachricht, gemäß der von uns am Anfang des Tutorials definierten Datenstruktur, hinzufügen. Anschließend aktualisieren wir den Datensatz dann im _ccm_-Datenspeicher (und damit in der serverseitigen Datenbank) über dessen set-Methode, an die wir den lokal aktualisierten Datensatz und eine anonyme Funktion als Callback übergeben. Über den Callback lassen wir dann unsere _ccm_-Instanz den Webseitenbereich neu rendern, wodurch dann auch wieder der aktuellste Zustand des Chats dargestellt wird.
+Zum Speichern der Eingabe aktualisieren wir zunächst lokal den Datensatz, indem wir mittels `.push()` eine neue Nachricht, gemäß der von uns am Anfang des Tutorials definierten Datenstruktur, hinzufügen. Anschließend aktualisieren wir den Datensatz dann im _ccm_-Datenspeicher (und damit in der serverseitigen Datenbank) über dessen set-Methode, an die wir den lokal aktualisierten Datensatz und eine anonyme Funktion als Callback übergeben. Über den Callback lassen wir dann unsere _ccm_-Instanz den Webseitenbereich neu rendern, wodurch dann auch wieder der aktuellste Zustand des Chats dargestellt wird. Das ganze sieht dann so aus:
 
 ```js
 onsubmit: function () {
