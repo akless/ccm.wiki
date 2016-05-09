@@ -35,7 +35,7 @@ In der eingebundenen CSS-Datei können wir nun das CSS für die optische Gestalt
 
 Bei CSS-Regeln zur Gestaltung des Webseitenbereichs einer _ccm_-Instanz gilt es zu beachten, dass diese Regeln andere Webseitenbereiche per _ccm_-Konvention nicht beeinflussen dürfen. Jemand der eine Komponente einbettet, muss sich immer darauf verlassen können, dass diese nur Einfluss auf den ihr dabei zugewiesenen Webseitenbereich nimmt. Hält sich eine Komponente nicht daran, ohne darauf ausdrücklich in deren Dokumentation hinzuweisen, hat dies negative Auswirkungen auf die Akzeptanz und die Komponente wird im Zweifelsfall nicht mehr genutzt.
 
-Aus diesem Grund beginnt jede CSS-Regel mit der HTML-Klasse des Webseitenbereichs (in unserem Fall `ccm-chat`).
+Aus diesem Grund beginnt jede CSS-Regel mit der HTML-Klasse des Webseitenbereichs, die sich, wenn nicht anders konfiguriert, aus dem Präfix `ccm` und dem Namen der Komponente zusammensetzt, in unserem Fall also die HTML-Klasse `ccm-chat`. Zum Selektieren innerer HTML-Tags wird zudem der Kind-Selektor verwendet, um zu vermeiden, dass die CSS-Regeln Einfluss auf HTML-Tags nehmen, die von anderen in unserem Webseitenbereich eingebetteten Komponenten stammen. Man darf schließlich nicht vergessen, dass man jederzeit eine _ccm_-Komponente auch nachträglich noch in einen beliebigen Webseitenbereich einbetten kann. Das bedeutet, dass jemand beispielsweise nachträglich einen weiteren Chat in den Webseitenbereich für unser Eingabefeld einbetten könnte.
 
 
 ### Echtzeitkommunikation
