@@ -84,7 +84,7 @@ for ( var i = 0; i < dataset.messages.length; i++ ) {
 }
 ```
 
-In dem Template befinden sich allerdings noch die Platzhalter `%user%` und `%text%`, die noch durch konkrete Werte dynamisch zu ersetzen sind. Hierzu übergeben wir an `ccm.helper.html` ein Objekt als zweiten Parameter, in dem wir angeben welcher Platzhalter durch welchen Wert zu ersetzen ist:
+Im Template befinden sich allerdings noch die Platzhalter `%user%` und `%text%`, die noch durch konkrete Werte dynamisch zu ersetzen sind. Hierzu übergeben wir an `ccm.helper.html` ein Objekt als zweiten Parameter, in dem wir angeben welcher Platzhalter durch welchen Wert zu ersetzen ist:
 
 ```js
 for ( var i = 0; i < dataset.messages.length; i++ ) {
