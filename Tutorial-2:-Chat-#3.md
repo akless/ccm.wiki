@@ -112,14 +112,15 @@ Im Frontend würden wir für unseren am Anfang des Tutorials beispielhaft angege
 
 ```html
 <div id="ccm-chat-1" class="ccm ccm-chat">
-  <div class="messages"></div>
-  <div class="message">
-    <div class="user">akless</div>
-    <div class="text">Hello, World!</div>
-  </div>
-  <div class="message">
-    <div class="user">akless</div>
-    <div>My second message.</div>
+  <div class="messages">
+    <div class="message">
+      <div class="user">akless</div>
+      <div class="text">Hello, World!</div>
+    </div>
+    <div class="message">
+      <div class="user">akless</div>
+      <div>My second message.</div>
+    </div>
   </div>
 </div>
 ```
