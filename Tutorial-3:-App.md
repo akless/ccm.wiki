@@ -4,4 +4,4 @@ In diesem Tutorial wird gezeigt, wie durch Komposition von Komponenten eine _ccm
 
 ***
 
-[← Zurück zu Teil 4](Tutorial-2%3A-Chat %234)
+[← Zurück zu Tutorial 2 - Teil 4](Tutorial-2%3A-Chat %234)
