@@ -123,4 +123,4 @@ Voraussetzung ist, dass die `index.html`, `chat.js` und auch die _ccm_-Laufzeitu
 
 ***
 
-[← Zurück zu Teil 3](Tutorial-2%3A-Chat %233)
+[← Zurück zu Teil 3](Tutorial-2%3A-Chat %233) &nbsp;**|**&nbsp; [Weiter zu Tutorial 3 →](Tutorial-3%3A-App)
