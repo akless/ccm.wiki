@@ -41,7 +41,7 @@ Als nächstes überlegen wir uns die HTML-Struktur für den Webseitenbereich der
       <div class="text">
         <form>
           <input type="text" placeholder="Enter message here...">
-          <input type="submit">Send</button>
+          <input type="submit">Send</input>
         </form>
       </div>
     </div>
