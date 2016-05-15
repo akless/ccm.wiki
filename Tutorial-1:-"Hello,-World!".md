@@ -1,5 +1,3 @@
-<script src="https://kaul.inf.h-brs.de/ccm/ccm.js"></script>
-
 Dieses erste grundlegende Tutorial zeigt die Entwicklung einer ersten einfachen _ccm_-Komponente, die beim Einbetten in eine Webseite den Inhalt "Hello, World!" darstellt.
 
 ### Inhalt der JavaScript-Datei
