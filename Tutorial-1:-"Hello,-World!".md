@@ -1,6 +1,6 @@
 Dieses erste grundlegende Tutorial zeigt die Entwicklung einer ersten einfachen _ccm_-Komponente, die beim Einbetten in eine Webseite den Inhalt "Hello, World!" darstellt.
 
-Dieses Tutorial gibt es auch als [Slidecast](https://youtu.be/VxATyTZzfBc?list=PL6NxFEkdGguSKrnHXxiwtWoGnlLYGjUEW).
+[Hier](https://youtu.be/VxATyTZzfBc?list=PL6NxFEkdGguSKrnHXxiwtWoGnlLYGjUEW) gibt es das Tutorials auch als Slidecast
 
 ### Inhalt der JavaScript-Datei
 Die JavaScript-Datei einer Komponente besteht im Grunde nur aus einer einzigen Anweisung:
