@@ -34,4 +34,4 @@ Komponenten können generell von deren Entwicklern unter beliebige Lizenzen gest
 
 ***
 
-[← Zurück zur Startseite](Home) &nbsp;**|**&nbsp; [Weiter zur Laufzeitumgebung →](Laufzeitumgebung)
+[← Zurück zur Startseite](Home) &nbsp;**|**&nbsp; [Weiter zu Tutorial 1 →](Tutorial-1%3A-"Hello, World!")
