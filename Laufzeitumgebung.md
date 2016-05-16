@@ -17,7 +17,7 @@ ccm.setAttribute( 'src', 'ccm.js' );      // Pfadangabe wieder entsprechend zu e
 document.head.appendChild( ccm );
 ```
 
-In der Regel bieten die Webbrowser in ihren Entwicklerwerkzeugen eine Befehlszeile an, über die diese Anweisungen nachträglich für die Webseite abgeschickt werden können.
+In der Regel bieten die Webbrowser in ihren Entwicklerwerkzeugen eine Befehlszeile an, über die diese Anweisungen nach dem Laden der Webseite nachträglich abgeschickt werden können.
 
 Beim Laden der Webseite wird die JavaScript-Datei automatisch geladen und deren Inhalt ausgeführt.
 
