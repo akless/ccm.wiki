@@ -7,7 +7,6 @@ Bei der Laufzeitumgebung handelt es sich um eine kleine JavaScript-Datei (_ccm.j
 Durch die Einbindung in eine Webseite wird der in der JavaScript-Datei `ccm.js` enthaltene Code ausgeführt, durch den im globalen window-Objekt unter der Eigenschaft `ccm` das _ccm_-Objekt hinterlegt wird, über das auf die Services der Laufzeitumgebung zugegriffen werden kann.
 
 ### Einbindung in die Webseite
-
 Über einen `script`-Tag kann die Laufzeitumgebung in eine Webseite eingebunden werden:
 
 ```html
@@ -30,6 +29,9 @@ Hier eine Liste öffentlicher URL's, über welche die _ccm.js_ einbandbar ist (S
 * http://mkaul.github.io/ccm-components/ccm.js
 * http://kaul.inf.h-brs.de/ccm/ccm.js
 * https://kaul.inf.h-brs.de/ccm/ccm.js
+
+### Automatisches Nachladen von jQuery
+Da die Laufzeitumgebung als einzige Abhängigkeit die freie JavaScript-Bibliothek [jQuery](https://jquery.com/) verwendet, wird diese bei der Einbindung der Laufzeitumgebung in eine Webseite automatisch nachgeladen, falls jQuery noch nicht bereits in die Webseite eingebunden ist.
 
 ---
 
