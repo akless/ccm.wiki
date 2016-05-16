@@ -4,12 +4,18 @@ Die _ccm_-Laufzeitumgebung ist eine kleine JavaScript-Datei (_ccm.js_, ~20KB), d
 Über einen `script`-Tag kann die Laufzeitumgebung in eine Webseite eingebunden werden:
 
 ```html
-<!DOCTYPE html>
-<meta charset="utf-8">
 <script src="ccm.js"></script>  <!-- Einbindung der Laufzeitumgebung -->
 ```
 
 Sollte sich die Laufzeitumgebung `ccm.js` nicht im selben Ordner wie die html-Datei der Webseite befinden, ist eine entsprechende Pfadangabe zu ergänzen. Die Laufzeitumgebung muss nicht zwingend auf dem selben Server liegen, es kann also hier eine beliebige öffentliche URL angegeben werden, unter der jemand die `ccm.js` zur Verfügung gestellt hat. Über eine solche URL steht es auch jedem frei die `ccm.js` herunterzuladen und auf einem eigenen Server des Vertrauens selbst unter einer anderen öffentlichen URL bereitzustellen und diese darüber einzubinden, um nicht von fremden Servern und deren Verfügbarkeit abhängig zu sein.
+
+Die Laufzeitumgebung kann aber auch jederzeit nachträglich über diese JavaScript-Befehle in die Webseite eingebunden werden:
+
+```js
+ccm = document.createElement( 'script' );
+ccm.setAttribute( 'src', 'ccm.js' );      // Pfadangabe wieder entsprechend zu ergänzen
+document.head.appendChild( ccm );
+```
 
 Beim Laden der Webseite wird die JavaScript-Datei automatisch geladen und deren Inhalt ausgeführt.
 
