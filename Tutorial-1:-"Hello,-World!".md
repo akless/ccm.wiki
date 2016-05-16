@@ -10,7 +10,7 @@ Die JavaScript-Datei einer Komponente besteht im Grunde nur aus einer einzigen A
 ccm.component( {...} );
 ```
 
-Bei dieser Anweisung handelt es sich um einen Methodenaufruf, durch den die von der _ccm_-Laufzeitumgebung bereitgestellte Methode `ccm.component` aufgerufen wird. Über diese Methode kann eine neue Komponente definiert werden. Die auf diese Weise definierte Komponente wird dann in der Laufzeitumgebung registriert und kann von nun an innerhalb der Webseite verwendet werden. Die Komponente existiert innerhalb von _ccm_ in Form eines Objekts, das an die Methode als Parameter übergeben wird. Im Folgenden schauen wir uns nun genauer an, wie so ein Komponenten-Objekt aufgebaut ist und welche grundlegenden Möglichkeiten wir als Komponentenentwickler bei dessen Gestaltung haben.
+Bei dieser Anweisung handelt es sich um einen Methodenaufruf, durch den die von der [_ccm_-Laufzeitumgebung](Laufzeitumgebung) bereitgestellte Methode `ccm.component` aufgerufen wird. Über diese Methode kann eine neue Komponente definiert werden. Die auf diese Weise definierte Komponente wird dann in der [Laufzeitumgebung](Laufzeitumgebung) registriert und kann von nun an innerhalb der Webseite verwendet werden. Die Komponente existiert innerhalb von _ccm_ in Form eines Objekts, das an die Methode als Parameter übergeben wird. Im Folgenden schauen wir uns nun genauer an, wie so ein Komponenten-Objekt aufgebaut ist und welche grundlegenden Möglichkeiten wir als Komponentenentwickler bei dessen Gestaltung haben.
 
 ### Festlegung eines eindeutigen Namens
 Die erste Aufgabe eines Komponentenentwicklers ist es, für die eigene Komponente einen eindeutigen Namen festzulegen. Der Name einer Komponente ist per _ccm_-Konvention identisch mit dem Namen der JavaScript-Datei (ohne Dateiendung) und besteht nur aus Kleinbuchstaben, wobei der Unterstrich als Wortbegrenzungszeichen erlaubt ist. Der gewählte Name wird im Komponenten-Objekt unter der Eigenschaft `name` angegeben:
@@ -99,7 +99,7 @@ Durch die Erstellung einer kleinen HTML-Datei, die wir anschließend in einem Br
   ccm.render( 'blank.js' );
 </script>
 ```
-Voraussetzung ist, dass die `index.html`, `blank.js` und auch die _ccm_-Laufzeitumgebung `ccm.js` im selben Ordner liegen. Sonst sind entsprechende Pfadangaben zu ergänzen. Da wir in diesem Beispiel der Komponente bei der Einbettung keinen Webseitenbereich zuweisen, wird per default der Inhalt der gesamten Webseite, also der Inhalt des `body`-Tags, gestaltet.
+Voraussetzung ist, dass die `index.html`, `blank.js` und auch die [_ccm_-Laufzeitumgebung](Laufzeitumgebung) `ccm.js` im selben Ordner liegen. Sonst sind entsprechende Pfadangaben zu ergänzen. Da wir in diesem Beispiel der Komponente bei der Einbettung keinen Webseitenbereich zuweisen, wird per default der Inhalt der gesamten Webseite, also der Inhalt des `body`-Tags, gestaltet.
 
 ***
 
