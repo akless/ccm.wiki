@@ -49,4 +49,4 @@ Nach der Einbindung der Laufzeitumgebung in eine Webseite stehen über die Eigen
 
 ---
 
-[← Zurück zur Einstiegsseite](Home) &nbsp;**|**&nbsp; [Weiter zu Tutorial 1 →](Tutorial-1%3A-"Hello, World!")
+[← Zurück zur Einstiegsseite](Einstieg%3A-Was-ist-ccm%3F) &nbsp;**|**&nbsp; [Weiter zu Tutorial 1 →](Tutorial-1%3A-"Hello, World!")
