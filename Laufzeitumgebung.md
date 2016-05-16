@@ -67,8 +67,5 @@ ccm.dataset | Direktes ermitteln eines _ccm_-Datensatzes
 ### Versionsnummer
 Mit `ccm.version` kann die aktuelle Versionsnummer der eingebundenen _ccm_-Laufzeitumgebung abgefragt werden. Die Versionsnummer ist nach [Semantic Versionen 2.0.0](http://semver.org) aufgebaut.
 
-### Traversierung im _ccm_-Kontext
-...
-
 ### Hilfsfunktionen
 Der Namensraum `ccm.helper` enthält viele nützliche Hilfsfunktionen für Komponentenentwickler.
