@@ -19,7 +19,7 @@ document.head.appendChild( ccm );
 
 In der Regel bieten die Webbrowser in ihren Entwicklerwerkzeugen eine Befehlszeile an, über die diese Anweisungen nach dem Laden der Webseite nachträglich abgeschickt werden können.
 
-Beim Laden der Webseite wird die JavaScript-Datei automatisch geladen und deren Inhalt ausgeführt.
+Beim Einbinden der JavaScript-Datei `ccm.js` in eine Webseite wird deren enthaltener JavaScript-Code ausgeführt.
 
 
 Die Laufzeitumgebung stellt dann die Services zur Verfügung, über die dann _ccm_-Komponenten in die Webseite eingebettet werden können.
