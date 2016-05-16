@@ -39,6 +39,8 @@ Nach der Einbindung der Laufzeitumgebung in eine Webseite stehen über die Eigen
 #### Einbetten von Komponenten über `ccm.render`
 Über die Methode `ccm.render` kann eine _ccm_-Komponente in einen Webseitenbereich eingebettet werden.
 
+---
+
 * Öffentliche Eigenschaften
   * ccm.version
   * ccm.load
