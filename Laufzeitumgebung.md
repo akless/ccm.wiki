@@ -51,7 +51,3 @@ Nach der Einbindung der Laufzeitumgebung stehen über die öffentlichen Eigensch
   * ccm.dataset
   * ccm.context
   * ccm.helper
-
----
-
-[← Zurück zur Einstiegsseite](Einstieg%3A-Was-ist-ccm%3F) &nbsp;**|**&nbsp; [Weiter zu Tutorial 1 →](Tutorial-1%3A-"Hello, World!")
