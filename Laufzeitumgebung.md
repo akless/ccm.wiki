@@ -42,7 +42,7 @@ ccm.render | Einbettung einer _ccm_-Komponente
 ccm.instance | Erstellung einer _ccm_-Instanz
 ccm.component | Einbindung einer _ccm_-Komponente
 ccm.load | Laden von Ressourcen
-ccm.store | Erstellung eines _ccm_-Datenspeichers
+ccm.store | Nutzung eines _ccm_-Datenspeichers
 ccm.dataset | Direktes ermitteln eines _ccm_-Datensatzes
 
 #### Einbetten von Komponenten mit `ccm.render`
@@ -58,7 +58,7 @@ ccm.dataset | Direktes ermitteln eines _ccm_-Datensatzes
 #### Laden von Ressourcen mit `ccm.load`
 ...
 
-#### Erstellung eines _ccm_-Datenspeichers mit `ccm.store`
+#### Nutzung eines _ccm_-Datenspeichers mit `ccm.store`
 ...
 
 #### Direktes ermitteln eines _ccm_-Datensatzes mit `ccm.dataset`
