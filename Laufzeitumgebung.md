@@ -8,7 +8,6 @@ Durch die Einbindung in eine Webseite wird der in der JavaScript-Datei `ccm.js` 
 
 ### Einbindung in die Webseite
 
-#### Einbindung per `script`-Tag beim Laden der Webseite
 Über einen `script`-Tag kann die Laufzeitumgebung in eine Webseite eingebunden werden:
 
 ```html
@@ -26,6 +25,13 @@ document.head.appendChild( ccm );
 ```
 
 In der Regel bieten die Webbrowser in ihren Entwicklerwerkzeugen eine Befehlszeile an, über die diese Anweisungen nach dem Laden der Webseite nachträglich abgeschickt werden können.
+
+Öffentliche URL's, über die bisher die _ccm.js_ eingebunden werden kann:
+* http://mkaul.github.io/ccm-components/ccm.js
+* http://kaul.inf.h-brs.de/ccm/ccm.js
+* https://kaul.inf.h-brs.de/ccm/ccm.js
+
+---
 
 Inhalte:
 * Nachladen von jQuery
