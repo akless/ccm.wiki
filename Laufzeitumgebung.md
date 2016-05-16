@@ -7,6 +7,8 @@ Bei der Laufzeitumgebung handelt es sich um eine kleine JavaScript-Datei (_ccm.j
 Durch die Einbindung in eine Webseite wird der in der JavaScript-Datei `ccm.js` enthaltene Code ausgeführt, durch den im globalen window-Objekt unter der Eigenschaft `ccm` das _ccm_-Objekt hinterlegt wird, über das auf die Services der Laufzeitumgebung zugegriffen werden kann.
 
 ### Einbindung in die Webseite
+
+#### Einbindung per `script`-Tag beim Laden der Webseite
 Über einen `script`-Tag kann die Laufzeitumgebung in eine Webseite eingebunden werden:
 
 ```html
