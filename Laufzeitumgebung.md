@@ -55,6 +55,9 @@ Nach der Einbindung der Laufzeitumgebung stehen über die öffentlichen Eigensch
 #### Direktes ermitteln eines _ccm_-Datensatzes mit `ccm.dataset`
 ...
 
+### Versionsnummer
+Mit `ccm.version` kann die aktuelle Versionsnummer der eingebundenen Laufzeitumgebung abgefragt werden. Die Versionsnummer ist nach [Semantic Versionen 2.0.0](http://semver.org) aufgebaut.
+
 ---
 
 * Öffentliche Eigenschaften
