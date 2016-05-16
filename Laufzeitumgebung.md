@@ -43,7 +43,16 @@ Nach der Einbindung der Laufzeitumgebung stehen über die öffentlichen Eigensch
 #### Erstellung einer _ccm_-Instanz mit `ccm.instance`
 ...
 
-### Einbindung einer _ccm_-Komponente mit `ccm.component`
+#### Einbindung einer _ccm_-Komponente mit `ccm.component`
+...
+
+#### Laden von Ressourcen mit `ccm.load`
+...
+
+#### Erstellung eines _ccm_-Datenspeichers mit `ccm.store`
+...
+
+### Direkte Ermittlung eines Datensatzes mit `ccm.dataset`
 ...
 
 ---
