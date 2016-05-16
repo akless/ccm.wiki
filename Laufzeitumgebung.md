@@ -58,12 +58,8 @@ Nach der Einbindung der Laufzeitumgebung stehen über die öffentlichen Eigensch
 ### Versionsnummer
 Mit `ccm.version` kann die aktuelle Versionsnummer der eingebundenen _ccm_-Laufzeitumgebung abgefragt werden. Die Versionsnummer ist nach [Semantic Versionen 2.0.0](http://semver.org) aufgebaut.
 
+### Traversierung im _ccm_-Kontext
+...
+
 ### Hilfsfunktionen
 Der Namensraum `ccm.helper` enthält viele nützliche Hilfsfunktionen für Komponentenentwickler.
-
----
-
-* Öffentliche Eigenschaften
-  * ccm.version
-  * ccm.context
-  * ccm.helper
