@@ -1,6 +1,6 @@
 **... an dieser Seite wird noch gearbeitet ...**
 
-Die _ccm_-Laufzeitumgebung stellt die Services zur Verfügung, über die _ccm_-Komponenten innerhalb der Webseite verwendet werden, sowie weitere von _ccm_-Komponenten nutzbare Services.
+Die _ccm_-Laufzeitumgebung stellt Services zur Verfügung, über die _ccm_-Komponenten in einer Webseite verwendet werden, sowie weitere von _ccm_-Komponenten nutzbare Services.
 
 Die Laufzeitumgebung ist eine kleine JavaScript-Datei (_ccm.js_, ~20KB), die, wie jede andere JavaScript-Datei auch, _cross-domain_ und _on-demand_ über einen `script`-Tag in beliebigen Webseiten eingebunden werden kann.
 
