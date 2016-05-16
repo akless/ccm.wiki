@@ -36,7 +36,7 @@ Da die Laufzeitumgebung als einzige Abhängigkeit die freie JavaScript-Bibliothe
 ### Bereitgestellte Services
 Nach der Einbindung der Laufzeitumgebung in eine Webseite stehen über die Eigenschaften des in der globalen Variable `ccm` hinterlegten _ccm_-Objekts folgende Services zur Verfügung:
 
-#### Einbetten von Komponenten über `ccm.render`
+#### Einbetten von Komponenten mit `ccm.render`
 Über die Methode `ccm.render` kann eine _ccm_-Komponente in einen Webseitenbereich eingebettet werden.
 
 ---
