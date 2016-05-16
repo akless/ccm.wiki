@@ -119,7 +119,7 @@ Durch die Erstellung einer kleinen HTML-Datei, die wir anschließend in einem Br
 </script>
 ```
 
-Voraussetzung ist, dass die `index.html`, `chat.js` und auch die _ccm_-Laufzeitumgebung `ccm.js` im selben Ordner liegen. Sonst sind wie üblich entsprechende Pfadangaben zu ergänzen.
+Voraussetzung ist, dass die `index.html`, `chat.js` und auch die [_ccm_-Laufzeitumgebung](Laufzeitumgebung) `ccm.js` im selben Ordner liegen. Sonst sind wie üblich entsprechende Pfadangaben zu ergänzen.
 
 ***
 
