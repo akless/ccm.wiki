@@ -52,7 +52,7 @@ Nach der Einbindung der Laufzeitumgebung stehen über die öffentlichen Eigensch
 #### Erstellung eines _ccm_-Datenspeichers mit `ccm.store`
 ...
 
-#### Direkte Ermittlung eines Datensatzes mit `ccm.dataset`
+#### Direktes ermitteln eines _ccm_-Datensatzes mit `ccm.dataset`
 ...
 
 ---
