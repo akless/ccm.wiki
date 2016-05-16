@@ -52,18 +52,12 @@ Nach der Einbindung der Laufzeitumgebung stehen über die öffentlichen Eigensch
 #### Erstellung eines _ccm_-Datenspeichers mit `ccm.store`
 ...
 
-### Direkte Ermittlung eines Datensatzes mit `ccm.dataset`
+#### Direkte Ermittlung eines Datensatzes mit `ccm.dataset`
 ...
 
 ---
 
 * Öffentliche Eigenschaften
   * ccm.version
-  * ccm.load
-  * ccm.component
-  * ccm.instance
-  * ccm.render
-  * ccm.store
-  * ccm.dataset
   * ccm.context
   * ccm.helper
