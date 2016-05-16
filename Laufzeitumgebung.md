@@ -31,7 +31,7 @@ Hier eine Liste öffentlicher URL's, über welche die _ccm.js_ einbindbar ist (S
 * https://kaul.inf.h-brs.de/ccm/ccm.js
 
 ### Automatisches Nachladen von jQuery
-Da die Laufzeitumgebung als einzige Abhängigkeit die freie JavaScript-Bibliothek [jQuery](https://jquery.com/) verwendet, wird diese bei der Einbindung der Laufzeitumgebung in eine Webseite automatisch nachgeladen, falls jQuery zu diesem Zeitpunkt noch nicht bereits in die Webseite eingebunden ist.
+Da die Laufzeitumgebung als einzige Abhängigkeit die freie JavaScript-Bibliothek [jQuery](https://jquery.com/) benötigt, wird diese bei der Einbindung der Laufzeitumgebung in eine Webseite automatisch nachgeladen, falls jQuery zu diesem Zeitpunkt noch nicht bereits in die Webseite eingebunden ist.
 
 ### Bereitgestellte Services
 Nach der Einbindung der Laufzeitumgebung in eine Webseite können folgende Services genutzt werden:
