@@ -1,6 +1,8 @@
 **... an dieser Seite wird noch gearbeitet ...**
 
-Die _ccm_-Laufzeitumgebung ist eine kleine JavaScript-Datei (_ccm.js_, ~20KB), die, wie jede andere JavaScript-Datei auch, _cross-domain_ und _on-demand_ über einen `script`-Tag in beliebigen Webseiten eingebunden werden kann.
+Die _ccm_-Laufzeitumgebung stellt die Services zur Verfügung, über die _ccm_-Komponenten innerhalb der Webseite verwendet werden, sowie weitere von _ccm_-Komponenten nutzbare Services.
+
+Die Laufzeitumgebung ist eine kleine JavaScript-Datei (_ccm.js_, ~20KB), die, wie jede andere JavaScript-Datei auch, _cross-domain_ und _on-demand_ über einen `script`-Tag in beliebigen Webseiten eingebunden werden kann.
 
 Durch die Einbinden in eine Webseite wird der in der JavaScript-Datei `ccm.js` enthaltene JavaScript-Code ausgeführt, durch den im globalen window-Objekt unter der Eigenschaft `ccm` das _ccm_-Objekt hinterlegt wird, über das auf die Services der Laufzeitumgebung zugegriffen werden kann.
 
