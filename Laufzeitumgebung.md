@@ -45,25 +45,6 @@ ccm.load | Laden von Ressourcen
 ccm.store | Nutzung eines _ccm_-Datenspeichers
 ccm.dataset | Direktes ermitteln eines _ccm_-Datensatzes
 
-#### Einbetten von Komponenten mit `ccm.render`
-Über die Methode `ccm.render` kann eine _ccm_-Komponente in einen Webseitenbereich eingebettet werden.
-...
-
-#### Erstellung einer _ccm_-Instanz mit `ccm.instance`
-...
-
-#### Einbindung einer _ccm_-Komponente mit `ccm.component`
-...
-
-#### Laden von Ressourcen mit `ccm.load`
-...
-
-#### Nutzung eines _ccm_-Datenspeichers mit `ccm.store`
-...
-
-#### Direktes ermitteln eines _ccm_-Datensatzes mit `ccm.dataset`
-...
-
 ### Versionsnummer
 Mit `ccm.version` kann die aktuelle Versionsnummer der eingebundenen _ccm_-Laufzeitumgebung abgefragt werden. Die Versionsnummer ist nach [Semantic Versionen 2.0.0](http://semver.org) aufgebaut.
 
