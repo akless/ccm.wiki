@@ -38,6 +38,13 @@ Nach der Einbindung der Laufzeitumgebung stehen über die öffentlichen Eigensch
 
 #### Einbetten von Komponenten mit `ccm.render`
 Über die Methode `ccm.render` kann eine _ccm_-Komponente in einen Webseitenbereich eingebettet werden.
+...
+
+#### Erstellung einer _ccm_-Instanz mit `ccm.instance`
+...
+
+### Einbindung einer _ccm_-Komponente mit `ccm.component`
+...
 
 ---
 
