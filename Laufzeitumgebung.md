@@ -21,7 +21,7 @@ Die Laufzeitumgebung kann aber auch jederzeit nachträglich über die folgenden 
 
 ```js
 ccm = document.createElement( 'script' );
-ccm.setAttribute( 'src', 'ccm.js' );      // Pfadangabe ggf. entsprechend zu ergänzen
+ccm.setAttribute( 'src', 'ccm.js' );      // Pfadangabe ggf. entsprechend ergänzen
 document.head.appendChild( ccm );
 ```
 
