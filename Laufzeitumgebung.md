@@ -23,6 +23,8 @@ document.head.appendChild( ccm );
 
 In der Regel bieten die Webbrowser in ihren Entwicklerwerkzeugen eine Befehlszeile an, über die diese Anweisungen nach dem Laden der Webseite nachträglich abgeschickt werden können.
 
+### Bekannte öffentliche URL's
+
 Hier eine Liste öffentlicher URL's, über welche die _ccm.js_ einbindbar ist (_Stand: 16.05.2016_):
 * http://mkaul.github.io/ccm-components/ccm.js
 * http://kaul.inf.h-brs.de/ccm/ccm.js
