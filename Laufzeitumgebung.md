@@ -44,7 +44,6 @@ ccm.component | Einbindung einer _ccm_-Komponente
 ccm.load | Laden von Ressourcen
 ccm.store | Nutzung eines _ccm_-Datenspeichers
 ccm.dataset | Direktes ermitteln eines _ccm_-Datensatzes
-ccm.helper | Enthält viele nützlichen Hilfsfunktionen für Komponentenentwickler
 
 Genauere Informationen zur Verwendung der Services sind der [API](#api-der-laufzeitumgebung) zu entnehmen.
 
