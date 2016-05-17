@@ -23,4 +23,4 @@ Schnittstelle | Kurzbeschreibung
 --- | ---
 store.get | Ermittlung von Datensätzen
 store.set | Erstellung oder Aktualisierung eines Datensatzes
-store.der | Löschen eines Datensatzes
+store.del | Löschen eines Datensatzes
