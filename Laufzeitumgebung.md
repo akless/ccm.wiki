@@ -45,7 +45,7 @@ ccm.load | Laden von Ressourcen
 ccm.store | Nutzung eines _ccm_-Datenspeichers
 ccm.dataset | Direktes ermitteln eines _ccm_-Datensatzes
 
-Genauere Informationen zur Verwendung der Services sind der [API](https://kaul.inf.h-brs.de/ccm/api) zu entnehmen.
+Genauere Informationen zur Verwendung der Services sind der [[API][API]] zu entnehmen.
 
 ### Versionsnummer
 Mit `ccm.version` kann die aktuelle Versionsnummer der eingebundenen _ccm_-Laufzeitumgebung abgefragt werden. Die Versionsnummer ist nach [Semantic Versionen 2.0.0](http://semver.org) aufgebaut.
