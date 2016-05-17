@@ -55,3 +55,5 @@ Der Namensraum `ccm.helper` enthält viele nützliche Hilfsfunktionen für Kompo
 
 ### API der Laufzeitumgebung
 Genauere Informationen, wie die Services der Laufzeitumgebung konkret genutzt werden können, sind der [API](https://kaul.inf.h-brs.de/ccm/api) zu entnehmen.
+
+**Wichtig:** Die API ist noch nicht auf dem aktuellsten Stand. Bitte unbedingt Feedback geben an welchen Stellen am dringendsten nachgebessert werden muss.
