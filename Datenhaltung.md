@@ -1,0 +1,1 @@
+Die _ccm_-Laufzeitumgebung bietet Komponentenentwicklern einen Service für die Datenhaltung in Form der Methoden `ccm.store` und `ccm.dataset`. Mit der Methode `ccm.store` kann ein _ccm_-Datenspeicher genutzt werden, über den Daten in einer in einer von drei wählbaren Ebenen verwaltet werden können.
