@@ -12,3 +12,6 @@ Auf der zweiten Ebene werden die Daten in der clientseitigen Datenbank "IndexedD
 Auf der dritten Ebene werden die Daten in einer beliebigen serverseitigen Datenbank verwaltet. Die Daten werden hierzu per HTTP-Protokoll an eine frei wählbare Serverschnittstelle gesendet, welche die Daten an die Datenbank weiterreicht. Alternativ kann auch das Websocket-Protokoll verwendet werden, damit der Server die Clients selbstständig über neue Daten informieren kann. Dies ist vor allem für Echtzeitkommunikation interessant.
 
 Anders als bei den ersten beiden Ebenen sind die Daten hier nicht an einen bestimmten Client gebunden, wodurch die Anwender die Arbeit auch von einem anderen Client aus fortsetzen können. Auch bietet diese Ebene unterschiedlichen _ccm_-Komponenten die Möglichkeit indirekt Daten plattform- bzw. webseitenübergreifend miteinander austauschen, indem sie den selben _ccm_-Datenspeicher verwenden.
+
+### Ergebnis der `ccm.store`
+Der `ccm.store` kann ein Callback übergeben werden, der als Parameter den _ccm_-Datenspeicher in Form eines JavaScript-Objekts erhält. 
