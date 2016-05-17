@@ -17,7 +17,7 @@ Anders als bei den ersten beiden Ebenen sind die Daten hier nicht an einen besti
 Der Methode `ccm.store` kann ein Callback übergeben werden, dem als ersten Parameter der _ccm_-Datenspeicher in Form eines JavaScript-Objekts übergeben wird. Erfordert die Erstellung des Datenspeichers keine asynchrone Operation, wird das Ergebnis auch direkt als Rückgabewert der Methode geliefert. Im Zweifelsfall sollte aber immer mit dem Callback gearbeitet werden.
 
 ### Schnittstellen eines _ccm_-Datenspeichers
-Über das als Ergebnis erhaltene JavaScript-Objekt, das den ccm-Datenspeicher darstellt und im Folgenden `store` genannt wird, können über dessen öffentliche Eigenschaften auf folgende Schnittstellen zugegriffen werden:
+Über das als Ergebnis erhaltene JavaScript-Objekt, das den _ccm_-Datenspeicher darstellt und im Folgenden `store` genannt wird, können über dessen öffentliche Eigenschaften auf folgende Schnittstellen zugegriffen werden:
 
 Schnittstelle | Kurzbeschreibung
 --- | ---
