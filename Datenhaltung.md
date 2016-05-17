@@ -2,3 +2,5 @@ Die _ccm_-Laufzeitumgebung bietet Komponentenentwicklern einen Service für die 
 
 ### Datenebenen
 Auf der ersten Ebene werden die Daten in einem lokalen JavaScript-Objekt (JSON) verwaltet. Es handelt sich dadurch um flüchtige Daten, die beim Neuladen der Webseite wieder verloren gehen.
+
+Auf der zweiten Ebene werden die Daten in der clientseitigen Datenbank "IndexedDB" verwaltet. 
