@@ -24,3 +24,5 @@ Schnittstelle | Kurzbeschreibung
 store.get | Ermittlung von Datensätzen
 store.set | Erstellung oder Aktualisierung eines Datensatzes
 store.del | Löschen eines Datensatzes
+
+Genauere Informationen, wie die Schnittstellen des Datenspeichers konkret genutzt werden können, sind der [API](https://kaul.inf.h-brs.de/ccm/api) zu entnehmen.
