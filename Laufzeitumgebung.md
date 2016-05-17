@@ -51,5 +51,5 @@ Mit `ccm.version` kann die aktuelle Versionsnummer der eingebundenen _ccm_-Laufz
 ### Hilfsfunktionen
 Der Namensraum `ccm.helper` enthält viele nützliche Hilfsfunktionen für Komponentenentwickler.
 
-### API
+### API der Laufzeitumgebung
 Genauere Informationen, wie die Services der Laufzeitumgebung konkret genutzt werden können, sind der [API](https://kaul.inf.h-brs.de/ccm/api) zu entnehmen.
