@@ -13,7 +13,7 @@ ccm.component( {...} );
 Bei dieser Anweisung handelt es sich um einen Methodenaufruf, durch den die von der [_ccm_-Laufzeitumgebung](Laufzeitumgebung) bereitgestellte Methode `ccm.component` aufgerufen wird. Über diese Methode kann eine neue Komponente definiert werden. Die auf diese Weise definierte Komponente wird dann in der [Laufzeitumgebung](Laufzeitumgebung) registriert und kann von nun an innerhalb der Webseite verwendet werden. Die Komponente existiert innerhalb von _ccm_ in Form eines Objekts, das an die Methode als Parameter übergeben wird. Im Folgenden schauen wir uns nun genauer an, wie so ein Komponenten-Objekt aufgebaut ist und welche grundlegenden Möglichkeiten wir als Komponentenentwickler bei dessen Gestaltung haben.
 
 ### Festlegung eines eindeutigen Namens
-Die erste Aufgabe eines Komponentenentwicklers ist es, für die eigene Komponente einen eindeutigen Namen festzulegen. Der Name einer Komponente ist per _ccm_-Konvention identisch mit dem Namen der JavaScript-Datei (ohne Dateiendung) und besteht nur aus Kleinbuchstaben, wobei der Unterstrich als Wortbegrenzungszeichen erlaubt ist. Der gewählte Name wird im Komponenten-Objekt unter der Eigenschaft `name` angegeben:
+Die erste Aufgabe eines Komponentenentwicklers ist es, für die eigene Komponente einen eindeutigen Namen festzulegen. Der gewählte Name wird im Komponenten-Objekt unter der Eigenschaft `name` angegeben:
 
 ```js
 /** blank.js */
@@ -22,7 +22,7 @@ ccm.component( {
 } );
 ```
 
-Eine nicht zu unterschätzende Herausforderung ist es hier einen möglichst kurzen einprägsamen Namen zu wählen, der noch nicht bereits für eine andere Komponente vergeben wurde.
+Der Name einer Komponente besteht nur aus Kleinbuchstaben, wobei der Unterstrich als Wortbegrenzungszeichen erlaubt ist. Eine nicht zu unterschätzende Herausforderung ist es hier einen möglichst kurzen einprägsamen Namen zu wählen, der noch nicht bereits für eine andere Komponente vergeben wurde.
 
 ### Bauplan für _ccm_-Instanzen
 Damit eine Komponente innerhalb einer Webseite auch mehrfach konfliktfrei eingebettet werden kann, besitzt jede Komponente eine Klasse, aus der voneinander unabhängige Instanzen erzeugt werden können. Bei der Einbettung in eine Webseite wird aus der Komponente dann automatisch eine solche _ccm_-Instanz erzeugt, die dann den ihr zugewiesenen Webseitenbereich unabhängig von anderen _ccm_-Instanzen der selben Komponente gestaltet. Diese Klasse, die uns nun im Folgenden  sozusagen als Bauplan für _ccm_-Instanzen dient, wird im Komponenten-Objekt unter der Eigenschaft `Instance` in Form einer Funktion angegeben:
