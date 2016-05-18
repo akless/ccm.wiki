@@ -46,10 +46,10 @@ ccm.load | Laden von Ressourcen
 ccm.store | Nutzung eines [_ccm_-Datenspeichers](Datenhaltung)
 ccm.dataset | Direktes ermitteln eines _ccm_-Datensatzes
 
-Genauere Informationen und Beispiele zur Verwendung der Services sind der [API](https://kaul.inf.h-brs.de/ccm/api) zu entnehmen.
+Genauere Informationen und Beispiele zur Verwendung der Services sind der [API](http://akless.github.io/ccm-developer/api/) zu entnehmen.
 
 ### Versionsnummer
 Mit `ccm.version` kann die aktuelle Versionsnummer der eingebundenen _ccm_-Laufzeitumgebung abgefragt werden. Die Versionsnummer ist nach [Semantic Versionen 2.0.0](http://semver.org) aufgebaut.
 
 ### Hilfsfunktionen
-Der Namensraum `ccm.helper` enthält viele nützliche Hilfsfunktionen für Komponentenentwickler. Welche Hilfsfunktionen es wofür gibt und wie diese verwendet werden können, steht in der [API](https://kaul.inf.h-brs.de/ccm/api).
+Der Namensraum `ccm.helper` enthält viele nützliche Hilfsfunktionen für Komponentenentwickler. Welche Hilfsfunktionen es wofür gibt und wie diese verwendet werden können, steht in der [API](http://akless.github.io/ccm-developer/api/).
