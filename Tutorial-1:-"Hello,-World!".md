@@ -96,10 +96,10 @@ Durch die Erstellung einer kleinen HTML-Datei, die wir anschließend in einem Br
 <meta charset="utf-8">
 <script src="ccm.js"></script>
 <script>
-  ccm.render( 'blank.js' );
+  ccm.render( 'ccm.blank.js' );
 </script>
 ```
-Voraussetzung ist, dass die `index.html`, `blank.js` und auch die [_ccm_-Laufzeitumgebung](Laufzeitumgebung) `ccm.js` im selben Ordner liegen. Sonst sind entsprechende Pfadangaben zu ergänzen. Da wir in diesem Beispiel der Komponente bei der Einbettung keinen Webseitenbereich zuweisen, wird per default der Inhalt der gesamten Webseite, also der Inhalt des `body`-Tags, gestaltet.
+Voraussetzung ist, dass die `index.html`, `ccm.blank.js` und auch die [Laufzeitumgebung](Laufzeitumgebung) `ccm.js` im selben Ordner liegen. Sonst sind entsprechende Pfadangaben zu ergänzen. Da wir in diesem Beispiel der Komponente bei der Einbettung keinen Webseitenbereich zuweisen, wird per default der Inhalt der gesamten Webseite, also der Inhalt des `body`-Tags, gestaltet.
 
 ***
 
