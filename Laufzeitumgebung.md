@@ -43,7 +43,7 @@ ccm.render | Einbettung einer _ccm_-Komponente
 ccm.instance | Erstellung einer _ccm_-Instanz
 ccm.component | Einbindung einer _ccm_-Komponente
 ccm.load | Laden von Ressourcen
-ccm.store | Nutzung eines _ccm_-Datenspeichers
+ccm.store | Nutzung eines [_ccm_-Datenspeichers](Datenhaltung)
 ccm.dataset | Direktes ermitteln eines _ccm_-Datensatzes
 
 Genauere Informationen und Beispiele zur Verwendung der Services sind der [API](https://kaul.inf.h-brs.de/ccm/api) zu entnehmen.
