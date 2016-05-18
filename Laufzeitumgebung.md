@@ -52,9 +52,7 @@ Genauere Informationen und Beispiele zur Verwendung der Services sind der [API](
 Mit `ccm.version` kann die aktuelle Versionsnummer der eingebundenen _ccm_-Laufzeitumgebung abgefragt werden. Die Versionsnummer ist nach [Semantic Versionen 2.0.0](http://semver.org) aufgebaut.
 
 ### Hilfsfunktionen
-Der Namensraum `ccm.helper` enthält viele nützliche Hilfsfunktionen für Komponentenentwickler.
+Der Namensraum `ccm.helper` enthält viele nützliche Hilfsfunktionen für Komponentenentwickler. Genauere Informationen welche Hilfsfunktionen es gibt und wie diese verwendet werden, können der [API](https://kaul.inf.h-brs.de/ccm/api) entnommen werden.
 
 ### API der Laufzeitumgebung
 Genauere Informationen, wie die Services der Laufzeitumgebung konkret genutzt werden können, sind der [API](https://kaul.inf.h-brs.de/ccm/api) zu entnehmen.
-
-**Wichtig:** Die API ist noch nicht auf dem aktuellsten Stand. Bitte unbedingt Feedback geben an welchen Stellen am dringendsten nachgebessert werden muss.
