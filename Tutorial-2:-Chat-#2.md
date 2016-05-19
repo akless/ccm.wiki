@@ -4,7 +4,7 @@
 Es ist nun alles bereit um mit der Entwicklung der eigentlichen Chat-Komponente zu beginnen. Wir starten mit dem aus dem ersten Tutorial bereits bekannten Grundgerüst:
 
 ```js
-/** chat.js */
+/** ccm.chat.js */
 ccm.component( {
   name: 'chat',
   Instance: function () {
