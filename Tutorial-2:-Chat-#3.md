@@ -4,7 +4,7 @@
 Um den Webseitenbereich gestalten zu können, benötigen wir die vorbereiteten HTML-Templates. In der Standardkonfiguration  binden wir hierzu einen weiteren Datenspeicher ein, den wir mit den in der `templates.json` enthaltenen Datensätzen, also den HTML-Templates, initialisieren:
 
 ```js
-/** chat.js */
+/** ccm.chat.js */
 ccm.component( {
   name: 'chat',
   config: {
