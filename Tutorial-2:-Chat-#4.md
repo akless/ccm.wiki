@@ -16,14 +16,14 @@ onsubmit: function () {
 Zum Speichern der Eingabe aktualisieren wir zunächst lokal den Datensatz, indem wir mittels `.push()` eine neue Nachricht, gemäß der von uns eingangs definierten Datenstruktur, hinzufügen. Anschließend aktualisieren wir den Datensatz dann im _ccm_-Datenspeicher (und damit in der serverseitigen Datenbank) über dessen set-Methode, an die wir den lokal aktualisierten Datensatz und eine anonyme Funktion als Callback übergeben. Innerhalb des Callbacks lassen wir unsere _ccm_-Instanz den Webseitenbereich neu rendern, wodurch dann auch wieder der aktuellste Zustand des Chats dargestellt wird.
 
 ### Ermittlung des Benutzernamens
-Beim Speichern einer neuen Nachricht muss auch der Benutzername des Autoren der Nachricht angegeben werden. Um an diesen zu gelangen, binden wir über die Standardkonfiguration unserer Komponente eine Instanz der _ccm_-Komponente `user` ein, über die wir den Benutzer beim Abschicken einer neuen Nachricht zur Authentifizierung (falls noch nicht erfolgt) auffordern und den Benutzernamen ermitteln wollen:
+Beim Speichern einer neuen Nachricht muss auch der Benutzername des Autoren der Nachricht angegeben werden. Um an diesen zu gelangen, binden wir über die Standardkonfiguration unserer Komponente eine Instanz der _ccm_-Komponente `user2` ein, über die wir den Benutzer beim Abschicken einer neuen Nachricht zur Authentifizierung (falls noch nicht erfolgt) auffordern und den Benutzernamen ermitteln wollen:
 
 ```js
 config: {
   html:  [ ccm.store, { local: 'templates.json' } ],
   key:   'test',
   store: [ ccm.store, { url: 'ws://ccm2.inf.h-brs.de/index.js', store: 'chat' } ],
-  user:  [ ccm.instance, 'http://kaul.inf.h-brs.de/ccm/components/user.js' ]
+  user:  [ ccm.instance, 'http://kaul.inf.h-brs.de/ccm/components/user2.js' ]
 },
 ```
 
@@ -52,7 +52,7 @@ config: {
   key:   'test',
   store: [ ccm.store, { url: 'ws://ccm2.inf.h-brs.de/index.js', store: 'chat' } ],
   style: [ ccm.load, 'style.css' ],  // Einbindung einer CSS-Datei
-  user:  [ ccm.instance, 'http://kaul.inf.h-brs.de/ccm/components/user.js' ]
+  user:  [ ccm.instance, 'http://kaul.inf.h-brs.de/ccm/components/user2.js' ]
 },
 ```
 
