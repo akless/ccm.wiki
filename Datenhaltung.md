@@ -25,4 +25,4 @@ store.get | Ermittlung von Datensätzen
 store.set | Erstellung oder Aktualisierung eines Datensatzes
 store.del | Löschen eines Datensatzes
 
-Genauere Informationen, wie die Schnittstellen des Datenspeichers konkret genutzt werden können, sind der [API](http://akless.github.io/ccm-developer/api/) zu entnehmen.
+Genauere Informationen, wie die Schnittstellen des Datenspeichers konkret genutzt werden können, sind der [API](http://akless.github.io/ccm-developer/api/ccm/) zu entnehmen.
