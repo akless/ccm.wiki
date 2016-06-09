@@ -3,7 +3,7 @@ The [_ccm_ runtime environment](Runtime-Environment) provide a service for compo
 ### Choosable data levels
 
 #### Data Level 1: Javascript Object
-On the first level the data will be managed in an local JavaScript object (JSON). Es handelt sich dadurch um flüchtige Daten, die beim Neuladen der Webseite wieder verloren gehen.
+On the first level the data will be managed in an local JavaScript object. Than all managed data are fugitive data which are gone when webpage is reloaded.
 
 #### Ebene 2: IndexedDB
 Auf der zweiten Ebene werden die Daten in der clientseitigen Datenbank "IndexedDB" verwaltet. Die Daten stehen dadurch auch nach dem Neuladen der Webseite noch immer zur Verfügung, was besonders für Offlinefunktionalität interessant ist.
