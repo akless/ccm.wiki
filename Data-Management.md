@@ -7,6 +7,7 @@
   * [Data Level 2: IndexedDB](#data-level-2-indexeddb)
   * [Data Level 3: Serverside Database](#data-level-3-serverside-database)
 * [Server Interface](#server-interface)
+* [Supported Operations](#supported-operations)
 
 ### Introduction
 The [_ccm_ runtime environment](Runtime-Environment) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ data stores. A _ccm_ datastore can manage data sets in one of three [choosable data levels](#choosable-data-levels).
@@ -25,7 +26,7 @@ On the third level the data will be managed in any serverside database of choice
 ### Server Interface
 ...
 
-### Supported Operation
+### Supported Operations
 Operation  | L1: JavaScript Object | L2: IndexedDB | L3: MongoDB | L3: Redis
 ---------- |:---------------------:|:-------------:|:-----------:|:-------------:
 get(key)   | supported             | supported     | supported   | supported
