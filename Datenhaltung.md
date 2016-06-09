@@ -1,4 +1,4 @@
-The [_ccm_ runtime environment](Laufzeitumgebung) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This Methode allows the usage of _ccm_ datastores. ..., der Datensätze in einer von drei wählbaren [Datenebenen](#wählbare-datenebenen) verwaltet.
+The [_ccm_ runtime environment](Laufzeitumgebung) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This Methode allows the usage of _ccm_ data stores. ..., der Datensätze in einer von drei wählbaren [Datenebenen](#wählbare-datenebenen) verwaltet.
 
 ### Wählbare Datenebenen
 
