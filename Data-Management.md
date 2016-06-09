@@ -17,7 +17,7 @@ The [_ccm_ runtime environment](Runtime-Environment) provide a service for compo
 On the first level the data will be managed in an local JavaScript object. Than all managed data sets are fugitive data which are gone when webpage is reloaded.
 
 #### Data Level 2: IndexedDB
-On the second level the data will be managed in the clientside database [IndexedDB](https://en.wikipedia.org/wiki/Indexed_Database_API). Than all managed data sets are still there after page reload. This is specially interesting for offline functionality.
+On the second level the data will be managed in the clientside database [IndexedDB](https://en.wikipedia.org/wiki/Indexed_Database_API). Than all managed data is still there after page reload. This is specially interesting for offline functionality.
 
 #### Data Level 3: Serverside Database
 On the third level the data will be managed in any serverside database of choice. The server must have an [_ccm_ compatible interface](#server-interface). Than all managed data sets are stored persistent on a server and they are not bounded to a specific client.
