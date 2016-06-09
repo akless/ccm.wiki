@@ -8,7 +8,7 @@ On the first level the data will be managed in an local JavaScript object. Than 
 #### Data Level 2: IndexedDB
 On the second level the data will be managed in the clientside database IndexedDB. Than all managed data are still there after page reload. This is specially interesting for offline functionality.
 
-#### Ebene 3: Serverseitige Datenbank
+#### Data Level 3: Serverside Database
 Auf der dritten Ebene werden die Daten in einer beliebigen serverseitigen Datenbank verwaltet. Die Daten werden hierzu per HTTP-Protokoll an eine frei wählbare Serverschnittstelle gesendet, welche die Daten an die Datenbank weiterreicht. Alternativ kann auch das Websocket-Protokoll verwendet werden, damit der Server die Clients selbstständig über neue Daten informieren kann. Dies ist vor allem für Echtzeitkommunikation interessant.
 
 Anders als bei den ersten beiden Ebenen sind die Daten hier nicht an einen bestimmten Client gebunden, wodurch die Anwender die Arbeit auch von einem anderen Client aus fortsetzen können. Auch bietet diese Ebene unterschiedlichen _ccm_-Komponenten die Möglichkeit indirekt Daten plattform- bzw. webseitenübergreifend miteinander austauschen, indem sie den selben _ccm_-Datenspeicher verwenden.
