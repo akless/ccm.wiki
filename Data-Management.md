@@ -1,6 +1,6 @@
-The [_ccm_ runtime environment](Laufzeitumgebung) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ data stores. ..., der Datensätze in einer von drei wählbaren [Datenebenen](#wählbare-datenebenen) verwaltet.
+The [_ccm_ runtime environment](Laufzeitumgebung) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ data stores. A _ccm_ datastore can manage data sets in one of three choosable data levels.
 
-### Wählbare Datenebenen
+### Choosable data levels
 
 #### Ebene 1: Lokales JavaScript-Objekt
 Auf der ersten Ebene werden die Daten in einem lokalen JavaScript-Objekt (JSON) verwaltet. Es handelt sich dadurch um flüchtige Daten, die beim Neuladen der Webseite wieder verloren gehen.
