@@ -25,7 +25,7 @@ Auf der dritten Ebene werden die Daten in einer beliebigen serverseitigen Datenb
 
 Anders als bei den ersten beiden Ebenen sind die Daten hier nicht an einen bestimmten Client gebunden, wodurch die Anwender die Arbeit auch von einem anderen Client aus fortsetzen können. Auch bietet diese Ebene unterschiedlichen _ccm_-Komponenten die Möglichkeit indirekt Daten plattform- bzw. webseitenübergreifend miteinander austauschen, indem sie den selben _ccm_-Datenspeicher verwenden.
 
-### _ccm_ Compatible Interface
+### Server Interface
 ...
 
 ### Supported Operation
