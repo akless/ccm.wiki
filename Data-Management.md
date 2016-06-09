@@ -2,7 +2,7 @@ The [_ccm_ runtime environment](Runtime-Environment) provide a service for compo
 
 ### Choosable data levels
 
-#### Data Level 1: Local Javascript Object
+#### Data Level 1: Javascript Object
 Auf der ersten Ebene werden die Daten in einem lokalen JavaScript-Objekt (JSON) verwaltet. Es handelt sich dadurch um flüchtige Daten, die beim Neuladen der Webseite wieder verloren gehen.
 
 #### Ebene 2: IndexedDB
