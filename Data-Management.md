@@ -9,9 +9,14 @@ On the first level the data will be managed in an local JavaScript object. Than 
 On the second level the data will be managed in the clientside database IndexedDB. Than all managed data are still there after page reload. This is specially interesting for offline functionality.
 
 #### Data Level 3: Serverside Database
+On the third level the data will be managed in any serverside database of choice. The server must provide an _ccm_ compatible interface.
+
 Auf der dritten Ebene werden die Daten in einer beliebigen serverseitigen Datenbank verwaltet. Die Daten werden hierzu per HTTP-Protokoll an eine frei wählbare Serverschnittstelle gesendet, welche die Daten an die Datenbank weiterreicht. Alternativ kann auch das Websocket-Protokoll verwendet werden, damit der Server die Clients selbstständig über neue Daten informieren kann. Dies ist vor allem für Echtzeitkommunikation interessant.
 
 Anders als bei den ersten beiden Ebenen sind die Daten hier nicht an einen bestimmten Client gebunden, wodurch die Anwender die Arbeit auch von einem anderen Client aus fortsetzen können. Auch bietet diese Ebene unterschiedlichen _ccm_-Komponenten die Möglichkeit indirekt Daten plattform- bzw. webseitenübergreifend miteinander austauschen, indem sie den selben _ccm_-Datenspeicher verwenden.
+
+### _ccm_ Compatible Interface
+...
 
 ### Ergebnis der `ccm.store`
 Der Methode `ccm.store` kann ein Callback übergeben werden, dem als ersten Parameter der _ccm_-Datenspeicher in Form eines JavaScript-Objekts übergeben wird. Erfordert die Erstellung des Datenspeichers keine asynchrone Operation, wird das Ergebnis auch direkt als Rückgabewert der Methode geliefert. Im Zweifelsfall sollte aber immer mit dem Callback gearbeitet werden.
