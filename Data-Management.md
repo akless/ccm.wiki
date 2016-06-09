@@ -2,7 +2,7 @@
 
 ### Table Of Contents
 * [Introduction](#introduction)
-* Choosable Data Levels
+* [Choosable Data Levels](#choosable-data-levels)
   * Data Level 1: Javascript Object
   * Data Level 2: IndexedDB
   * Data Level 3: Serverside Database
