@@ -3,9 +3,9 @@
 ### Table Of Contents
 * [Introduction](#introduction)
 * [Choosable Data Levels](#choosable-data-levels)
-  * Data Level 1: Javascript Object
-  * Data Level 2: IndexedDB
-  * Data Level 3: Serverside Database
+  * [Data Level 1: Javascript Object](#data-level-1-javascript-object)
+  * [Data Level 2: IndexedDB](#data-level-2-indexeddb)
+  * [Data Level 3: Serverside Database](#data-level-3-serverside-database)
 
 ### Introduction
 The [_ccm_ runtime environment](Runtime-Environment) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ data stores. A _ccm_ datastore can manage data sets in one of three [choosable data levels](#choosable-data-levels).
