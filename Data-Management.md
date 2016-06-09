@@ -30,6 +30,8 @@ Operation | L1: JavaScript Object | L2: IndexedDB | L3: MongoDB | L3: Redis
 --------- |:---------------------:|:-------------:|:-----------:|:-------------:
 get(key)  | supported             | supported     | supported   | supported
 get({})   | supported             | -             | supported   | -
+set({})   | supported             | supported     | supported   | supported
+del(key)  | supported             | supported     | supported   | supported
 
 
 ***
