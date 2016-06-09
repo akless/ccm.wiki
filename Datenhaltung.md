@@ -1,4 +1,4 @@
-Die [_ccm_-Laufzeitumgebung](Laufzeitumgebung) bietet Komponentenentwicklern einen Service für die Datenhaltung. Über die Methoden `ccm.store` kann dieser Service genutzt werden. Sie ermöglicht die Nutzung eines _ccm_-Datenspeichers, der Datensätze in einer von drei wählbaren Datenebenen verwaltet.
+Die [_ccm_-Laufzeitumgebung](Laufzeitumgebung) bietet Komponentenentwicklern einen Service für die Datenhaltung. Über die Methode `ccm.store` kann dieser Service genutzt werden. Sie ermöglicht die Nutzung eines _ccm_-Datenspeichers, der Datensätze in einer von drei wählbaren Datenebenen verwaltet.
 
 ### Wählbare Datenebenen
 
