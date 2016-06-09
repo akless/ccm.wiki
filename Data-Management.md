@@ -18,6 +18,9 @@ Anders als bei den ersten beiden Ebenen sind die Daten hier nicht an einen besti
 ### _ccm_ Compatible Interface
 ...
 
+### Supported Operation
+... (table)
+
 ### Ergebnis der `ccm.store`
 Der Methode `ccm.store` kann ein Callback übergeben werden, dem als ersten Parameter der _ccm_-Datenspeicher in Form eines JavaScript-Objekts übergeben wird. Erfordert die Erstellung des Datenspeichers keine asynchrone Operation, wird das Ergebnis auch direkt als Rückgabewert der Methode geliefert. Im Zweifelsfall sollte aber immer mit dem Callback gearbeitet werden.
 
