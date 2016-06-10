@@ -10,31 +10,31 @@
 * [Server Interface](#server-interface)
 
 ### Introduction
-The [_ccm_ runtime environment](Runtime-Environment) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ data stores. A _ccm_ datastore can manage data sets in one of three [choosable data levels](#choosable-data-levels).
+The [_ccm_ runtime environment](Runtime-Environment) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ datastores. A _ccm_ datastore can manage datasets in one of three [choosable data levels](#choosable-data-levels).
 
 ### Choosable Data Levels
 
 #### Data Level 1: Javascript Object
-On the first level the data will be managed in an local JavaScript object. Than all managed data sets are fugitive data which are gone when webpage is reloaded.
+On the first level the data will be managed in an local JavaScript object. Than all managed datasets are fugitive data which are gone when webpage is reloaded.
 
 #### Data Level 2: IndexedDB
 On the second level the data will be managed in the clientside database [IndexedDB](https://en.wikipedia.org/wiki/Indexed_Database_API). Than all managed data is still there after page reload. This is specially interesting for offline functionality.
 
 #### Data Level 3: Server-side Database
-On the third level the data will be managed in any server-side database of choice. The server must have an [_ccm_ compatible interface](#server-interface). Than all managed data sets are stored persistent on a server and they are not bounded to a specific client.
+On the third level the data will be managed in any server-side database of choice. The server must have an [_ccm_ compatible interface](#server-interface). Than all managed datasets are stored persistent on a server and they are not bounded to a specific client.
 
 ### Supported Operations
-A _ccm_ data store supports the following operation:
+A _ccm_ datastore supports the following operation:
 
 Operation  | Description
----------- | -----------------------------------------------------
-get(key)   | Get a single data set with the given key.
-get(query) | Get all data sets that matches the given query.
-set(data)  | Create a new data set that contains the given data.
-set(prio)  | Updates a existing data set with given priority data.
-del(key)   | Delete a existing data set with given key.
+---------- | ----------------------------------------------------
+get(key)   | Get a single dataset with the given key.
+get(query) | Get all datasets that matches the given query.
+set(data)  | Create a new dataset that contains the given data.
+set(prio)  | Updates a existing dataset with given priority data.
+del(key)   | Delete a existing dataset with given key.
 
-For more details how to use these operations see the [type definition to a _ccm_ data store](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.store) in the [API](http://akless.github.io/ccm-developer/api/ccm/) of the [_ccm_ runtime environment](runtime-environment). Here you see which data level supports which operations:
+For more details how to use these operations see the [type definition to a _ccm_ datastore](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.store) in the [API](http://akless.github.io/ccm-developer/api/ccm/) of the [_ccm_ runtime environment](runtime-environment). Here you see which data level supports which operations:
 
 Operation  | L1: JavaScript Object | L2: IndexedDB | L3: Redis   | L3: MongoDB
 ---------- |:---------------------:|:-------------:|:-----------:|:------------:
