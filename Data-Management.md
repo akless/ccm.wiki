@@ -26,13 +26,13 @@ On the third level the data will be managed in any serverside database of choice
 ### Supported Operations
 A _ccm_ data store supports the following operation:
 
-Operation  |
----------- | -----
-get(key)   |
-get(query) |
-set({})    |
-set({key}) |
-det()      |
+Operation  | Description
+---------- | -----------------------------------------------------
+get(key)   | Get a single data set with the given key.
+get(query) | Get all data sets that matches the given query.
+set(data)  | Create a new data set that contains the given data.
+set(prio)  | Updates a existing data set with given priority data.
+del(key)   | Delete a existing data set with given key.
 
 For more details how to use these operations see the [type definition to a _ccm_ data store](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.store) in the [API](http://akless.github.io/ccm-developer/api/ccm/) of the [_ccm_ runtime environment](runtime-environment).
 
@@ -40,8 +40,8 @@ Operation  | L1: JavaScript Object | L2: IndexedDB | L3: Redis  | L3: MongoDB
 ---------- |:---------------------:|:-------------:|:----------:|:-----------:
 get(key)   | supported             | supported     | supported  | supported
 get(query) | supported             | -             | -          | supported
-set({})    | supported             | supported     | supported  | supported
-set({key}) | supported             | supported     | supported* | supported**
+set(data)  | supported             | supported     | supported  | supported
+set(prio)  | supported             | supported     | supported* | supported**
 del()      | supported             | supported     | supported  | supported
 
 \* no partial update (updates always complete dataset)
