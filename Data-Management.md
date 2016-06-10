@@ -27,13 +27,16 @@ On the third level the data will be managed in any serverside database of choice
 ...
 
 ### Supported Operations
-Operation  | L1: JavaScript Object | L2: IndexedDB | L3: MongoDB | L3: Redis
----------- |:---------------------:|:-------------:|:-----------:|:-------------:
-get(key)   | supported             | supported     | supported   | supported
-get(query) | supported             | -             | supported   | -
-set()      | supported             | supported     | supported   | supported
-del()      | supported             | supported     | supported   | supported
+Operation  | L1: JavaScript Object | L2: IndexedDB | L3: Redis  | L3: MongoDB
+---------- |:---------------------:|:-------------:|:----------:|:-----------:
+get(key)   | supported             | supported     | supported  | supported
+get(query) | supported             | -             | -          | supported
+set({})    | supported             | supported     | supported  | supported
+set({key}) | supported             | supported     | supported* | supported**
+del()      | supported             | supported     | supported  | supported
 
+* no partial update (updates always complete dataset)
+** support deep partial updates (with dot notation)
 
 ***
 
