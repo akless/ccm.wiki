@@ -5,7 +5,7 @@
 * [Choosable Data Levels](#choosable-data-levels)
   * [Data Level 1: Javascript Object](#data-level-1-javascript-object)
   * [Data Level 2: IndexedDB](#data-level-2-indexeddb)
-  * [Data Level 3: Serverside Database](#data-level-3-serverside-database)
+  * [Data Level 3: Server-side Database](#data-level-3-server-side-database)
 * [Supported Operations](#supported-operations)
 * [Server Interface](#server-interface)
 
@@ -20,8 +20,8 @@ On the first level the data will be managed in an local JavaScript object. Than 
 #### Data Level 2: IndexedDB
 On the second level the data will be managed in the clientside database [IndexedDB](https://en.wikipedia.org/wiki/Indexed_Database_API). Than all managed data is still there after page reload. This is specially interesting for offline functionality.
 
-#### Data Level 3: Serverside Database
-On the third level the data will be managed in any serverside database of choice. The server must have an [_ccm_ compatible interface](#server-interface). Than all managed data sets are stored persistent on a server and they are not bounded to a specific client.
+#### Data Level 3: Server-side Database
+On the third level the data will be managed in any server-side database of choice. The server must have an [_ccm_ compatible interface](#server-interface). Than all managed data sets are stored persistent on a server and they are not bounded to a specific client.
 
 ### Supported Operations
 A _ccm_ data store supports the following operation:
@@ -47,6 +47,8 @@ del(key)   | supported             | supported     | supported  | supported
 \* no partial update (updates always complete dataset)
 
 \** support deep partial updates (with dot notation)
+
+Note that on data level 3 the server not only can have Redis and MongoDB as database. This are only common examples. For example the server-side database must not be an NoSQL database.
 
 ### Server Interface
 ...
