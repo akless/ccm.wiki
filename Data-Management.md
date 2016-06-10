@@ -48,7 +48,7 @@ del(key)   | supported             | supported     | supported   | supported
 \** no partial update (updates always complete dataset)  
 \*** support deep partial updates (with dot notation)  
 
-Note that on data level 3 the server not only can have Redis and MongoDB as database. This are only common examples. For example the server-side database must not be an NoSQL database. Which of the operations other databases support depends much on the [server interface](server-interface).
+Note that on data level 3 the server not only can have Redis and MongoDB as database. This are only common examples. For example the server-side database must not be an NoSQL database. Which of the operations other databases support depends mainly on the [server interface](server-interface).
 
 ### Server Interface
 ...
