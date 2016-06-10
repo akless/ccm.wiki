@@ -35,8 +35,8 @@ set({})    | supported             | supported     | supported  | supported
 set({key}) | supported             | supported     | supported* | supported**
 del()      | supported             | supported     | supported  | supported
 
-* no partial update (updates always complete dataset)
-** support deep partial updates (with dot notation)
+ * no partial update (updates always complete dataset)
+ ** support deep partial updates (with dot notation)
 
 ***
 
