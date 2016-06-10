@@ -34,7 +34,7 @@ set({})    |
 set({key}) |
 det()      |
 
-For more details how to use this operations see the [type definition to a _ccm_ data store](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.store) in the [API](http://akless.github.io/ccm-developer/api/ccm/) of the [_ccm_ runtime environment](runtime-environment).
+For more details how to use these operations see the [type definition to a _ccm_ data store](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.store) in the [API](http://akless.github.io/ccm-developer/api/ccm/) of the [_ccm_ runtime environment](runtime-environment).
 
 Operation  | L1: JavaScript Object | L2: IndexedDB | L3: Redis  | L3: MongoDB
 ---------- |:---------------------:|:-------------:|:----------:|:-----------:
