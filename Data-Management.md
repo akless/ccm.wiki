@@ -36,17 +36,19 @@ del(key)   | Delete a existing data set with given key.
 
 For more details how to use these operations see the [type definition to a _ccm_ data store](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.store) in the [API](http://akless.github.io/ccm-developer/api/ccm/) of the [_ccm_ runtime environment](runtime-environment). Here you see which data level supports which operations:
 
-Operation  | L1: JavaScript Object | L2: IndexedDB | L3: Redis  | L3: MongoDB
----------- |:---------------------:|:-------------:|:----------:|:-----------:
-get(key)   | supported             | supported     | supported  | supported
-get(query) | supported             | -             | -          | supported
-set(data)  | supported             | supported     | supported  | supported
-set(prio)  | supported             | supported     | supported* | supported**
-del(key)   | supported             | supported     | supported  | supported
+Operation  | L1: JavaScript Object | L2: IndexedDB | L3: Redis   | L3: MongoDB
+---------- |:---------------------:|:-------------:|:-----------:|:------------:
+get(key)   | supported             | supported     | supported   | supported
+get(query) | supported             | -             | -           | supported*
+set(data)  | supported             | supported     | supported   | supported
+set(prio)  | supported             | supported     | supported** | supported***
+del(key)   | supported             | supported     | supported   | supported
 
-\* no partial update (updates always complete dataset)
+\* all specific MongoDB queries are possible
 
-\** support deep partial updates (with dot notation)
+\** no partial update (updates always complete dataset)
+
+\*** support deep partial updates (with dot notation)
 
 Note that on data level 3 the server not only can have Redis and MongoDB as database. This are only common examples. For example the server-side database must not be an NoSQL database.
 
