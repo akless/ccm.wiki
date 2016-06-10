@@ -42,7 +42,7 @@ get(key)   | supported             | supported     | supported  | supported
 get(query) | supported             | -             | -          | supported
 set(data)  | supported             | supported     | supported  | supported
 set(prio)  | supported             | supported     | supported* | supported**
-del()      | supported             | supported     | supported  | supported
+del(key)   | supported             | supported     | supported  | supported
 
 \* no partial update (updates always complete dataset)
 
