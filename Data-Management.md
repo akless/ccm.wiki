@@ -44,11 +44,9 @@ set(data)  | supported             | supported     | supported   | supported
 set(prio)  | supported             | supported     | supported** | supported***
 del(key)   | supported             | supported     | supported   | supported
 
-\* all specific MongoDB queries are possible
-
-\** no partial update (updates always complete dataset)
-
-\*** support deep partial updates (with dot notation)
+\* all specific MongoDB queries are possible  
+\** no partial update (updates always complete dataset)  
+\*** support deep partial updates (with dot notation)  
 
 Note that on data level 3 the server not only can have Redis and MongoDB as database. This are only common examples. For example the server-side database must not be an NoSQL database.
 
