@@ -6,8 +6,8 @@
   * [Data Level 1: Javascript Object](#data-level-1-javascript-object)
   * [Data Level 2: IndexedDB](#data-level-2-indexeddb)
   * [Data Level 3: Serverside Database](#data-level-3-serverside-database)
-* [Server Interface](#server-interface)
 * [Supported Operations](#supported-operations)
+* [Server Interface](#server-interface)
 
 ### Introduction
 The [_ccm_ runtime environment](Runtime-Environment) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ data stores. A _ccm_ datastore can manage data sets in one of three [choosable data levels](#choosable-data-levels).
@@ -23,10 +23,19 @@ On the second level the data will be managed in the clientside database [Indexed
 #### Data Level 3: Serverside Database
 On the third level the data will be managed in any serverside database of choice. The server must have an [_ccm_ compatible interface](#server-interface). Than all managed data sets are stored persistent on a server and they are not bounded to a specific client.
 
-### Server Interface
-...
-
 ### Supported Operations
+A _ccm_ data store supports the following operation:
+
+Operation  |
+---------- | -----
+get(key)   |
+get(query) |
+set({})    |
+set({key}) |
+det()      |
+
+For more details how to use this operations see the [type definition to a _ccm_ data store](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.store) in the [API](http://akless.github.io/ccm-developer/api/ccm/) of the [_ccm_ runtime environment](runtime-environment).
+
 Operation  | L1: JavaScript Object | L2: IndexedDB | L3: Redis  | L3: MongoDB
 ---------- |:---------------------:|:-------------:|:----------:|:-----------:
 get(key)   | supported             | supported     | supported  | supported
@@ -38,6 +47,9 @@ del()      | supported             | supported     | supported  | supported
 \* no partial update (updates always complete dataset)
 
 \** support deep partial updates (with dot notation)
+
+### Server Interface
+...
 
 ***
 
