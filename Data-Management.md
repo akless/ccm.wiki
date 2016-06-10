@@ -34,7 +34,7 @@ set(data)  | Create a new data set that contains the given data.
 set(prio)  | Updates a existing data set with given priority data.
 del(key)   | Delete a existing data set with given key.
 
-For more details how to use these operations see the [type definition to a _ccm_ data store](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.store) in the [API](http://akless.github.io/ccm-developer/api/ccm/) of the [_ccm_ runtime environment](runtime-environment).
+For more details how to use these operations see the [type definition to a _ccm_ data store](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.store) in the [API](http://akless.github.io/ccm-developer/api/ccm/) of the [_ccm_ runtime environment](runtime-environment). Here you see which data level supports which operations:
 
 Operation  | L1: JavaScript Object | L2: IndexedDB | L3: Redis  | L3: MongoDB
 ---------- |:---------------------:|:-------------:|:----------:|:-----------:
