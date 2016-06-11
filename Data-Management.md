@@ -10,6 +10,8 @@
 * [Supported Operations](#supported-operations)
 * [Server Interface](#server-interface)
 * [Usable Network Protocols](#usable-network-protocols)
+* [Data Dependencies](#data-dependencies)
+* [Caching](#caching)
 
 ### Introduction
 The [_ccm_ runtime environment](Runtime-Environment) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ datastores. A _ccm_ datastore can manage datasets in one of three [choosable data levels](#choosable-data-levels).
@@ -77,6 +79,13 @@ Note that on data level 3 the server not only can have Redis and MongoDB as data
 
 ### Usable Network Protocols
 ...
+
+### Data Dependencies
+...
+
+### Caching
+...
+
 
 ***
 
