@@ -18,16 +18,16 @@ Example
 var store = ccm.store();
 
 // create new dataset with unique key 'test'
-store.set( { key: 'test', value: 4711 } );
+var dataset = store.set( { key: 'test', value: 4711 } );
 
 // get created dataset
-store.get( 'test', function ( dataset ) { console.log( dataset ); } );
+var result_dataset = store.get( 'test' );
 
 // update created dataset
-store.set( { key: 'test', value: 'foo' }, function ( updated_dataset ) { console.log( updated_dataset ); } );
+updated_dataset = store.set( { key: 'test', value: 'foo' } );
 
 // delete created dataset
-store.del( 'test', function ( deleted_dataset ) { console.log( deleted_dataset ); } );
+deleted_dataset = store.del( 'test' );
 ```
 
 ### Choosable Data Levels
