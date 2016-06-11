@@ -2,6 +2,7 @@
 
 ### Table Of Contents
 * [Introduction](#introduction)
+* [Usage Example](#usage-example)
 * [Choosable Data Levels](#choosable-data-levels)
   * [Data Level 1: Javascript Object](#data-level-1-javascript-object)
   * [Data Level 2: IndexedDB](#data-level-2-indexeddb)
@@ -12,7 +13,9 @@
 ### Introduction
 The [_ccm_ runtime environment](Runtime-Environment) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ datastores. A _ccm_ datastore can manage datasets in one of three [choosable data levels](#choosable-data-levels).
 
-Example
+#### Usage Example
+The following code shows an simple example of working with a _ccm_ datastore.
+
 ```js
 // create a empty local datastore of data level 1
 var store = ccm.store();
