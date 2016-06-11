@@ -90,21 +90,3 @@ Note that on data level 3 the server not only can have Redis and MongoDB as data
 ### Getting Results
 Each of the datastore operations has a callback as second parameter. The result of an operation will be provided to the callback function as first parameter. If the operation don't causes any asynchron operation, the result will be also provided as return value. Operations on data level 1 are synchron and operations on higher data levels are asynchron.
 No matter of synchron or asynchron, in case of doubt use the callback function to collect the requested dataset(s).
-
-
-***
-
-
-### Ergebnis der `ccm.store`
-Der Methode `ccm.store` kann ein Callback übergeben werden, dem als ersten Parameter der _ccm_-Datenspeicher in Form eines JavaScript-Objekts übergeben wird. Erfordert die Erstellung des Datenspeichers keine asynchrone Operation, wird das Ergebnis auch direkt als Rückgabewert der Methode geliefert. Im Zweifelsfall sollte aber immer mit dem Callback gearbeitet werden.
-
-### Schnittstellen eines _ccm_-Datenspeichers
-Über das als Ergebnis erhaltene JavaScript-Objekt, das den _ccm_-Datenspeicher darstellt und im Folgenden `store` genannt wird, können über dessen öffentliche Eigenschaften auf folgende Schnittstellen zugegriffen werden:
-
-Schnittstelle | Kurzbeschreibung
---- | ---
-store.get | Ermittlung von Datensätzen
-store.set | Erstellung oder Aktualisierung eines Datensatzes
-store.del | Löschen eines Datensatzes
-
-Genauere Informationen, wie die Schnittstellen des Datenspeichers konkret genutzt werden können, sind der [API](http://akless.github.io/ccm-developer/api/ccm/) zu entnehmen.
