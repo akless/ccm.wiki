@@ -18,7 +18,7 @@ Example
 var store = ccm.store();
 
 // create new dataset with unique key 'test'
-var dataset = store.set( { key: 'test', value: 4711 } );
+var created_dataset = store.set( { key: 'test', value: 4711 } );
 
 // get created dataset
 var result_dataset = store.get( 'test' );
