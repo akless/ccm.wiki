@@ -29,7 +29,7 @@ On the second level the data will be managed in the clientside database [Indexed
 On the third level the data will be managed in any server-side database of choice. The server must have an [_ccm_ compatible interface](#server-interface). Than all managed datasets are stored persistent on a server and they are not bounded to a specific client.
 
 #### Usage Example
-The following code shows an simple example of working with a _ccm_ datastore:
+The following code shows an first simple example of working with a _ccm_ datastore:
 
 ```js
 // create a empty datastore of data level 1
