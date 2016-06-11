@@ -20,16 +20,16 @@ The following code shows an simple example of working with a _ccm_ datastore:
 // create a empty datastore of data level 1
 var store = ccm.store();
 
-// create new dataset with unique key 'test'
+// store new dataset with unique key 'test' in created datastore
 var created_dataset = store.set( { key: 'test', value: 4711 } );
 
-// get created dataset
+// get stored dataset
 var requested_dataset = store.get( 'test' );
 
-// update created dataset
+// update stored dataset
 var updated_dataset = store.set( { key: 'test', value: 'foo' } );
 
-// delete created dataset
+// delete stored dataset
 var deleted_dataset = store.del( 'test' );
 ```
 
