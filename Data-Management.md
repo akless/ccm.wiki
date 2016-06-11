@@ -21,7 +21,7 @@ var store = ccm.store();
 var created_dataset = store.set( { key: 'test', value: 4711 } );
 
 // get created dataset
-var result_dataset = store.get( 'test' );
+var requested_dataset = store.get( 'test' );
 
 // update created dataset
 var updated_dataset = store.set( { key: 'test', value: 'foo' } );
