@@ -13,7 +13,7 @@
 The [_ccm_ runtime environment](Runtime-Environment) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ datastores. A _ccm_ datastore can manage datasets in one of three [choosable data levels](#choosable-data-levels).
 
 Example
-`js
+```js
 // create a empty datastore of [data level 1](#data-level-1-javascript-object)
 var store = ccm.store();
 
@@ -28,7 +28,7 @@ store.set( { key: 'test', value: 'foo' }, function ( updated_dataset ) { console
 
 // delete created dataset
 store.del( 'test', function ( deleted_dataset ) { console.log( deleted_dataset ); } );
-`
+```
 
 ### Choosable Data Levels
 
