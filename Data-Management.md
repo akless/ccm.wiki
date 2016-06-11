@@ -24,10 +24,10 @@ var dataset = store.set( { key: 'test', value: 4711 } );
 var result_dataset = store.get( 'test' );
 
 // update created dataset
-updated_dataset = store.set( { key: 'test', value: 'foo' } );
+var updated_dataset = store.set( { key: 'test', value: 'foo' } );
 
 // delete created dataset
-deleted_dataset = store.del( 'test' );
+var deleted_dataset = store.del( 'test' );
 ```
 
 ### Choosable Data Levels
