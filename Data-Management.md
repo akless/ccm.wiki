@@ -17,7 +17,7 @@ The [_ccm_ runtime environment](Runtime-Environment) provide a service for compo
 The following code shows an simple example of working with a _ccm_ datastore:
 
 ```js
-// create a empty local datastore of data level 1
+// create a empty datastore of data level 1
 var store = ccm.store();
 
 // create new dataset with unique key 'test'
