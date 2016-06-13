@@ -8,7 +8,6 @@
 * [Usage Example](#usage-example)
 * [Supported Operations](#supported-operations)
 * [Synchron vs. Asynchron](#synchron-vs-asynchron)
-* [Data Dependencies](#data-dependencies)
 * [Data Caching](#data-caching)
 * [Server Interface](#server-interface)
 * [Usable Network Protocols](#usable-network-protocols)
@@ -101,9 +100,6 @@ var synchron_result = store.get( function ( asynchron_result ) {
 } );
 console.log( synchron_result );
 ```
-
-### Data Dependencies
-...
 
 ### Data Caching
 ...
