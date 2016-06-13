@@ -91,10 +91,11 @@ $key     = $_GET[ 'key' ];      // get
 $dataset = $_GET[ 'dataset' ];  // set (create or update)
 $del     = $_GET[ 'del' ];      // del
 
-// send dummy response to client
-if ( $key )     response( array( 'key' => $key, 'value' => $response ) );   // get
-if ( $dataset ) { $dataset[ 'value' ] = $response; response( $dataset ); }  // set
-if ( $del )     response( array( 'key' => $del, 'value' => $response ) );   // del
+// send dummy response back to client
+if ( $key )     response( array( 'key' => $key, 'value' => 'foo' ) );   // get
+if ( $dataset ) { $dataset[ 'value' ] = 'bar'; response( $dataset ); }  // set
+if ( $del )     response( array( 'key' => $del, 'value' => 'baz' ) );   // del
+```
 
 /**
  * finish php script and send message to client
