@@ -28,8 +28,8 @@ On the second level the data will be managed in the clientside database [Indexed
 #### Data Level 3: Server-side Database
 On the third level the data will be managed in any server-side database of choice. The server must have an [_ccm_ compatible interface](#server-interface). Than all managed datasets are stored persistent on a server and they are not bounded to a specific client.
 
-### Dataset and unique key
-...
+### Dataset Keys
+Every _ccm_ dataset has a property 'key' which contains the unique key of the dataset. There are no conventions for other properties. They can be as they want.
 
 ### Usage Example
 The following code shows an first simple example of working with a _ccm_ datastore:
