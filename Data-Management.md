@@ -95,6 +95,7 @@ $del     = $_GET[ 'del' ];      // del
 if ( $key )     response( array( 'key' => $key, 'value' => 'foo' ) );   // get
 if ( $dataset ) { $dataset[ 'value' ] = 'bar'; response( $dataset ); }  // set
 if ( $del )     response( array( 'key' => $del, 'value' => 'baz' ) );   // del
+?>
 ```
 
 /**
