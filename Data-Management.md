@@ -92,36 +92,11 @@ $dataset = $_GET[ 'dataset' ];  // set (create or update)
 $del     = $_GET[ 'del' ];      // del
 
 // send dummy response back to client
-if ( $key )     response( array( 'key' => $key, 'value' => 'foo' ) );   // get
-if ( $dataset ) { $dataset[ 'value' ] = 'bar'; response( $dataset ); }  // set
-if ( $del )     response( array( 'key' => $del, 'value' => 'baz' ) );   // del
+if ( $key )     die( array( 'key' => $key, 'value' => 'foo' ) );   // get
+if ( $dataset ) { $dataset[ 'value' ] = 'bar'; die( $dataset ); }  // set
+if ( $del )     die( array( 'key' => $del, 'value' => 'baz' ) );   // del
 ?>
 ```
-
-/**
- * finish php script and send message to client
- * @param $msg message
- */
-function response( $msg )
-{
-  // encode message to JSON
-  $msg = json_encode( $msg );
-
-  // filter received dynamic function name (jsonp)
-  $callback = filter_input( INPUT_GET, 'callback', FILTER_SANITIZE_STRING );
-
-  // is cross domain request?
-  if ( isset( $callback ) )
-  {
-    // padding message in function call (jsonp)
-    $msg = $callback.'('.$msg.');';
-  }
-
-  // send message to client
-  die( $msg );
-}
-```
-
 
 ### Usable Network Protocols
 Different network protocols could be used for data transmission between client and server depending on the supported network protocols of the [server interface](#server-interface). For example an server interface could support some of the following protocols:
