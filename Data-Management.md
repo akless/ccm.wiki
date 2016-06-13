@@ -125,7 +125,7 @@ To choose on client-side which supported network protocol should be used, simple
 * **ws**://path/to/server/interface.php
 * **wss**://path/to/server/interface.php
 
-In case of realtime communication with Web Sockets, the server keep each connection to a client alife and...
+In case of realtime communication with Web Sockets, the server informs every active client about changing stored datasets. To react to this informations on client-side there only must be ... .
 
 ### Getting Results
 Each of the datastore operations has a callback as second parameter. The result of an operation will be provided to the callback function as first parameter. If the operation don't causes any asynchron operation, the result will be also provided as return value. Operations on data level 1 are synchron and operations on higher data levels are asynchron.
