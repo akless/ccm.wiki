@@ -92,7 +92,7 @@ Note that on data level 3 the server not only can have Redis and MongoDB as data
 ### Synchron vs. Asynchron
 Each of the [datastore operations](#supported-operations) has a callback as second parameter. The result of an operation will be provided to the callback function as first parameter. If the operation don't causes any asynchron operation, the result will be also provided as return value. Operations on [data level 1](#data-level-1-javascript-object) are synchron and operations on higher [data levels](#choosable-data-levels) are asynchron. No matter of synchron or asynchron, in case of doubt use the callback function to collect the requested dataset(s). Using callbacks gives also the possibility to switch anytime to another data level without code changes.
 
-The following code shows an example for a datastore operation which collects the results in both ways:
+The following example shows collecting the result of an datastore operation in both ways:
 
 ```js
 var store = ccm.store();
