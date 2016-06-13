@@ -120,10 +120,10 @@ Different network protocols could be used for data transmission between client a
 
 To choose on client-side which supported network protocol should be used, simple use the corresponding prefix in the URL to the server interface in the datastore settings. For example:
 
-* http://path/to/server/interface.php
-* https://path/to/server/interface.php
-* ws://path/to/server/interface.php
-* wss://path/to/server/interface.php
+* **http**://path/to/server/interface.php
+* **https**://path/to/server/interface.php
+* **ws**://path/to/server/interface.php
+* **wss**://path/to/server/interface.php
 
 In case of realtime communication with Web Sockets, the server keep each connection to a client alife and...
 
