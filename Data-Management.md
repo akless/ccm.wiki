@@ -30,6 +30,16 @@ On the third level the data will be managed in any server-side database of choic
 ### Dataset Properties
 Every managed dataset must have a property `key` which contains the unique key of the dataset. There are no conventions for other properties. They can be as they want.
 
+```json
+{
+  "key": "quizz",
+  "question": "What is the meaning of life?",
+  "answers": [ "nothing", "don't know", "ccm programming", "other things" ],
+  "type": "multiple_choice",
+  "correct": [ false, true, false, true ]
+}
+```
+
 ### Usage Example
 The following code shows an first simple example of working with a _ccm_ datastore:
 
