@@ -7,12 +7,12 @@
 * [Dataset Properties](#dataset-properties)
 * [Usage Example](#usage-example)
 * [Supported Operations](#supported-operations)
-* [Server Interface](#server-interface)
-* [Usable Network Protocols](#usable-network-protocols)
-* [Real-time Communication](#real-time-communication)
 * [Synchron vs. Asynchron](#synchron-vs-asynchron)
 * [Data Dependencies](#data-dependencies)
 * [Data Caching](#data-caching)
+* [Server Interface](#server-interface)
+* [Usable Network Protocols](#usable-network-protocols)
+* [Real-time Communication](#real-time-communication)
 
 ### Introduction
 The [_ccm_ runtime environment](Runtime-Environment) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ datastores. A _ccm_ datastore can manage datasets in one of three [choosable data levels](#choosable-data-levels).
@@ -89,6 +89,15 @@ del(key)   | supported             | supported     | supported   | supported
 
 Note that on data level 3 the server not only can have Redis and MongoDB as database. This are only common examples. For example the server-side database must not be an NoSQL database. Which of the operations other databases support depends mainly on the [server interface](#server-interface).
 
+### Synchron vs. Asynchron
+Each of the [datastore operations](#supported-operations) has a callback as second parameter. The result of an operation will be provided to the callback function as first parameter. If the operation don't causes any asynchron operation, the result will be also provided as return value. Operations on [data level 1](#data-level-1-javascript-object) are synchron and operations on higher [data levels](#choosable-data-levels) are asynchron. No matter of synchron or asynchron, in case of doubt use the callback function to collect the requested dataset(s). Using callbacks gives also the possibility to switch anytime to another data level without code changes.
+
+### Data Dependencies
+...
+
+### Data Caching
+...
+
 ### Server Interface
 When a client uses a _ccm_ datastore on [data level 3](#data-level-3-server-side-database) for data management, than the client must declare an URL to an _ccm_ compatible server interface in the [datastore settings](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.settings). Then all [datastore operations](#supported-operations) will be forwarded to this server interface. The server interface then can forward this operations to the server-side database. In this step the server interface must transform the according data in the form which the specific database can handle. Then the server interface sends the results back to the client in the form the client-side datastore can receive them.
 
@@ -149,12 +158,3 @@ ccm.store( {
   }                            // stored dataset in the developer console.
 } );
 ```
-
-### Synchron vs. Asynchron
-Each of the [datastore operations](#supported-operations) has a callback as second parameter. The result of an operation will be provided to the callback function as first parameter. If the operation don't causes any asynchron operation, the result will be also provided as return value. Operations on [data level 1](#data-level-1-javascript-object) are synchron and operations on higher [data levels](#choosable-data-levels) are asynchron. No matter of synchron or asynchron, in case of doubt use the callback function to collect the requested dataset(s). Using callbacks gives also the possibility to switch anytime to another data level without code changes.
-
-### Data Dependencies
-...
-
-### Data Caching
-...
