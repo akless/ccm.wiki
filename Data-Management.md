@@ -136,7 +136,17 @@ To choose on client-side which supported network protocol should be used, simple
 
 **... PARTS BELOW ARE CURRENTLY IN PRODUCTION ...**
 
-In case of realtime communication with Web Sockets, the server informs every active client about changing stored datasets. To react to this informations on client-side there only must be ... .
+In case of realtime communication with Web Sockets, the server informs every active client about changing stored datasets. To react to this informations on client-side there simply must be declared a callback for the _ccm_ datastore.
+
+Example for this:
+
+```js
+ccm.store( {
+  store: 'my_store',
+  url: 'http://path/to/my/server/interface.php',
+  onChange: function () { console.log( arguments ); }
+} );
+```
 
 ### Getting Results
 Each of the datastore operations has a callback as second parameter. The result of an operation will be provided to the callback function as first parameter. If the operation don't causes any asynchron operation, the result will be also provided as return value. Operations on data level 1 are synchron and operations on higher data levels are asynchron.
