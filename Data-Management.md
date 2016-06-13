@@ -80,7 +80,9 @@ del(key)   | supported             | supported     | supported   | supported
 Note that on data level 3 the server not only can have Redis and MongoDB as database. This are only common examples. For example the server-side database must not be an NoSQL database. Which of the operations other databases support depends mainly on the [server interface](#server-interface).
 
 ### Server Interface
-...
+When a client uses a _ccm_ datastore on [data level 3](#data-level-3-server-side-database) for data management, than the client must declare an URL to an _ccm_ compatible server interface in the [datastore settings](http://localhost:63342/ccm-developer-page/api/ccm/ccm.types.html#.settings).
+
+An _ccm_ compatible server interface for data management gets the data operation that have to performed in the database from a client.
 
 ### Usable Network Protocols
 ...
