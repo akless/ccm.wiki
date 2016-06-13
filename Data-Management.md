@@ -82,7 +82,7 @@ Note that on data level 3 the server not only can have Redis and MongoDB as data
 ### Server Interface
 When a client uses a _ccm_ datastore on [data level 3](#data-level-3-server-side-database) for data management, than the client must declare an URL to an _ccm_ compatible server interface in the [datastore settings](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.settings). Then all [datastore operations](#supported-operations) will be forwarded to this server interface. The server interface then forwarded this operations to the server-side database. In this step the server interface must transform the according data in a form that the specific server-side database need it. Then the server interface send the results back to the client in the form the client-side datastore can receive them.
 
-The following example shows a simple server interface which receives the forwarded datastore operations and send them back to client without forwarding to a database:
+The following example shows a very simple server interface which receives the forwarded datastore operations and send them back to client without forwarding to a database:
 
 ```php
 <?php
