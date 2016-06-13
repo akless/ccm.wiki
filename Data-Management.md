@@ -80,10 +80,14 @@ del(key)   | supported             | supported     | supported   | supported
 Note that on data level 3 the server not only can have Redis and MongoDB as database. This are only common examples. For example the server-side database must not be an NoSQL database. Which of the operations other databases support depends mainly on the [server interface](#server-interface).
 
 ### Server Interface
-When a client uses a _ccm_ datastore on [data level 3](#data-level-3-server-side-database) for data management, than the client must declare an URL to an _ccm_ compatible server interface in the [datastore settings](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.settings). Than all [datastore operations](#supported-operations) will be forwarded to this server interface. The server interface then forwarded this operations to the server-side database. In this step the interface must transform the operation in a form that the specific server-side database need it.
+When a client uses a _ccm_ datastore on [data level 3](#data-level-3-server-side-database) for data management, than the client must declare an URL to an _ccm_ compatible server interface in the [datastore settings](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.settings). Then all [datastore operations](#supported-operations) will be forwarded to this server interface. The server interface then forwarded this operations to the server-side database. In this step the server interface must transform the according data in a form that the specific server-side database need it. Then the server interface send the results back to the client in the form the client-side datastore can collect them.
 
 ### Usable Network Protocols
-...
+Different network protocols could be used for data transmission between client and server depending on the supported network protocols of the server interface. For example an server interface could support some of the following protocols:
+* Hypertext Transfer Protocol (HTTP)
+* Hypertext Transfer Protocol Secure (HTTPS)
+* WebSocket (WS)
+* WebSocket Secure (WSS)
 
 ### Getting Results
 Each of the datastore operations has a callback as second parameter. The result of an operation will be provided to the callback function as first parameter. If the operation don't causes any asynchron operation, the result will be also provided as return value. Operations on data level 1 are synchron and operations on higher data levels are asynchron.
