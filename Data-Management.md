@@ -11,9 +11,9 @@
 * [Supported Operations](#supported-operations)
 * [Server Interface](#server-interface)
 * [Usable Network Protocols](#usable-network-protocols)
+* [Getting Results](#getting-results)
 * [Data Dependencies](#data-dependencies)
 * [Data Caching](#data-caching)
-* [Getting Results](#getting-results)
 
 ### Introduction
 The [_ccm_ runtime environment](Runtime-Environment) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ datastores. A _ccm_ datastore can manage datasets in one of three [choosable data levels](#choosable-data-levels).
@@ -85,12 +85,12 @@ Note that on data level 3 the server not only can have Redis and MongoDB as data
 ### Usable Network Protocols
 ...
 
+### Getting Results
+Each of the datastore operations has a callback as second parameter. The result of an operation will be provided to the callback function as first parameter. If the operation don't causes any asynchron operation, the result will be also provided as return value. Operations on data level 1 are synchron and operations on higher data levels are asynchron.
+No matter of synchron or asynchron, in case of doubt use the callback function to collect the requested dataset(s).
+
 ### Data Dependencies
 ...
 
 ### Data Caching
 ...
-
-### Getting Results
-Each of the datastore operations has a callback as second parameter. The result of an operation will be provided to the callback function as first parameter. If the operation don't causes any asynchron operation, the result will be also provided as return value. Operations on data level 1 are synchron and operations on higher data levels are asynchron.
-No matter of synchron or asynchron, in case of doubt use the callback function to collect the requested dataset(s).
