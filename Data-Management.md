@@ -6,7 +6,7 @@
   * [Data Level 1: Javascript Object](#data-level-1-javascript-object)
   * [Data Level 2: IndexedDB](#data-level-2-indexeddb)
   * [Data Level 3: Server-side Database](#data-level-3-server-side-database)
-* [Dataset Keys](#dataset-keys)
+* [Dataset Properties](#dataset-properties)
 * [Usage Example](#usage-example)
 * [Supported Operations](#supported-operations)
 * [Server Interface](#server-interface)
@@ -29,7 +29,7 @@ On the second level the data will be managed in the clientside database [Indexed
 #### Data Level 3: Server-side Database
 On the third level the data will be managed in any server-side database of choice. The server must have an [_ccm_ compatible interface](#server-interface). Than all managed datasets are stored persistent on a server and they are not bounded to a specific client.
 
-### Dataset Keys
+### Dataset Properties
 Every managed dataset must have a property `key` which contains the unique key of the dataset. There are no conventions for other properties. They can be as they want.
 
 ### Usage Example
