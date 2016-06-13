@@ -98,6 +98,16 @@ if ( $del )     die( array( 'key' => $del, 'value' => 'baz' ) );   // del
 ?>
 ```
 
+A better server interface should think of the following aspects:
+
+* Cross-domain data transmissions with JSONP
+* Support of different [network protocols](#usable-network-protocols)
+* Security mechanisms for
+  * User authentication
+  * User rights for data operations
+  * Support of secure [network protocols](#usable-network-protocols)
+* More than one choosable database
+
 ### Usable Network Protocols
 Different network protocols could be used for data transmission between client and server depending on the supported network protocols of the [server interface](#server-interface). For example an server interface could support some of the following protocols:
 
