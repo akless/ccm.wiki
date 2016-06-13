@@ -10,7 +10,7 @@
 * [Server Interface](#server-interface)
 * [Usable Network Protocols](#usable-network-protocols)
 * [Real-time Communication](#real-time-communication)
-* [Synchron vs. Asynchron](#synchron-vs.-asynchron)
+* [Synchron vs. Asynchron](#synchron-vs-asynchron)
 * [Data Dependencies](#data-dependencies)
 * [Data Caching](#data-caching)
 
