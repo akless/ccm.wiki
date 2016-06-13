@@ -146,7 +146,9 @@ The following code shows an example for declaring  a `onChange` callback:
 ccm.store( {
   store: 'my_store',
   url: 'http://path/to/my/server/interface.php',
-  onChange: function () { console.log( arguments ); }
+  onChange: function () {
+    console.log( arguments );  // Shows the server informations about the changed stored dataset in developer console.
+  }
 } );
 ```
 
