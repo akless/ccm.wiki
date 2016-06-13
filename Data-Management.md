@@ -98,7 +98,7 @@ if ( $del )     die( array( 'key' => $del, 'value' => 'baz' ) );   // del
 ?>
 ```
 
-The server interface must not be an PHP file. For example it can also be a JavaScript file (with Node.js).
+The server interface must not be written in PHP. For example it can also be written in JavaScript in case of an Node.js server.
 A better professional server interface should think of the following aspects:
 
 * Cross-domain data transmissions with JSONP
