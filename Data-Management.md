@@ -61,7 +61,7 @@ var updated_dataset = store.set( { key: 'test', value: 'foo' } );
 var deleted_dataset = store.del( 'test' );
 ```
 
-For more detail how to use the method `ccm.strore` see [the method documentation](http://akless.github.io/ccm-developer/api/ccm/ccm.html#.store).
+For more detail how to use the method `ccm.strore` see the [documentation of this method](http://akless.github.io/ccm-developer/api/ccm/ccm.html#.store).
 
 ### Supported Operations
 A _ccm_ datastore supports the following operation:
