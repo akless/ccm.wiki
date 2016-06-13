@@ -93,7 +93,7 @@ $del     = $_GET[ 'del' ];      // del
 
 // send dummy response to client
 if ( $key )     response( array( 'key' => $key, 'value' => $response ) );   // get
-if ( $dataset ) { $dataset[ 'value' ] = $response; response( $dataset ); }  // set (create or update)
+if ( $dataset ) { $dataset[ 'value' ] = $response; response( $dataset ); }  // set
 if ( $del )     response( array( 'key' => $del, 'value' => $response ) );   // del
 
 /**
