@@ -118,7 +118,7 @@ Different network protocols could be used for data transmission between client a
 * [WebSocket (WS)](https://en.wikipedia.org/wiki/WebSocket)
 * [WebSocket Secure (WSS)](https://en.wikipedia.org/wiki/WebSocket#Proxy_traversal)
 
-To choose on client-side which network protocol should be used, simple use the corresponding prefix in the URL to the server interface in the datastore settings. For example:
+To choose on client-side which supported network protocol should be used, simple use the corresponding prefix in the URL to the server interface in the datastore settings. For example:
 
 * http://path/to/server/interface.php
 * https://path/to/server/interface.php
