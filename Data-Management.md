@@ -147,8 +147,8 @@ ccm.store( {
   store: 'my_store',
   url: 'http://path/to/my/server/interface.php',
   onChange: function () {
-    console.log( arguments );  // Shows the server informations about the changed stored dataset in developer console.
-  }
+    console.log( arguments );  // Shows the server informations about the changed
+  }                            // stored dataset in the developer console.
 } );
 ```
 
