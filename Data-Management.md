@@ -107,6 +107,8 @@ A better professional server interface should think of the following aspects:
   * user rights for data operations
   * secure [network protocols](#usable-network-protocols)
 * More than one choosable database
+* Support of stable and efficient realtime communication
+* Server stability, availability and scalability
 
 ### Usable Network Protocols
 Different network protocols could be used for data transmission between client and server depending on the supported network protocols of the [server interface](#server-interface). For example an server interface could support some of the following protocols:
