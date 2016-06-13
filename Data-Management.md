@@ -103,9 +103,9 @@ A better professional server interface should think of the following aspects:
 * Cross-domain data transmissions with JSONP
 * Support of different [network protocols](#usable-network-protocols)
 * Security mechanisms for
-  * User authentication
-  * User rights for data operations
-  * Support of secure [network protocols](#usable-network-protocols)
+  * user authentication
+  * user rights for data operations
+  * secure [network protocols](#usable-network-protocols)
 * More than one choosable database
 
 ### Usable Network Protocols
