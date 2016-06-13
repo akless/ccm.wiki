@@ -11,7 +11,7 @@
 * [Server Interface](#server-interface)
 * [Usable Network Protocols](#usable-network-protocols)
 * [Data Dependencies](#data-dependencies)
-* [Caching](#caching)
+* [Data Caching](#data-caching)
 * [Getting Results](#getting-results)
 
 ### Introduction
@@ -87,7 +87,7 @@ Note that on data level 3 the server not only can have Redis and MongoDB as data
 ### Data Dependencies
 ...
 
-### Caching
+### Data Caching
 ...
 
 ### Getting Results
