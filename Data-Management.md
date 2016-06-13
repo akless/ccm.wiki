@@ -43,7 +43,7 @@ The following code shows an example for a _ccm_ dataset:
 ```
 
 ### Usage Example
-The following code shows an first simple example of working with a _ccm_ datastore:
+The following code shows an first simple example for working with a _ccm_ datastore:
 
 ```js
 // create a empty datastore of data level 1
