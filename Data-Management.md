@@ -84,10 +84,13 @@ When a client uses a _ccm_ datastore on [data level 3](#data-level-3-server-side
 
 ### Usable Network Protocols
 Different network protocols could be used for data transmission between client and server depending on the supported network protocols of the server interface. For example an server interface could support some of the following protocols:
+
 * Hypertext Transfer Protocol (HTTP)
 * Hypertext Transfer Protocol Secure (HTTPS)
 * WebSocket (WS)
 * WebSocket Secure (WSS)
+
+When using WebSocket as network protocol ...
 
 ### Getting Results
 Each of the datastore operations has a callback as second parameter. The result of an operation will be provided to the callback function as first parameter. If the operation don't causes any asynchron operation, the result will be also provided as return value. Operations on data level 1 are synchron and operations on higher data levels are asynchron.
