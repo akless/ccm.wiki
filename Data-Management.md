@@ -136,7 +136,7 @@ To choose on client-side which supported network protocol should be used, simple
 
 **... PARTS BELOW ARE CURRENTLY IN PRODUCTION ...**
 
-In case of realtime communication with Web Sockets, the server informs every active client about changing stored datasets. To react to this informations on client-side there only must be declared a callback for the _ccm_ datastore.
+In case of realtime communication with Web Sockets, the server informs every active client about changing stored datasets. To react to this informations on client-side there only must be declared a `onChange` callback for the _ccm_ datastore.
 
 Example for this:
 
