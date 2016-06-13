@@ -98,7 +98,7 @@ if ( $del )     die( array( 'key' => $del, 'value' => 'baz' ) );   // del
 ?>
 ```
 
-A better server interface should think of the following aspects:
+A better professional server interface should think of the following aspects:
 
 * Cross-domain data transmissions with JSONP
 * Support of different [network protocols](#usable-network-protocols)
