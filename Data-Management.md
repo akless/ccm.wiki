@@ -152,7 +152,7 @@ ccm.store( {
 
 ### Getting Results
 Each of the datastore operations has a callback as second parameter. The result of an operation will be provided to the callback function as first parameter. If the operation don't causes any asynchron operation, the result will be also provided as return value. Operations on data level 1 are synchron and operations on higher data levels are asynchron.
-No matter of synchron or asynchron, in case of doubt use the callback function to collect the requested dataset(s).
+No matter of synchron or asynchron, in case of doubt use the callback function to collect the requested dataset(s). Using callbacks gives also the possibility to switch anytime to another data level without any code changes.
 
 ### Data Dependencies
 ...
