@@ -9,7 +9,7 @@
 * [Supported Operations](#supported-operations)
 * [Server Interface](#server-interface)
 * [Usable Network Protocols](#usable-network-protocols)
-* [Realtime Communication](#realtime-communication)
+* [Real-time Communication](#real-time-communication)
 * [Getting Results](#getting-results)
 * [Data Dependencies](#data-dependencies)
 * [Data Caching](#data-caching)
@@ -137,8 +137,8 @@ To choose on client-side which supported network protocol should be used, simple
 
 **... PARTS BELOW ARE CURRENTLY IN PRODUCTION ...**
 
-### Realtime Communication
-In case of realtime communication with Web Sockets, the server informs every active client about changing stored datasets. To react to this informations on client-side there only must be declared a `onChange` callback for the _ccm_ datastore. The parameter of the callback contains the server informations about the changes stored datasets.
+### Real-time Communication
+In case of [realtime communication](https://en.wikipedia.org/wiki/WebRTC) with [Web Sockets](https://en.wikipedia.org/wiki/WebSocket), the server informs every active client about changing stored datasets. To react to this informations on client-side there only must be declared a `onChange` callback for the _ccm_ datastore. The parameter of the callback contains the server informations about the changes stored datasets.
 
 The following code shows an example for declaring  a `onChange` callback:
 
