@@ -151,7 +151,7 @@ To choose on client-side which supported network protocol should be used, simple
 * **wss**://path/to/server/interface.php
 
 ### Real-time Communication
-In case of [realtime communication](https://en.wikipedia.org/wiki/WebRTC) with [Web Socket](https://en.wikipedia.org/wiki/WebSocket) as [network protocol](#usable-network-protocols) for a _ccm_ datastore with [data level 3](#data-level-3-server-side-database), the server informs every active client about changing datasets. To react to this informations on client-side there only must be declared a `onChange` callback for the datastore. The parameter of the callback contains the server informations about the changes stored datasets.
+In case of [realtime communication](https://en.wikipedia.org/wiki/WebRTC) with [Web Socket](https://en.wikipedia.org/wiki/WebSocket) as [network protocol](#usable-network-protocols) for a _ccm_ datastore with [data level 3](#data-level-3-server-side-database), the server informs every active client about changing datasets. To react to this informations on client-side there only must be declared a `onChange` callback for the datastore. The parameters of the callback contain the server informations about the changed dataset.
 
 The following code shows an example for declaring  a `onChange` callback:
 
