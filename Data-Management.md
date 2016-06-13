@@ -6,6 +6,7 @@
   * [Data Level 1: Javascript Object](#data-level-1-javascript-object)
   * [Data Level 2: IndexedDB](#data-level-2-indexeddb)
   * [Data Level 3: Server-side Database](#data-level-3-server-side-database)
+* [Dataset Keys](#dataset-keys)
 * [Usage Example](#usage-example)
 * [Supported Operations](#supported-operations)
 * [Server Interface](#server-interface)
