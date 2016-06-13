@@ -37,8 +37,7 @@ The following code shows an example for a _ccm_ dataset:
   "key": "quizz",
   "question": "What is the meaning of life?",
   "answers": [ "nothing", "don't know", "ccm programming", "other things" ],
-  "type": "multiple_choice",
-  "correct": [ false, true, false, true ]
+  "type": "multiple_choice"
 }
 ```
 
