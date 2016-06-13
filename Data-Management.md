@@ -30,6 +30,8 @@ On the third level the data will be managed in any server-side database of choic
 ### Dataset Properties
 Every managed dataset must have a property `key` which contains the unique key of the dataset. There are no conventions for other properties. They can be as they want.
 
+The following code shows an example for a _ccm_ dataset:
+
 ```json
 {
   "key": "quizz",
