@@ -113,9 +113,9 @@ var store = ccm.store( { store: 'my_store' } );
 // The first request for the dataset is asynchron and the result
 store.get( 'test', function () {  // dataset is now local cached.
 
-  // The second dataset request for the dataset is synchron and the
-  var result = store.get( 'test' );  // result is receivable as return
-                                     // value of the method call.
+  // The second dataset request is synchron and the result is receivable
+  var result = store.get( 'test' );  // as return value of the method call.
+
 } );
 ```
 
