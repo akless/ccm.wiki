@@ -104,7 +104,7 @@ console.log( synchron_result );
 ```
 
 ### Data Caching
-On data level 1 the data will be managed in an local JavaScript object.
+On [data level 1](#data-level-1-javascript-object) the data will be managed in an [local JavaScript object](http://akless.github.io/ccm-developer/api/ccm/ccm.Datastore.html#local).
 
 ### Server Interface
 When a client uses a _ccm_ datastore of [data level 3](#data-level-3-server-side-database) for data management, than the client must declare an URL to an _ccm_ compatible server interface in the [datastore settings](http://akless.github.io/ccm-developer/api/ccm/ccm.types.html#.settings). Then all [datastore operations](#supported-operations) will be forwarded to this server interface. The server interface then can forward this operations to the server-side database. In this step the server interface must transform the according data in the form which the specific database can handle. Then the server interface sends the results back to the client in the form the client-side datastore can receive them.
