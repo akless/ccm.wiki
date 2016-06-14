@@ -25,7 +25,10 @@ On the first level the data will be managed in an [local JavaScript object](http
 On the second level the data will be managed in the clientside database [IndexedDB](https://en.wikipedia.org/wiki/Indexed_Database_API). Than all managed data is still there after page reload. This is specially interesting for offline functionality.
 
 #### Data Level 3: Server-side Database
-On the third level the data will be managed in any server-side database of choice. The server must have an [_ccm_ compatible interface](#server-interface). Than all managed datasets are stored persistent on a server and they are not bounded to a specific client.
+On the third level the data will be managed in any server-side database of choice. The server must have an [_ccm_ compatible interface](#server-interface). Than all managed datasets are stored persistent on a server and they are not bounded to a specific client. Different [network protocols](#usable-network-protocols) are possible for communication between client and server.
+
+The following image shows the basic principle of _ccm_ data management:
+![Basic principle of ccm data management.](http://akless.github.io/ccm-developer/images/DataManagement.png)
 
 ### Dataset Properties
 Every managed dataset must have a property `key` which contains the unique key of the dataset. There are no conventions for other properties. They can be as they want.
