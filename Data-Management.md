@@ -27,8 +27,9 @@ On the second level the data will be managed in the clientside database [Indexed
 #### Data Level 3: Server-side Database
 On the third level the data will be managed in any server-side database of choice. The server must have an [_ccm_ compatible interface](#server-interface). Than all managed datasets are stored persistent on a server and they are not bounded to a specific client. Different [network protocols](#usable-network-protocols) are possible for communication between client and server.
 
-The following image shows the basic principle of _ccm_ data management:
-![Basic principle of ccm data management.](http://akless.github.io/ccm-developer/images/DataManagement.png)
+The following image shows an overview about _ccm_ data management:
+
+![Overview about ccm data management.](http://akless.github.io/ccm-developer/images/DataManagement.png)
 
 ### Dataset Properties
 Every managed dataset must have a property `key` which contains the unique key of the dataset. There are no conventions for other properties. They can be as they want.
