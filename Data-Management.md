@@ -162,7 +162,7 @@ ccm.store( {
   store: 'my_store',
   url: 'http://path/to/server/interface.php',
   onChange: function () {
-    console.log( arguments );  // Shows the server informations about the changed
-  }                            // stored dataset in the developer console.
+    console.log( arguments );  // Shows the server informations about changed
+  }                            // stored datasets in the developer console.
 } );
 ```
