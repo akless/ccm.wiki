@@ -1,7 +1,7 @@
 ### Table Of Contents
 * [Introduction](#introduction)
 * [Choosable Data Levels](#choosable-data-levels)
-  * [Data Level 1: Javascript Object](#data-level-1-javascript-object)
+  * [Data Level 1: JavaScript Object](#data-level-1-javascript-object)
   * [Data Level 2: IndexedDB](#data-level-2-indexeddb)
   * [Data Level 3: Server-side Database](#data-level-3-server-side-database)
 * [Dataset Properties](#dataset-properties)
@@ -18,7 +18,7 @@ The [_ccm_ runtime environment](Runtime-Environment) provide a service for compo
 
 ### Choosable Data Levels
 
-#### Data Level 1: Javascript Object
+#### Data Level 1: JavaScript Object
 On the first level the data will be managed in an [local JavaScript object](http://akless.github.io/ccm-developer/api/ccm/ccm.Datastore.html#local). Than all managed datasets are fugitive data which are gone when webpage is reloaded.
 
 #### Data Level 2: IndexedDB
