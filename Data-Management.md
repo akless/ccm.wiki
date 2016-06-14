@@ -104,7 +104,7 @@ console.log( synchron_result );
 ```
 
 ### Data Caching
-On [data level 1](#data-level-1-javascript-object) the data will be managed in an [local JavaScript object](http://akless.github.io/ccm-developer/api/ccm/ccm.Datastore.html#local). On higher data levels this object acts as a local cache. Then all results of every datastore operation are cached. When requesting datasets that are already cached, the datasets are taken from there. This results in a shorter execution time. Another effect is that requests for already cached datasets are synchron and the result can received directly as return value of the method call:
+On [data level 1](#data-level-1-javascript-object) the data will be managed in an [local JavaScript object](http://akless.github.io/ccm-developer/api/ccm/ccm.Datastore.html#local). On higher data levels this object acts as a local cache. Then all results of every datastore operation are local cached. When requesting datasets that are already cached, the datasets are taken from there. This results in a shorter execution time. Another effect is that requests for already cached datasets are synchron and the result can received directly as return value of the method call:
 
 ```js
 // provides a datastore of data level 2
