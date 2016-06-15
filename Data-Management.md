@@ -184,4 +184,4 @@ ccm.store( {
 } );
 ```
 
-Note that changing a dataset not triggers the own onChange event. The server informs only **other** clients.
+Note that changing a dataset not triggers the own onChange event. The server informs only **other** clients about changed data. Open a second browser tab to trigger a own onChange callback and see an realtime effect.
