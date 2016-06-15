@@ -14,7 +14,8 @@
 * [Real-time Communication](#real-time-communication)
 
 ### Introduction
-The [framework](Framework) of _ccm_ provides a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ datastores. A _ccm_ datastore can manage datasets in one of three [choosable data levels](#choosable-data-levels) and could also be used autonomously of _ccm_ components for easy data management.
+The [framework](Framework) of _ccm_ provides a service for component developer for data management.  
+The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ datastores. A _ccm_ datastore can manage datasets in one of three [choosable data levels](#choosable-data-levels) and could also be used autonomously of _ccm_ components for easy data management.
 
 ### Choosable Data Levels
 
