@@ -1,7 +1,7 @@
 Hier gibt es in aller Kürze die Antworten auf die grundlegensten Fragen.
 
 ### Was bedeutet _ccm_?
-_ccm_ steht für **c**lientside **c**omponent **m**odel, übersetzt also clientseitiges Komponentenmodell.
+_ccm_ steht für **C**lient-side **C**omponent **M**odel, übersetzt also clientseitiges Komponentenmodell.
 
 ### Woher stammt _ccm_?
 Die Konzeption und Umsetzung des Komponentenmodells erfolgte erstmals im Jahr 2015 in der Master-Thesis "Eingebettetes kollaboratives E-Learning" von André Kless an der Hochschule Bonn-Rhein-Sieg im Studiengang "Master Informatik". Seitdem wird _ccm_ von ihm als wissenschaftlicher Mitarbeiter im Rahmen des Forschungsprojektes "Work&Study" an der Hochschule kontinuierlich weiterentwickelt.
