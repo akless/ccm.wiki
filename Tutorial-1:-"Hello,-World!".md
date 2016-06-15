@@ -10,7 +10,7 @@ Die JavaScript-Datei einer Komponente besteht im Grunde nur aus einer einzigen A
 ccm.component( {...} );
 ```
 
-Bei dieser Anweisung handelt es sich um einen Methodenaufruf, durch den die von der [_ccm_-Laufzeitumgebung](Runtime-Environment) bereitgestellte Methode `ccm.component` aufgerufen wird. Über diese Methode kann eine neue Komponente definiert werden. Die auf diese Weise definierte Komponente wird dann in der [Laufzeitumgebung](Runtime-Environment) registriert und kann von nun an innerhalb der Webseite verwendet werden. Die Komponente existiert innerhalb von _ccm_ in Form eines Objekts, das an die Methode als Parameter übergeben wird. Im Folgenden schauen wir uns nun genauer an, wie so ein Komponenten-Objekt aufgebaut ist und welche grundlegenden Möglichkeiten wir als Komponentenentwickler bei dessen Gestaltung haben.
+Bei dieser Anweisung handelt es sich um einen Methodenaufruf, durch den die von dem [_ccm_-Framework](Framework) bereitgestellte Methode `ccm.component` aufgerufen wird. Über diese Methode kann eine neue Komponente definiert werden. Die auf diese Weise definierte Komponente wird dann im [Framework](Framework) registriert und kann von nun an innerhalb der Webseite verwendet werden. Die Komponente existiert innerhalb von _ccm_ in Form eines Objekts, das an die Methode als Parameter übergeben wird. Im Folgenden schauen wir uns nun genauer an, wie so ein Komponenten-Objekt aufgebaut ist und welche grundlegenden Möglichkeiten wir als Komponentenentwickler bei dessen Gestaltung haben.
 
 ### Festlegung eines eindeutigen Namens
 Die erste Aufgabe eines Komponentenentwicklers ist es, für die eigene Komponente einen eindeutigen Namen festzulegen. Der gewählte Name wird im Komponenten-Objekt unter der Eigenschaft `name` angegeben:
@@ -22,7 +22,7 @@ ccm.component( {
 } );
 ```
 
-Der Name einer Komponente besteht nur aus Kleinbuchstaben, wobei der Unterstrich als Wortbegrenzungszeichen erlaubt ist. Eine nicht zu unterschätzende Herausforderung ist es hier einen möglichst kurzen einprägsamen Namen zu wählen, der noch nicht bereits für eine andere Komponente vergeben wurde. Damit die JavaScript-Datei von der [Laufzeitumgebung](Runtime-Environment) als _ccm_-Komponente erkannt wird, muss der Dateiname `ccm.[name].js` lauten, wobei `[name]` durch den für die Komponente vergebenen Namen zu ersetzen ist.
+Der Name einer Komponente besteht nur aus Kleinbuchstaben, wobei der Unterstrich als Wortbegrenzungszeichen erlaubt ist. Eine nicht zu unterschätzende Herausforderung ist es hier einen möglichst kurzen einprägsamen Namen zu wählen, der noch nicht bereits für eine andere Komponente vergeben wurde. Damit die JavaScript-Datei von dem [Framework](Framework) als _ccm_-Komponente erkannt wird, muss der Dateiname `ccm.[name].js` lauten, wobei `[name]` durch den für die Komponente vergebenen Namen zu ersetzen ist.
 
 ### Bauplan für _ccm_-Instanzen
 Damit eine Komponente innerhalb einer Webseite auch mehrfach konfliktfrei eingebettet werden kann, besitzt jede Komponente eine Klasse, aus der voneinander unabhängige Instanzen erzeugt werden können. Bei der Einbettung in eine Webseite wird aus der Komponente dann automatisch eine solche _ccm_-Instanz erzeugt, die dann den ihr zugewiesenen Webseitenbereich unabhängig von anderen _ccm_-Instanzen der selben Komponente gestaltet. Diese Klasse, die uns nun im Folgenden  sozusagen als Bauplan für _ccm_-Instanzen dient, wird im Komponenten-Objekt unter der Eigenschaft `Instance` in Form einer Funktion angegeben:
@@ -99,7 +99,7 @@ Durch die Erstellung einer kleinen HTML-Datei, die wir anschließend in einem Br
   ccm.render( 'ccm.blank.js' );
 </script>
 ```
-Voraussetzung ist, dass die `index.html`, `ccm.blank.js` und auch die [Laufzeitumgebung](Runtime-Environment) `ccm.js` im selben Ordner liegen. Sonst sind entsprechende Pfadangaben zu ergänzen. Da wir in diesem Beispiel der Komponente bei der Einbettung keinen Webseitenbereich zuweisen, wird per default der Inhalt der gesamten Webseite, also der Inhalt des `body`-Tags, gestaltet.
+Voraussetzung ist, dass die `index.html`, `ccm.blank.js` und auch das [Framework](Framework) `ccm.js` im selben Ordner liegen. Sonst sind entsprechende Pfadangaben zu ergänzen. Da wir in diesem Beispiel der Komponente bei der Einbettung keinen Webseitenbereich zuweisen, wird per default der Inhalt der gesamten Webseite, also der Inhalt des `body`-Tags, gestaltet.
 
 ***
 
