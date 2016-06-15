@@ -14,7 +14,7 @@
 * [Real-time Communication](#real-time-communication)
 
 ### Introduction
-The [_ccm_ runtime environment](Runtime-Environment) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ datastores. A _ccm_ datastore can manage datasets in one of three [choosable data levels](#choosable-data-levels) and could also be used autonomously of _ccm_ components for easy data management.
+The [_ccm_ framework](Framework) provide a service for component developer for data management. The service could be used with the method `ccm.store`. This method allows the usage of _ccm_ datastores. A _ccm_ datastore can manage datasets in one of three [choosable data levels](#choosable-data-levels) and could also be used autonomously of _ccm_ components for easy data management.
 
 ### Choosable Data Levels
 
@@ -78,7 +78,7 @@ set(data)  | Create a new dataset that contains the given data.
 set(prio)  | Updates a existing dataset with given priority data.
 del(key)   | Delete a existing dataset with given key.
 
-For more details how to use these operations see the [part for _ccm_ datastores](http://akless.github.io/ccm-developer/api/ccm/ccm.Datastore.html) in the [API](http://akless.github.io/ccm-developer/api/ccm/) of the [_ccm_ runtime environment](runtime-environment). Here you see which data level supports which operations:
+For more details how to use these operations see the [part for _ccm_ datastores](http://akless.github.io/ccm-developer/api/ccm/ccm.Datastore.html) in the [API](http://akless.github.io/ccm-developer/api/ccm/) of the [_ccm_ framework](Framework). Here you see which data level supports which operations:
 
 Operation  | L1: JavaScript Object | L2: IndexedDB | L3: Redis   | L3: MongoDB
 ---------- |:---------------------:|:-------------:|:-----------:|:------------:
