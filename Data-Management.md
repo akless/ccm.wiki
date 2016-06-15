@@ -183,3 +183,5 @@ ccm.store( {
   }                            // stored datasets in the developer console.
 } );
 ```
+
+Note that changing a dataset not triggers the own onChange event. The server informs only **other** clients.
