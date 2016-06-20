@@ -3,6 +3,6 @@ Components could be reuse other components to compose more complex interactive w
 
 _ccm_ dependency | short description | API link
 -----------------|-------------------|---------
-ccm.component    | ... |
-ccm.instance     | ... |
-ccm.proxy        | ... |
+ccm.component    | integrate the object of a _ccm_ component | ...
+ccm.instance     | integrate a new instance of a _ccm_ component | ...
+ccm.proxy        | integrate a _ccm_ proxy instance of a _ccm_ component | ...
