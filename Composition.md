@@ -5,6 +5,6 @@ Components could be reuse other components to compose more complex interactive w
 
 _ccm_ dependency          | short description
 --------------------------|------------------
-[ ccm.component, config ] | integrate the object of a _ccm_ component
-[ ccm.instance, config ]  | integrate a new instance of a _ccm_ component
-[ ccm.proxy, config ]     | integrate a _ccm_ proxy instance of a _ccm_ component
+`[ ccm.component, config ]` | integrate the object of a _ccm_ component
+`[ ccm.instance, config ]`  | integrate a new instance of a _ccm_ component
+`[ ccm.proxy, config ]`     | integrate a _ccm_ proxy instance of a _ccm_ component
