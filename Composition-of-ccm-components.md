@@ -11,7 +11,7 @@ _ccm_ dependency                 | Short description
 
 At runtime the result of the solved _ccm_ dependency is accessible via the corresponding public instance member of the _ccm_ instance. The following sections describes in which situation which integration make sense.
 
-### Integration of an _ccm_ object
+### Integration of an object of a _ccm_ component
 If its unknown how many _ccm_ instances needed, than this integration is the right choice.
 
 #### Example
