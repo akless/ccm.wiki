@@ -14,8 +14,17 @@ At runtime the result of the solved _ccm_ dependency is accessible via the corre
 ### Integration of an _ccm_ object
 If its unknown how many _ccm_ instances needed, than this integration is the right choice.
 
+#### Example
+...
+
 ### Integration of an _ccm_ instance
 If only one single _ccm_ instance is needed ...
 
+#### Example
+...
+
 ### Integration of an _ccm_ proxy instance
+...
+
+#### Example
 ...
