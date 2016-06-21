@@ -1,7 +1,7 @@
 **[--- THIS PAGE IS CURRENTLY IN PRODUCTION ---]**
 
 ### Introduction
-Components could be reuse other components to compose more complex interactive web apps. To do this you should set some of these _ccm_ dependencies in a _ccm_ instance configuration.
+Components could be reuse other components to compose more complex interactive web apps. A component developer could integrate other components via the instance configuration by setting some of the following _ccm_ dependencies:
 
 _ccm_ dependency                 | short description
 ---------------------------------|------------------
