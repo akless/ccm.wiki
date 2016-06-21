@@ -10,3 +10,12 @@ _ccm_ dependency                 | Short description
 `[ ccm.proxy, url, config ]`     | Integrates an _ccm_ proxy instance of a _ccm_ component.
 
 At runtime the result of the solved _ccm_ dependency is accessible via the corresponding public instance member of the _ccm_ instance.
+
+### Integration of an _ccm_ object
+...
+
+### Integration of an _ccm_ instance
+...
+
+### Integration of an _ccm_ proxy instance
+...
