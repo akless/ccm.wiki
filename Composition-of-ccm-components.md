@@ -12,7 +12,7 @@ _ccm_ dependency                 | Short description
 At runtime the result of the solved _ccm_ dependency is accessible via the corresponding public instance member of the _ccm_ instance. The following sections describes in which situation which integration make sense. Each section gives an simple code example.
 
 ### Integration of an _ccm_ component object
-If a component developer needs more than one _ccm_ instance out of a reused component or don't know before runtime how many _ccm_ instances will be needed, than the integration of the component object is the right choice. The object offers the methods `instance` and `render`.
+If a component developer needs more than one _ccm_ instance out of a reused component or don't know before runtime how many _ccm_ instances will be needed, than the integration of the component object is the right choice. The object offers the methods `instance` and `render` which allows the component developer to create any amount of _ccm_ instances out of the reused component.
 
 #### Example
 ...
