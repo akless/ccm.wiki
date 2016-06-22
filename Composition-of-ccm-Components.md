@@ -3,11 +3,11 @@
 ### Table Of Contents
 * [Introduction](#introduction)
 * [_ccm_ Dependencies for Composition](#ccm-pependencies-for-composition)
-* [Integration of an _ccm_ component object](#integration-of-an-ccm-component-object)
+* [Integration of an _ccm_ Component Object](#integration-of-an-ccm-component-object)
   * [Example](#example)
-* [Integration of an _ccm_ instance](#integration-of-an-ccm-instance)
+* [Integration of an _ccm_ Instance](#integration-of-an-ccm-instance)
   * [Example](#example-1)
-* [Integration of an _ccm_ proxy instance](#integration-of-an-ccm-proxy-instance)
+* [Integration of an _ccm_ Proxy Instance](#integration-of-an-ccm-proxy-instance)
   * [Example](#example-2)
 
 ### Introduction
@@ -24,7 +24,7 @@ _ccm_ dependency                 | Short description
 
 At runtime the result of the solved _ccm_ dependency is accessible via the corresponding public instance member of the _ccm_ instance. The following sections describes in which situation which integration make sense. Each section gives an simple code example for better explanation.
 
-### Integration of an _ccm_ component object
+### Integration of an _ccm_ Component Object
 If a component developer needs more than one instance of a reused _ccm_ component or don't know before runtime how many instances will be needed, than the integration of the component object is the right choice. The object offers the methods `instance()` and `render()` which allows the component developer to create any amount of _ccm_ instances out of the reused component. Then each created instance could be embedded in a different inner website area, could have different configurations and manage it's content independent of the other created instances without any conflicts or side effects.
 
 #### Example
@@ -54,13 +54,13 @@ ccm.component( {              // This component is also available in this
 
 Be careful that an HTML id must be unique in the hole website and a component developer don't know in which website his component will be embedded in later times and which id's already exists there. To make sure that a self-made id is always unique you have to use the index of your current _ccm_ instance as prefix inside your id.
 
-### Integration of an _ccm_ instance
+### Integration of an _ccm_ Instance
 If only one single _ccm_ instance is needed ...
 
 #### Example
 ...
 
-### Integration of an _ccm_ proxy instance
+### Integration of an _ccm_ Proxy Instance
 ...
 
 #### Example
