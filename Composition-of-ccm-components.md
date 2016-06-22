@@ -21,8 +21,8 @@ The following example shows a _ccm_ component that integrates the object of anot
 ccm.component( {
   name: 'multi_blank',
   config: {
-    component: [ ccm.component, '../blank/ccm.blank.js' ],  // component object integration
-    times: 5  // reused component will be embedded five times in different inner website areas
+    component: [ ccm.component, '../blank/ccm.blank.js' ], // component object integration
+    times: 5 // reused component will be embedded 5 times in different inner website areas
   },
   Instance: function () {
     this.render = function ( callback ) {
