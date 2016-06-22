@@ -28,11 +28,11 @@ ccm.component( {
     this.render = function ( callback ) {
       var element = ccm.helper.element( this ).html( '' );
       for ( var i = 1; i <= this.times; i++ ) {
-        var id = this.index + '-' + i;                   // unique html id for embedding
-        element.append( '<div id="' + id + '"></div>' ); // append inner website area
-        this.component.render( jQuery( '#' + id ) );     // embed reused component
-      }
-      if ( callback ) callback();
+        var id = this.index + '-' + i;                    // prepare unique html id
+        element.append( '<div id="' + id + '"></div>' );  // append inner website area
+        this.component.render( jQuery( '#' + id ) );      // Embed reused component in
+      }                                                   // the appended website area
+      if ( callback ) callback();                         // with the prepared html id.
     }
   }
 } );
