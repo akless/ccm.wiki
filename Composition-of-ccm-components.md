@@ -9,7 +9,7 @@ _ccm_ dependency                 | Short description
 `[ ccm.instance, url, config ]`  | Integrates an new instance of a _ccm_ component.
 `[ ccm.proxy, url, config ]`     | Integrates an proxy instance of a _ccm_ component.
 
-At runtime the result of the solved _ccm_ dependency is accessible via the corresponding public instance member of the _ccm_ instance. The following sections describes in which situation which integration make sense. Each section gives an simple code example.
+At runtime the result of the solved _ccm_ dependency is accessible via the corresponding public instance member of the _ccm_ instance. The following sections describes in which situation which integration make sense. Each section gives an simple code example for better explanation.
 
 ### Integration of an _ccm_ component object
 If a component developer needs more than one instance of a reused _ccm_ component or don't know before runtime how many instances will be needed, than the integration of the component object is the right choice. The object offers the methods `instance()` and `render()` which allows the component developer to create any amount of _ccm_ instances out of the reused component. Then each created instance could be embedded in a different inner website area, could have different configurations and manage it's content independent of the other created instances without any conflicts or side effects.
