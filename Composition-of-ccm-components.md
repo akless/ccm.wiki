@@ -24,7 +24,7 @@ ccm.component( {
   },
   Instance: function () {
     this.render = function ( callback ) {
-      var element = ccm.helper.element();
+      var element = ccm.helper.element( this );
       for ( var i = 1; i <= this.times; i++ ) {
         var id = this.index + '-' + i;
         element.append( '<div id="' + id + '"></div>' );
