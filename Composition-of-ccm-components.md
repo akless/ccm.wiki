@@ -38,7 +38,7 @@ ccm.component( {
 } );
 ```
 
-Be careful that an HTML id must be unique in the hole website and a component developer don't know in which website his component will be embedded in later times and which id's already exists there. To make sure that a self-made id is always unique you have to use the index of the current _ccm_ instance as prefix for your id.
+Be careful that an HTML id must be unique in the hole website and a component developer don't know in which website his component will be embedded in later times and which id's already exists there. To make sure that a self-made id is always unique you have to use the index of your current _ccm_ instance as prefix for your id.
 
 ### Integration of an _ccm_ instance
 If only one single _ccm_ instance is needed ...
