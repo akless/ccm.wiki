@@ -2,7 +2,7 @@
 
 ### Table Of Contents
 * [Introduction](#introduction)
-* [_ccm_ Dependencies for Composition](#ccm-pependencies-for-composition)
+* [_ccm_ Dependencies for Composition](#ccm-dependencies-for-composition)
 * [Integration of an _ccm_ Component Object](#integration-of-an-ccm-component-object)
   * [Example](#example)
 * [Integration of an _ccm_ Instance](#integration-of-an-ccm-instance)
