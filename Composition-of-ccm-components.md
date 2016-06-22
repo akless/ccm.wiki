@@ -18,8 +18,9 @@ If a component developer needs more than one instance of a reused _ccm_ componen
 The following example shows a _ccm_ component that integrates the object of another component and uses it to create several instances out of this reused component. Each created instance gets an own inner website area for own content. In other words: The reused component will be embedded several times. By default the component embeds the blank component five times.
 
 ```js
+/** ccm.multi_blank.js */
 ccm.component( {
-  name: 'multi_blank',
+  name: 'multi_blank',  // This component is also available in this GitHub repository (akless/ccm-developer)
   config: {
     component: [ ccm.component, '../blank/ccm.blank.js' ],  // component obj integration
     times: 5  // amount of times the reused component has to be embedded
