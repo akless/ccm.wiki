@@ -27,22 +27,17 @@ ccm.component( {
 
   Instance: function () {
 
-    var self = this;
-
     this.render = function ( callback ) {
 
       var element = ccm.helper.element();
 
-      for ( var i = 1; i <= self.times; i++ )
-        renderBlank( i );
-
-      if ( callback ) callback();
-
-      function renderBlank( i ) {
+      for ( var i = 1; i <= self.times; i++ ) {
         var id = self.index + '-' + i;
         element.append( '<div id="' + id + '"></div>' );
         self.rating.render( jQuery( '#' + id ) );
       }
+
+      if ( callback ) callback();
     }
   }
 } );
