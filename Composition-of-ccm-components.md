@@ -21,16 +21,16 @@ The following example shows a _ccm_ component that integrates the object of anot
 ccm.component( {
   name: 'multi_blank',
   config: {
-    component: [ ccm.component, '../blank/ccm.blank.js' ], // component object integration
-    times: 5 // reused component will be embedded 5 times in different inner website areas
+    component: [ ccm.component, '../blank/ccm.blank.js' ],  // component object integration
+    times: 5  // reused component will be embedded 5 times in different inner website areas
   },
   Instance: function () {
     this.render = function ( callback ) {
       var element = ccm.helper.element( this ).html( '' );
       for ( var i = 1; i <= this.times; i++ ) {
-        var id = this.index + '-' + i;
-        element.append( '<div id="' + id + '"></div>' );
-        this.component.render( jQuery( '#' + id ) );
+        var id = this.index + '-' + i;                     // unique html id for embedding
+        element.append( '<div id="' + id + '"></div>' );   // append inner website area
+        this.component.render( jQuery( '#' + id ) );       // embed reused component
       }
       if ( callback ) callback();
     }
