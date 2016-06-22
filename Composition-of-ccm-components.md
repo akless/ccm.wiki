@@ -28,17 +28,17 @@ ccm.component( {
     this.render = function ( callback ) {
       var element = ccm.helper.element( this ).html( '' );
       for ( var i = 1; i <= this.times; i++ ) {
-        var id = this.index + '-' + i;                    // prepare unique html id
+        var id = this.index + '-' + i;                    // prepare unique HTML id
         element.append( '<div id="' + id + '"></div>' );  // append inner website area
         this.component.render( jQuery( '#' + id ) );      // Embeds reused component in
       }                                                   // the appended website area
-      if ( callback ) callback();                         // with the prepared html id.
+      if ( callback ) callback();                         // with the prepared HTML id.
     }
   }
 } );
 ```
 
-Be careful that an html id must be unique in the hole website. To guarantee this, each id must have the index of the instance as prefix.
+Be careful that an HTML id must be unique in the hole website and a component developer don't know in which website his component will be embedded in later times and which id's already exists there. To make sure that a self-made id is always unique you have to give use the index of the current _ccm_ instance as prefix.
 
 ### Integration of an _ccm_ instance
 If only one single _ccm_ instance is needed ...
