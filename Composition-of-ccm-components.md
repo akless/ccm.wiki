@@ -30,7 +30,7 @@ ccm.component( {
       for ( var i = 1; i <= this.times; i++ ) {
         var id = this.index + '-' + i;                    // prepare unique html id
         element.append( '<div id="' + id + '"></div>' );  // append inner website area
-        this.component.render( jQuery( '#' + id ) );      // Embed reused component in
+        this.component.render( jQuery( '#' + id ) );      // Embeds reused component in
       }                                                   // the appended website area
       if ( callback ) callback();                         // with the prepared html id.
     }
