@@ -5,9 +5,9 @@
 * [Integration of an _ccm_ component object](#integration-of-an-ccm-component-object)
   * [Example](#example)
 * [Integration of an _ccm_ instance](#integration-of-an-ccm-instance)
-  * [Example](#example2)
+  * [Example](#example-1)
 * [Integration of an _ccm_ proxy instance](#integration-of-an-ccm-proxy-instance)
-  * [Example](#example3)
+  * [Example](#example-2)
 
 ### Introduction
 Components could be reuse other components to compose more complex interactive web apps. A component developer could reuse other components via the instance configuration by setting some of the following _ccm_ dependencies:
