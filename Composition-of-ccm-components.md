@@ -36,6 +36,8 @@ ccm.component( {
 } );
 ```
 
+Be careful that an html id must be unique in the hole website. To guarantee this, each id must have the index of the instance as prefix.
+
 ### Integration of an _ccm_ instance
 If only one single _ccm_ instance is needed ...
 
