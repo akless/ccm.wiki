@@ -25,10 +25,10 @@ ccm.component( {
   Instance: function () {
     this.render = function ( callback ) {
       var element = ccm.helper.element();
-      for ( var i = 1; i <= self.times; i++ ) {
-        var id = self.index + '-' + i;
+      for ( var i = 1; i <= this.times; i++ ) {
+        var id = this.index + '-' + i;
         element.append( '<div id="' + id + '"></div>' );
-        self.rating.render( jQuery( '#' + id ) );
+        this.rating.render( jQuery( '#' + id ) );
       }
       if ( callback ) callback();
     }
