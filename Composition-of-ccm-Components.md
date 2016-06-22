@@ -49,8 +49,6 @@ ccm.component( {              // This component is also available in this
 
 Be careful that an HTML id must be unique in the hole website and a component developer don't know in which website his component will be embedded in later times and which id's already exists there. To make sure that a self-made id is always unique you have to use the index of your current _ccm_ instance as prefix inside your id.
 
-**[--- BELOW PARTS ARE CURRENTLY IN PRODUCTION ---]**
-
 ### Integration of an _ccm_ Instance
 If a component developer wants to embed another component once only, then the integration of an single _ccm_ instance of that component is the right choice. The integrated instance offers the method `render()` for embedding.
 
