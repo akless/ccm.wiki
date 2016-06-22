@@ -22,7 +22,7 @@ ccm.component( {
   name: 'multi_blank',
   config: {
     component: [ ccm.component, '../blank/ccm.blank.js' ],  // component object integration
-    times: 5  // reused component will be embedded 5 times in different inner website areas
+    times: 5                   // amount of times the reused component has to be embedded
   },
   Instance: function () {
     this.render = function ( callback ) {
