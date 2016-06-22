@@ -13,7 +13,7 @@
 ### Introduction
 Components could be reuse other components to compose more complex interactive web apps.
 
-### _ccm_ Dependencies for Composition
+### _ccm_ dependencies for composition
 A component developer could reuse other components via the instance configuration by setting some of the following _ccm_ dependencies:
 
 _ccm_ dependency                 | Short description
