@@ -55,7 +55,7 @@ Be careful that an HTML id must be unique in the hole website and a component de
 **[--- BELOW PARTS ARE CURRENTLY IN PRODUCTION ---]**
 
 ### Integration of an _ccm_ Instance
-If a component developer wants to embed another component once only, then the integration of an single _ccm_ instance of this component is the right choice. The integrated instance offers the method `render()` for embedding.
+If a component developer wants to embed another component once only, then the integration of an single _ccm_ instance of that component is the right choice. The integrated instance offers the method `render()` for embedding.
 
 #### Example
 ...
@@ -69,11 +69,16 @@ ccm.component( {              // This component is also available in this
     instance_b: [ ccm.instance, '../chat/ccm.chat.js' ]
   },
   Instance: function () {
+    this.init = function ( callback ) {
+      this.instance_a.element = ccm.helper.find( this, '.a' );
+      this.instance_b.element = ccm.helper.find( this, '.b' );
+      callback();
+    };
     this.render = function ( callback ) {
       var element = ccm.helper.element( this );
       element.html( '<div class="a"></div><div class="b"></div>' );
-      this.instance_a.render( ccm.helper.find( this, '.a' ) );
-      this.instance_b.render( ccm.helper.find( this, '.b' ) );
+      this.instance_a.render();
+      this.instance_b.render();
       if ( callback ) callback();
     }
   }
