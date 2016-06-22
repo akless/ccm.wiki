@@ -53,7 +53,7 @@ Be careful that an HTML id must be unique in the hole website and a component de
 If a component developer wants to embed another component once only, then the integration of an single _ccm_ instance of that component is the right choice. The integrated instance offers the method `render()` for embedding.
 
 #### Example
-The following example shows a _ccm_ component that integrates two instances of different _ccm_ components. Each integrated instance gets an own inner website area for own content. In other words: Both reused components will be embedded. By default the component embeds the blank component and the chat component.
+The following example shows a _ccm_ component that integrates two instances of different _ccm_ components. Each integrated instance gets an own inner website area for own content. In other words: Both reused components will be embedded. By default the component embeds the blank component and the chat component inside its own website area.
 
 ```js
 /** ccm.blank_chat.js */
