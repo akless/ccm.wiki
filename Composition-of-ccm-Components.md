@@ -77,8 +77,8 @@ ccm.component( {              // This component is also available in this
     this.render = function ( callback ) {
       var element = ccm.helper.element( this );
       element.html( '<div class="a"></div><div class="b"></div>' );
-      this.instance_a.render();    // Embedding of both
-      this.instance_b.render();    // ccm instances.
+      this.instance_a.render();                                    // Embedding of both
+      this.instance_b.render();                                    // ccm instances.
       if ( callback ) callback();
     }
   }
