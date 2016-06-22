@@ -19,22 +19,22 @@ If a component developer needs more than one instance of a reused _ccm_ componen
 ccm.component( {
   name: 'multi_blank',
   config: {
-    rating: [ ccm.component, 'ccm.blank.js' ],
+    component: [ ccm.component, '../blank/ccm.blank.js' ],
     times: 5
   },
   Instance: function () {
     this.render = function ( callback ) {
       var element = ccm.helper.element( this );
+      element.html( 'Embedding of <b>' + this.component.name + '</b> component <b>' + this.times + '</b> times:<hr>' );
       for ( var i = 1; i <= this.times; i++ ) {
         var id = this.index + '-' + i;
-        element.append( '<div id="' + id + '"></div>' );
-        this.rating.render( jQuery( '#' + id ) );
+        element.append( '<div id="' + id + '"></div><hr>' );
+        this.component.render( jQuery( '#' + id ) );
       }
       if ( callback ) callback();
     }
   }
-} );
-```
+} );```
 
 ### Integration of an _ccm_ instance
 If only one single _ccm_ instance is needed ...
