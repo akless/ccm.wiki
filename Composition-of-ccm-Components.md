@@ -70,15 +70,15 @@ ccm.component( {              // This component is also available in this
   },
   Instance: function () {
     this.init = function ( callback ) {
-      this.instance_a.element = ccm.helper.find( this, '.a' );
-      this.instance_b.element = ccm.helper.find( this, '.b' );
+      this.instance_a.element = ccm.helper.find( this, '.a' );  // Set website area for
+      this.instance_b.element = ccm.helper.find( this, '.b' );  // both ccm instances.
       callback();
     };
     this.render = function ( callback ) {
       var element = ccm.helper.element( this );
       element.html( '<div class="a"></div><div class="b"></div>' );
       this.instance_a.render();
-      this.instance_b.render();
+      this.instance_b.render();    // Embedding of both ccm instances.
       if ( callback ) callback();
     }
   }
