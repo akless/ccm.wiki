@@ -65,9 +65,9 @@ If a component developer wants to embed another component once only, then the in
 ccm.component( {              // This component is also available in this
   name: 'blank_chat',         // GitHub repository (akless/ccm-developer).
   config: {
-    instance_a: [ ccm.instance, '../blank/ccm.blank.js' ],
-    instance_b: [ ccm.instance, '../chat/ccm.chat.js' ]
-  },
+    instance_a: [ ccm.instance, '../blank/ccm.blank.js' ],  // Integration of two ccm
+    instance_b: [ ccm.instance, '../chat/ccm.chat.js' ]     // instances of different
+  },                                                        // ccm components.
   Instance: function () {
     this.init = function ( callback ) {
       this.instance_a.element = ccm.helper.find( this, '.a' );  // Set website area for
@@ -77,8 +77,8 @@ ccm.component( {              // This component is also available in this
     this.render = function ( callback ) {
       var element = ccm.helper.element( this );
       element.html( '<div class="a"></div><div class="b"></div>' );
-      this.instance_a.render();
-      this.instance_b.render();    // Embedding of both ccm instances.
+      this.instance_a.render();    // Embeds each of both ccm instances
+      this.instance_b.render();    // in an different inner website area.
       if ( callback ) callback();
     }
   }
