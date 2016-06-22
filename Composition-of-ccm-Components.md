@@ -65,8 +65,8 @@ If a component developer wants to embed another component once only, then the in
 ccm.component( {              // This component is also available in this
   name: 'blank_chat',         // GitHub repository (akless/ccm-developer).
   config: {
-    instance_a: [ ccm.component, '../blank/ccm.blank.js' ],
-    instance_b: [ ccm.component, '../chat/ccm.chat.js' ]
+    instance_a: [ ccm.instance, '../blank/ccm.blank.js' ],
+    instance_b: [ ccm.instance, '../chat/ccm.chat.js' ]
   },
   Instance: function () {
     this.render = function ( callback ) {
