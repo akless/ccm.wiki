@@ -7,7 +7,7 @@ _ccm_ dependency                 | Short description
 ---------------------------------|--------------------------------------------------------
 `[ ccm.component, url, config ]` | Integrates the object of a _ccm_ component.
 `[ ccm.instance, url, config ]`  | Integrates an new instance of a _ccm_ component.
-`[ ccm.proxy, url, config ]`     | Integrates an _ccm_ proxy instance of a _ccm_ component.
+`[ ccm.proxy, url, config ]`     | Integrates an proxy instance of a _ccm_ component.
 
 At runtime the result of the solved _ccm_ dependency is accessible via the corresponding public instance member of the _ccm_ instance. The following sections describes in which situation which integration make sense. Each section gives an simple code example.
 
