@@ -24,17 +24,17 @@ ccm.component( {
   },
   Instance: function () {
     this.render = function ( callback ) {
-      var element = ccm.helper.element( this );
-      element.html( 'Embedding of <b>' + this.component.name + '</b> component <b>' + this.times + '</b> times:<hr>' );
+      var element = ccm.helper.element( this ).html( '' );
       for ( var i = 1; i <= this.times; i++ ) {
         var id = this.index + '-' + i;
-        element.append( '<div id="' + id + '"></div><hr>' );
+        element.append( '<div id="' + id + '"></div>' );
         this.component.render( jQuery( '#' + id ) );
       }
       if ( callback ) callback();
     }
   }
-} );```
+} );
+```
 
 ### Integration of an _ccm_ instance
 If only one single _ccm_ instance is needed ...
