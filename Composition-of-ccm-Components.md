@@ -55,7 +55,7 @@ Be careful that an HTML id must be unique in the hole website and a component de
 **[--- BELOW PARTS ARE CURRENTLY IN PRODUCTION ---]**
 
 ### Integration of an _ccm_ Instance
-If a component developer wants to embed another component once only, then the integration of an single _ccm_ instance is the right choice. The instance offers the method `render()` for embedding.
+If a component developer wants to embed another component once only, then the integration of an single instance is the right choice. The integrated _ccm_ instance offers the method `render()` for embedding.
 
 #### Example
 ...
