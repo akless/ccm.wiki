@@ -79,3 +79,5 @@ ccm.component( {              // This component is also available in this
   }
 } );
 ```
+
+Note that you have to avoid selecting HTML tags outside the website area of your current _ccm_instance. So make sure to use the helper function `ccm.helper.find()` for selecting inner HTML tags.
