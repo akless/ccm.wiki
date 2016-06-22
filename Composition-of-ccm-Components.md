@@ -5,8 +5,6 @@
   * [Example](#example)
 * [Integration of an _ccm_ Instance](#integration-of-an-ccm-instance)
   * [Example](#example-1)
-* [Integration of an _ccm_ Proxy Instance](#integration-of-an-ccm-proxy-instance)
-  * [Example](#example-2)
 
 ### Introduction
 Components could be reuse other components to compose more complex interactive web apps.
@@ -18,7 +16,6 @@ _ccm_ dependency                 | Short description
 ---------------------------------|--------------------------------------------------------
 `[ ccm.component, url, config ]` | Integrates the object of a _ccm_ component.
 `[ ccm.instance, url, config ]`  | Integrates an new instance of a _ccm_ component.
-`[ ccm.proxy, url, config ]`     | Integrates an proxy instance of a _ccm_ component.
 
 At runtime the result of the solved _ccm_ dependency is accessible via the corresponding public instance member of the _ccm_ instance. The following sections describes in which situation which integration make sense. Each section gives an simple code example for better explanation.
 
@@ -58,7 +55,7 @@ Be careful that an HTML id must be unique in the hole website and a component de
 If a component developer wants to embed another component once only, then the integration of an single _ccm_ instance of that component is the right choice. The integrated instance offers the method `render()` for embedding.
 
 #### Example
-...
+The following example shows a _ccm_ component that integrates two instances of different _ccm_ components. Each integrated instance gets an own inner website area for own content. In other words: Both reused components will be embedded. By default the component embeds the blank component and the chat component.
 
 ```js
 /** ccm.blank_chat.js */
@@ -84,9 +81,3 @@ ccm.component( {              // This component is also available in this
   }
 } );
 ```
-
-### Integration of an _ccm_ Proxy Instance
-...
-
-#### Example
-...
