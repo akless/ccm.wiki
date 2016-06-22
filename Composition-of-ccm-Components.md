@@ -23,7 +23,7 @@ _ccm_ dependency                 | Short description
 At runtime the result of the solved _ccm_ dependency is accessible via the corresponding public instance member of the _ccm_ instance. The following sections describes in which situation which integration make sense. Each section gives an simple code example for better explanation.
 
 ### Integration of an _ccm_ Component Object
-If a component developer needs more than one instance of a reused _ccm_ component or don't know before runtime how many instances will be needed, than the integration of the component object is the right choice. The object offers the methods `instance()` and `render()` which allows the component developer to create any amount of _ccm_ instances out of the reused component. Then each created instance could be embedded in a different inner website area, could have different configurations and manage it's content independent of the other created instances without any conflicts or side effects.
+If a component developer needs more than one instance of a reused _ccm_ component or don't know before runtime how many instances will be needed, then the integration of the component object is the right choice. The object offers the methods `instance()` and `render()` which allows the component developer to create any amount of _ccm_ instances out of the reused component. Then each created instance could be embedded in a different inner website area, could have different configurations and manage it's content independent of the other created instances without any conflicts or side effects.
 
 #### Example
 The following example shows a _ccm_ component that integrates the object of another component and uses it to create several instances out of this reused component. Each created instance gets an own inner website area for own content. In other words: The reused component will be embedded several times. By default the component embeds the blank component five times.
@@ -55,10 +55,30 @@ Be careful that an HTML id must be unique in the hole website and a component de
 **[--- BELOW PARTS ARE CURRENTLY IN PRODUCTION ---]**
 
 ### Integration of an _ccm_ Instance
-If only one single _ccm_ instance is needed ...
+If a component developer wants to embed another component once only, then the integration of an single _ccm_ instance is the right choice. The instance offers the method `render()` for embedding.
 
 #### Example
 ...
+
+```js
+/** ccm.blank_chat.js */
+ccm.component( {              // This component is also available in this
+  name: 'blank_chat',         // GitHub repository (akless/ccm-developer).
+  config: {
+    instance_a: [ ccm.component, '../blank/ccm.blank.js' ],
+    instance_b: [ ccm.component, '../chat/ccm.chat.js' ]
+  },
+  Instance: function () {
+    this.render = function ( callback ) {
+      var element = ccm.helper.element( this );
+      element.html( '<div class="a"></div><div class="b"></div>' );
+      this.instance_a.render( ccm.helper.find( this, '.a' ) );
+      this.instance_b.render( ccm.helper.find( this, '.b' ) );
+      if ( callback ) callback();
+    }
+  }
+} );
+```
 
 ### Integration of an _ccm_ Proxy Instance
 ...
