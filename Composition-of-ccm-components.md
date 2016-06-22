@@ -17,18 +17,27 @@ If a component developer needs more than one instance of a reused _ccm_ componen
 #### Example
 ```js
 ccm.component( {
+
   name: 'multi_blank',
+
   config: {
     rating: [ ccm.component, 'ccm.blank.js' ],
     times: 5
   },
+
   Instance: function () {
+
     var self = this;
+
     this.render = function ( callback ) {
+
       var element = ccm.helper.element();
+
       for ( var i = 1; i <= self.times; i++ )
         renderBlank( i );
+
       if ( callback ) callback();
+
       function renderBlank( i ) {
         var id = self.index + '-' + i;
         element.append( '<div id="' + id + '"></div>' );
