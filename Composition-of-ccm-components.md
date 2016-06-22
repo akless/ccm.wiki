@@ -15,7 +15,28 @@ At runtime the result of the solved _ccm_ dependency is accessible via the corre
 If a component developer needs more than one instance of a reused _ccm_ component or don't know before runtime how many instances will be needed, than the integration of the component object is the right choice. The object offers the methods `instance()` and `render()` which allows the component developer to create any amount of _ccm_ instances out of the reused component.
 
 #### Example
-...
+```js
+ccm.component( {
+  name: 'multi_blank',
+  config: {
+    rating: [ ccm.component, 'ccm.blank.js' ]
+  },
+  Instance: function () {
+    var self = this;
+    this.render = function ( callback ) {
+      var element = ccm.helper.element();
+      for ( var i = 1; i <= 10; i++ )
+        renderBlank( i );
+      if ( callback ) callback();
+      function renderBlank( i ) {
+        var id = self.index + '-' + i;
+        element.append( '<div id="' + id + '"></div>' );
+        self.rating.render( jQuery( '#' + id ) );
+      }
+    }
+  }
+} );
+```
 
 ### Integration of an _ccm_ instance
 If only one single _ccm_ instance is needed ...
