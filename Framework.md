@@ -25,7 +25,7 @@ In der Regel bieten die Webbrowser in ihren Entwicklerwerkzeugen eine Befehlszei
 
 ### Bekannte öffentliche URL's
 
-Hier eine Liste öffentlicher URL's, über welche die _ccm.js_ einbindbar ist (_Stand: 16.05.2016_):
+Hier eine Liste öffentlicher URL's, über welche die _ccm.js_ einbindbar ist (_Stand: 11.08.2016_):
 * http://akless.github.io/ccm-developer/libs/ccm.min.js (latest version)
 * http://akless.github.io/ccm-developer/libs/ccm-6.4.0.min.js (ccm v6.4.0)
 * http://akless.github.io/ccm-developer/libs/ccm-6.3.0.min.js (ccm v6.3.0)
