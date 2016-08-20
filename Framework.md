@@ -26,12 +26,8 @@ In der Regel bieten die Webbrowser in ihren Entwicklerwerkzeugen eine Befehlszei
 ### Bekannte öffentliche URL's
 
 Hier eine Liste von URL's, über welche das _ccm_-Framework einbindbar ist (_Stand: 19.08.2016_):
-* https://akless.github.io/ccm-developer/libs/ccm.min.js (latest version hosted from author)
-* https://akless.github.io/ccm-developer/libs/ccm-6.6.0.min.js (ccm v6.6.0)
-* https://akless.github.io/ccm-developer/libs/ccm-6.5.0.min.js (ccm v6.5.0)
-* https://akless.github.io/ccm-developer/libs/ccm-6.4.0.min.js (ccm v6.4.0)
-* https://akless.github.io/ccm-developer/libs/ccm-6.3.0.min.js (ccm v6.3.0)
-* https://akless.github.io/ccm-developer/libs/ccm-6.2.0.min.js (ccm v6.2.0)
+* https://akless.github.io/ccm-developer/resources/ccm/ccm.min.js (latest version hosted from author)
+* https://akless.github.io/ccm-developer/resources/ccm/ccm-6.6.0.min.js (ccm v6.6.0)
 * https://kaul.inf.h-brs.de/ccm/ccm.js (latest version)
 
 ### Automatisches Nachladen von jQuery
