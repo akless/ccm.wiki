@@ -25,9 +25,10 @@ In der Regel bieten die Webbrowser in ihren Entwicklerwerkzeugen eine Befehlszei
 
 ### Bekannte öffentliche URL's
 
-Hier eine Liste von URL's, über welche das _ccm_-Framework einbindbar ist (_Stand: 20.08.2016_):
+Hier eine Liste von URL's, über welche das _ccm_-Framework einbindbar ist (_Stand: 07.09.2016_):
 * https://akless.github.io/ccm-developer/resources/ccm/ccm.min.js
 * https://akless.github.io/ccm-developer/resources/ccm/versions/ccm-6.6.0.min.js
+* https://akless.github.io/ccm-developer/resources/ccm/versions/ccm-6.7.0.min.js
 
 ### Automatisches Nachladen von jQuery
 Da das Framework als einzige Abhängigkeit die freie JavaScript-Bibliothek [jQuery](https://jquery.com/) benötigt, wird diese bei der Einbindung des Frameworks in eine Webseite automatisch nachgeladen, falls jQuery zu diesem Zeitpunkt noch nicht eingebunden ist.
