@@ -25,8 +25,9 @@ In der Regel bieten die Webbrowser in ihren Entwicklerwerkzeugen eine Befehlszei
 
 ### Bekannte öffentliche URL's
 
-Hier eine Liste von URL's, über welche das _ccm_-Framework einbindbar ist (_Stand: 25.11.2016_):
+Hier eine Liste von URL's, über welche das _ccm_-Framework einbindbar ist (_Stand: 29.05.2017_):
 * https://akless.github.io/ccm-developer/resources/ccm/ccm.min.js (_latest version_)
+* https://akless.github.io/ccm-developer/resources/ccm/versions/ccm-8.0.0.min.js
 * https://akless.github.io/ccm-developer/resources/ccm/versions/ccm-7.4.0.min.js
 * https://akless.github.io/ccm-developer/resources/ccm/versions/ccm-7.3.0.min.js
 * https://akless.github.io/ccm-developer/resources/ccm/versions/ccm-7.2.0.min.js
