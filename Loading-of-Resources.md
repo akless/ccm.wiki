@@ -7,6 +7,10 @@
 The [_ccm_ framework](Framework) provides a service for asynchronous loading of resources.
 It could be used with the method `ccm.load`.
 
+Via `ccm.load` a single or any number of resources can be loaded.
+When multiple resources are loaded, `ccm.load` returns an array containing the results in the same order in which the parameters were passed.
+It can be flexibly controlled which resources are loaded serially and which ones in parallel.
+
 All parameters passed to `ccm.load`, which are reference data types, are cloned to prevent them from being changed externally.
 
 ### Syntax
