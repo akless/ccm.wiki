@@ -1,1 +1,1 @@
-This <i>ccm</i> interface allows resources to be loaded, regardless of other <i>ccm</i> interfaces.
+The _ccm_ interface `ccm.load` allows asynchronous loading of resources.
