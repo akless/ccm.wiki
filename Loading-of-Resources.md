@@ -10,6 +10,14 @@ It could be used with the method `ccm.load`.
 
 ### Parameter Values
 Parameter                              | Description
----------------------------------------|--------------------------------------------------------
+---------------------------------------|--------------------------------------------------------------------------
 `resource1, resource2, ..., resourceX` | Required. The resource(s) to load asynchronously.
-`callback`                             | Callback when all resources are loaded (first parameter are the results).
+`callback`                             | Callback when all resources are loaded.
+
+### Technical Details
+
+**Return Value**
+* Result(s) of the `ccm.load` call
+
+**JavaScript Version:**
+* ECMAScript 6
