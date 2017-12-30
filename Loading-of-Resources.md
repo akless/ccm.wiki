@@ -149,3 +149,7 @@ ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/image.png', callback );
 ```
 
 From the moment the callback is called, the loaded image is in the browser cache.
+
+#### ...
+
+...
