@@ -83,6 +83,12 @@ params       | HTTP parameters to send (in the case of a data exchange).
 jsonp        | Use JSONP (only relevant in case of data exchange).
 ignore_cache | Ignore any result already cached by *ccm*.
 
+Take a look at the examples below to see how each property can be used.
+
+#### Loading of Several Resources with a Single `ccm.load` Call
+
+On a single `ccm.load` call several resources can be loaded at once.
+
 Via `ccm.load` a single or any number of resources can be loaded:
 
 ```js
