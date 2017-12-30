@@ -112,4 +112,4 @@ This is the content of the loaded HTML file.
 ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/hello.html', console.log );
 ```
 
-Result in the browser console: `"Hello, <b>World</b>!"`
+The result in the browser console is again: `"Hello, <b>World</b>!"`
