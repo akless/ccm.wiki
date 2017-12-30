@@ -12,6 +12,8 @@
   * [Loading (and executing) of a CSS file in a Shadow DOM context](#loading-and-executing-of-a-css-file-in-a-shadow-dom-context)
   * [Preloading of an image file](#preloading-of-an-image-file)
 
+***
+
 ### Introduction
 
 The [_ccm_ framework]() provides a service for asynchronous loading of resources.
@@ -40,6 +42,8 @@ Parameter                              | Description
 **JavaScript Version:**
 * ECMAScript 6
 
+***
+
 ### Detailed Explanation
 
 In the following, all aspects of how to use `ccm.load` are described in detail.
@@ -54,6 +58,8 @@ ccm.load( 'style.css' );
 
 The URL of the resource can be a relative or an absolute path.
 The resource does not have to be within the same domain and can be loaded cross-domain.
+
+#### Loading by Resource Data Object
 
 Instead of an URL, an object can be passed, which then contains other information besides the URL, via which the loading of the resource is even more flexible controllable.
 For example, when loading a resource, it can be specified in which context it is loaded.
