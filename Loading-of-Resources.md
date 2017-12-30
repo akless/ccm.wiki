@@ -100,7 +100,16 @@ All parameters passed to `ccm.load`, which are reference data types, are cloned 
 #### Loading the content of an HTML file with a relative path
 
 ```js
-ccm.load( 'unit_tests/dummy.html', console.log );
+ccm.load( 'unit_tests/hello.html', console.log );
 ```
+
 Result in the browser console: `"Hello, <b>World</b>!"`  
 This is the content of the loaded HTML file.
+
+#### Loading the content of an HTML file with a absolute path
+
+```js
+ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/hello.html', console.log );
+```
+
+Result in the browser console: `"Hello, <b>World</b>!"`
