@@ -7,6 +7,7 @@
 * [Detailed Explanation](#detailed-explanation)
   * [Simplest Case: Loading by URL](#simplest-case-loading-by-url)
   * [Loading by Resource Data Object](#loading-by-resource-data-object)
+  * [Result of a ccm.load Call](#result-of-a-ccm-load-call)
   * [Loading of Multiple Resources at Once](#loading-of-multiple-resources-at-once)
   * [Parallel and Serial Loading of Resources](#parallel-and-serial-loading-of-resources)
 * [More Examples](#more-examples)
