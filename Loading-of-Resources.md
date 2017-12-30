@@ -125,7 +125,7 @@ The CSS rules contained in the CSS file are now active inside the global DOM.
 The `<head>` now contains:  
 `<link rel="stylesheet", type="text/css" href="https://akless.github.io/ccm/unit_tests/dummy/style.css">`
 
-The result in the browser console is the URL of the CSS file is:  
+The result in the browser console is the URL of the CSS file:  
 `"https://akless.github.io/ccm/unit_tests/dummy/style.css"`
 
 #### Loading (and executing) of a CSS file in a Shadow DOM context
@@ -141,3 +141,11 @@ ccm.load( {
 ```
 
 This time the CSS rules contained in the CSS file are now active inside the Shadow DOM and the `<link>` element is appended to the *shadow-root* of `shadow`.
+
+#### Preloading of an image file
+
+```js
+ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/image.png', callback );
+```
+
+From the moment the callback is called, the loaded image is in the browser cache.
