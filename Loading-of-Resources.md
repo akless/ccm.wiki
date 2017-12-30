@@ -11,7 +11,7 @@
 
 The [_ccm_ framework](Framework) provides a service for asynchronous loading of resources.
 It could be used with the method `ccm.load`.
-With `ccm.load` you can load resources such as HTML, CSS, JavaScript and JSON files, on-demand and cross-domain.
+With `ccm.load` you can load resources such as HTML, CSS, Images, JavaScript and JSON, on-demand and cross-domain.
 
 ### Syntax
 
