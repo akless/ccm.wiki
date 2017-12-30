@@ -86,7 +86,7 @@ params       | HTTP parameters to send (in the case of a data exchange).
 jsonp        | Use JSONP (only relevant in case of data exchange).
 ignore_cache | Ignore any result already cached by *ccm*.
 
-Take a look at the [examples](#more-examples) to learn more how each property can be used.
+See the [examples](#more-examples) to learn more about how each property can be used.
 
 #### Loading of Multiple Resources at Once
 
