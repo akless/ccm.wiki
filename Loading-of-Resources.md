@@ -121,15 +121,14 @@ If loading a resource does not supply anything specific, the default result is t
 
 ## Parallel and Serial Loading of Resources
 
-...
-
-***
-
 It can be flexibly controlled which resources are loaded serially and which ones in parallel:
+By default, resources are loaded in parallel.
 
 ```js
 ...
 ```
+
+***
 
 `ccm.load` returns only a return value if no asynchronous operations have occurred.
 This is only the case if all resources to be loaded were already loaded before and all results come directly from the *ccm* cache:
