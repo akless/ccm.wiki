@@ -64,9 +64,14 @@ ccm.load( { url: 'style.css', context: shadow } );
 
 Here is a list of settings that can be made for loading a resource via such an object:
 
-... | ...
-----|----
-... | ...
+Property     | Description
+-------------|----------------------------------------------------------------------
+url          | Required. URL of the resource.
+context      | Context in which the resource should be loaded (default is `<head>`).
+method       | HTTP method to use: `'GET'` or `'POST'` (default is `'POST'`).
+params       | HTTP parameters to send (in the case of a data exchange).
+jsonp        | Use JSONP (only relevant in case of data exchange).
+ignore_cache | Ignore any result already cached by *ccm*.
 
 Via `ccm.load` a single or any number of resources can be loaded:
 
