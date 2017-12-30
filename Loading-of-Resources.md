@@ -99,7 +99,7 @@ The following example loads the content `"Hello, <b>World</b>!"` of a HTML file:
 
 ```js
 const first = ccm.load( 'hello.html', result => {
-  const second = ccm.load( 'hello.html', result => console.log( result ) );
+  const second = ccm.load( 'hello.html', result => {} );
 } );
 ```
 
