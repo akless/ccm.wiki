@@ -34,7 +34,7 @@ Parameter                              | Description
 
 ### Detailed Explanation
 
-In the simplest case, only a URL is passed as a parameter for a resource to be loaded:
+In the simplest case, only an URL is passed as a parameter for a resource to be loaded:
 
 ```js
 ccm.load( 'style.css' );
