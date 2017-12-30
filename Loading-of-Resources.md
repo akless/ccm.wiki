@@ -14,10 +14,11 @@ When multiple resources are loaded, `ccm.load` returns an array instead of a sin
 The array contains the results in the order in which the parameters were passed.
 It can be flexibly controlled which resources are loaded serially and which ones in parallel.
 
-All parameters passed to `ccm.load`, which are reference data types, are cloned to prevent them from being changed externally.
-
 `ccm.load` returns only a return value if no asynchronous operations have occurred.
-This is the case, for example, if all resources to be loaded were already loaded before and all results come directly from the *ccm* cache.
+This is only the case if all resources to be loaded were already loaded before and all results come directly from the *ccm* cache. 
+In any case, the results are passed to the callback as the first parameter.
+
+All parameters passed to `ccm.load`, which are reference data types, are cloned to prevent them from being changed externally.
 
 ### Syntax
 
