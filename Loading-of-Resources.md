@@ -97,7 +97,7 @@ ccm.load( 'hello.html', 'style.css', 'image.png', console.log );
 ```
 
 When multiple resources are loaded, the callback receives an array instead of a single value as the result.
-The array contains the results in the order in which the parameters were passed.
+The array contains the results in the order in which the `ccm.load` parameters were passed.
 
 In this case, the result in the browser console would be:  
 `[ "Hello, <b>World</b>!", "style.css", "image.png" ]`.
