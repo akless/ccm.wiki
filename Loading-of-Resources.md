@@ -93,13 +93,14 @@ See the [examples](#more-examples) to learn more about how each property can be 
 On a single `ccm.load` call several resources can be loaded at once:
 
 ```js
-ccm.load( 'hello.html', 'style.css', console.log );
+ccm.load( 'hello.html', 'style.css', 'image.png', console.log );
 ```
 
 When multiple resources are loaded, the callback receives an array instead of a single value as the result.
 The array contains the results in the order in which the parameters were passed.
 In this case, the result in the browser console would be:
-`[ "Hello, <b>World</b>!", "style.css" ]`
+`[ "Hello, <b>World</b>!", "style.css", "image.png" ]`.
+If loading a resource does not supply anything specific, the default result is the URL of the resource. This applies, for example, when loading CSS and images.
 
 ***
 
