@@ -50,6 +50,7 @@ The CSS contained in a CSS file can now also be loaded into a specific [Shadow D
 ```js
 const shadow = document.createElement( 'div' );
 shadow.attachShadow( { mode: 'open' } );
+
 ccm.load( { url: 'style.css', context: shadow } );
 ```
 
