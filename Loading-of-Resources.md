@@ -90,21 +90,18 @@ See the [examples](#more-examples) to learn more about how each property can be 
 
 #### Loading of Multiple Resources at Once
 
-On a single `ccm.load` call several resources can be loaded at once.
-
-Via `ccm.load` a single or any number of resources can be loaded:
+On a single `ccm.load` call several resources can be loaded at once:
 
 ```js
-...
+ccm.load( 'hello.html', 'style.css', 'image.png', console.log );
 ```
 
-When multiple resources are loaded, `ccm.load` returns an array instead of a single value as the return value:
-
-```js
-...
-```
-
+When multiple resources are loaded, the callback receives an array instead of a single value as the result.
 The array contains the results in the order in which the parameters were passed.
+In this case, the result in the browser console would be:
+`[ "Hello, <b>World</b>!", "style.css" ]`
+
+***
 
 It can be flexibly controlled which resources are loaded serially and which ones in parallel:
 
