@@ -93,7 +93,7 @@ See the [examples](#more-examples) to learn more about how each property can be 
 On a single `ccm.load` call several resources can be loaded at once:
 
 ```js
-ccm.load( 'hello.html', 'style.css', 'image.png', console.log );
+ccm.load( 'hello.html', 'style.css', console.log );
 ```
 
 When multiple resources are loaded, the callback receives an array instead of a single value as the result.
