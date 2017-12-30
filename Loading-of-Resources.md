@@ -33,7 +33,16 @@ Parameter                              | Description
 
 ### Detailed Explanation
 
-In the simplest case, only a URL is passed as a parameter for a resource to be loaded. Instead of a URL, an object can be passed, which then contains other information besides the URL, via which the loading of the resource is even more flexible controllable.
+In the simplest case, only a URL is passed as a parameter for a resource to be loaded:
+
+```js
+ccm.load( 'style.css' );
+```
+
+The URL of the resource can be a relative or an absolute path.
+The resource does not have to be within the same domain and can be loaded cross-domain.
+
+Instead of a URL, an object can be passed, which then contains other information besides the URL, via which the loading of the resource is even more flexible controllable.
 
 Via `ccm.load` a single or any number of resources can be loaded.
 When multiple resources are loaded, `ccm.load` returns an array instead of a single value as the return value.
