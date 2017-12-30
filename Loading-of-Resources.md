@@ -135,7 +135,7 @@ const shadow = document.createElement( 'div' );
 shadow.attachShadow( { mode: 'open' } );
 
 ccm.load( {
-  url: 'https://akless.github.io/ccm/unit_tests/dummy.css',
+  url: 'https://akless.github.io/ccm/unit_tests/dummy/style.css',
   context: shadow
 } );
 ```
