@@ -24,7 +24,7 @@ All parameters passed to `ccm.load`, which are reference data types, are cloned 
 
 Parameter                              | Description
 ---------------------------------------|--------------------------------------------------------------------------
-`resource1, resource2, ..., resourceX` | Required. The resource(s) to load asynchronously.
+`resource1, resource2, ..., resourceX` | Required. The resources to be loaded.
 `callback`                             | Callback when all resources are loaded.
 
 ### Technical Details
