@@ -106,7 +106,7 @@ ccm.load( 'unit_tests/hello.html', console.log );
 Result in the browser console: `"Hello, <b>World</b>!"`  
 This is the content of the loaded HTML file.
 
-#### Loading the content of an HTML file with a absolute path
+#### Loading the content of an HTML file with an absolute path
 
 ```js
 ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/hello.html', console.log );
