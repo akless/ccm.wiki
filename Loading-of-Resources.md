@@ -1,6 +1,9 @@
 ### Table Of Contents
 
 * [Introduction](#introduction)
+* [Syntax](#syntax)
+* [Technical Details](#technical-details)
+* [More Examples](#more-examples)
 
 ### Introduction
 
