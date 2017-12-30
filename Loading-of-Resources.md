@@ -45,8 +45,6 @@ Parameter                              | Description
 **JavaScript Version:**
 * ECMAScript 6
 
-***
-
 # Detailed Explanation
 
 In the following, all aspects of how to use `ccm.load` are described in detail.
