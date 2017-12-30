@@ -17,8 +17,6 @@
   * [Loading (and Executing) of a CSS File in a Shadow DOM Context](#loading-and-executing-of-a-css-file-in-a-shadow-dom-context)
   * [Preloading of an Image File](#preloading-of-an-image-file)
 
-***
-
 # Introduction
 
 The [_ccm_ framework]() provides a service for asynchronous loading of resources.
