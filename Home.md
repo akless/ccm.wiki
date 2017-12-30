@@ -1,3 +1,3 @@
-This wiki is still under construction.
+This wiki is under construction.
 
 Feel free to explore what already exists.
