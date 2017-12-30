@@ -140,12 +140,12 @@ In the example, resources are loaded as follows:
 
 Resource      | Timeline
 --------------|-------------------
-`hello.html`  | ******____________
-`style.css`   | ******____________
-`image.png`   | ______******______
-`data.json`   | ____________******
-`script.js`   | ____________******
-`picture.jpg` | ******____________
+`hello.html`  | ******............
+`style.css`   | ******............
+`image.png`   | ......******......
+`data.json`   | ............******
+`script.js`   | ............******
+`picture.jpg` | ******............
 
 ***
 
