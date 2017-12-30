@@ -3,27 +3,13 @@
 * [Introduction](#introduction)
 * [Syntax](#syntax)
 * [Technical Details](#technical-details)
+* [Detailed Explanation](#detailed-explanation)
 * [More Examples](#more-examples)
 
 ### Introduction
 
 The [_ccm_ framework](Framework) provides a service for asynchronous loading of resources.
 It could be used with the method `ccm.load`.
-
-In the simplest case, only a URL is passed as a parameter for a resource to be loaded. Instead of a URL, an object can be passed, which then contains other information besides the URL, via which the loading of the resource is even more flexible controllable.
-
-Via `ccm.load` a single or any number of resources can be loaded.
-When multiple resources are loaded, `ccm.load` returns an array instead of a single value as the return value.
-The array contains the results in the order in which the parameters were passed.
-It can be flexibly controlled which resources are loaded serially and which ones in parallel.
-
-`ccm.load` returns only a return value if no asynchronous operations have occurred.
-This is only the case if all resources to be loaded were already loaded before and all results come directly from the *ccm* cache. 
-In any case, the results are passed to the `callback` as the first parameter.
-
-All parameters passed to `ccm.load`, which are reference data types, are cloned to prevent them from being changed externally.
-
-...
 
 ### Syntax
 
@@ -43,6 +29,23 @@ Parameter                              | Description
 
 **JavaScript Version:**
 * ECMAScript 6
+
+### Detailed Explanation
+
+In the simplest case, only a URL is passed as a parameter for a resource to be loaded. Instead of a URL, an object can be passed, which then contains other information besides the URL, via which the loading of the resource is even more flexible controllable.
+
+Via `ccm.load` a single or any number of resources can be loaded.
+When multiple resources are loaded, `ccm.load` returns an array instead of a single value as the return value.
+The array contains the results in the order in which the parameters were passed.
+It can be flexibly controlled which resources are loaded serially and which ones in parallel.
+
+`ccm.load` returns only a return value if no asynchronous operations have occurred.
+This is only the case if all resources to be loaded were already loaded before and all results come directly from the *ccm* cache. 
+In any case, the results are passed to the `callback` as the first parameter.
+
+All parameters passed to `ccm.load`, which are reference data types, are cloned to prevent them from being changed externally.
+
+...
 
 ### More Examples
 
