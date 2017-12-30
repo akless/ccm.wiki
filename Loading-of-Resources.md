@@ -16,7 +16,7 @@ It can be flexibly controlled which resources are loaded serially and which ones
 
 `ccm.load` returns only a return value if no asynchronous operations have occurred.
 This is only the case if all resources to be loaded were already loaded before and all results come directly from the *ccm* cache. 
-In any case, the results are passed to the callback as the first parameter.
+In any case, the results are passed to the `callback` as the first parameter.
 
 All parameters passed to `ccm.load`, which are reference data types, are cloned to prevent them from being changed externally.
 
