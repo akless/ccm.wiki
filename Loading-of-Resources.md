@@ -89,6 +89,24 @@ ignore_cache | Ignore any result already cached by *ccm*.
 
 See the [examples](#more-examples) to learn more about how each property can be used.
 
+#### Result of a `ccm.load` Call
+
+`ccm.load` returns only a return value if no asynchronous operations have occurred.
+This is only the case if all resources to be loaded were already loaded before and all results come directly from the *ccm* cache.
+In any case, the results are passed to the `callback` as the first parameter.
+The following example loads the content `"Hello, <b>World</b>!"` of a HTML file:
+
+```js
+const first = ccm.load( 'hello.html', result => {
+  const second = ccm.load( 'hello.html' );
+} );
+```
+
+`first` is `undefined` because the HTML content has to be loaded asynchronously.
+`second` is `"Hello, <b>World</b>!"` because the content is already cached.
+In any case `result` contains the expected value.
+
+
 #### Loading of Multiple Resources at Once
 
 On a single `ccm.load` call several resources can be loaded at once:
