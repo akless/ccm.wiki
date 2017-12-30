@@ -140,7 +140,4 @@ ccm.load( {
 } );
 ```
 
-This time the CSS rules contained in the CSS file are now active inside the Shadow DOM.
-
-The shadow root of `shadow` now contains:  
-`<link rel="stylesheet", type="text/css" href="https://akless.github.io/ccm/unit_tests/dummy/style.css">`
+This time the CSS rules contained in the CSS file are now active inside the Shadow DOM and the `<link>` element is appended to the *shadow-root* of `shadow`.
