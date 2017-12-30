@@ -13,7 +13,7 @@ It could be used with the method `ccm.load`.
 
 ### Syntax
 
-`ccm.load( resource1, resource2, ..., resourceX, callback );`
+`ccm.load( resource1, resource2, ..., resourceX, callback )`
 
 ### Parameter Values
 
