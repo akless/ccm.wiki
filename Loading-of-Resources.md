@@ -102,4 +102,5 @@ All parameters passed to `ccm.load`, which are reference data types, are cloned 
 ```js
 ccm.load( 'unit_tests/dummy.html', console.log );
 ```
-Result in the browser console: "Hello, <b>World</b>!" (This is the content of the loaded HTML file)
+Result in the browser console: `"Hello, <b>World</b>!"`
+This is the content of the loaded HTML file.
