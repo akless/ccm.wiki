@@ -43,7 +43,7 @@ ccm.load( 'style.css' );
 The URL of the resource can be a relative or an absolute path.
 The resource does not have to be within the same domain and can be loaded cross-domain.
 
-Instead of a URL, an object can be passed, which then contains other information besides the URL, via which the loading of the resource is even more flexible controllable.
+Instead of an URL, an object can be passed, which then contains other information besides the URL, via which the loading of the resource is even more flexible controllable.
 For example, when loading a resource, it can be specified in which context it is loaded.
 The CSS contained in a CSS file can now also be loaded into a specific [Shadow DOM]():
 
