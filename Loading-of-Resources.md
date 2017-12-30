@@ -114,7 +114,7 @@ ccm.load( 'hello.html', 'style.css', 'image.png', console.log );
 When multiple resources are loaded, the `callback` receives an array instead of a single value as the result.
 The array contains the results in the order in which the `ccm.load` parameters were passed.
 
-In this case, the result in the browser console would be:  
+In this case, the result in the browser console is:  
 `[ "Hello, <b>World</b>!", "style.css", "image.png" ]`.
 
 If loading a resource does not supply anything specific, the default result is the URL of the resource. This applies, for example, when loading CSS and images.
@@ -123,10 +123,29 @@ If loading a resource does not supply anything specific, the default result is t
 
 It can be flexibly controlled which resources are loaded serially and which ones in parallel:
 By default, resources are loaded in parallel.
+When resources are to be loaded one after another, they simply need to be passed as an array:
 
 ```js
-...
+ccm.load( [ 'hello.html', 'style.css' ] );
 ```
+
+In the example, the two resources are now loaded serially.
+The serial and parallel loading can be flexibly controlled as deep as desired:
+
+```js
+ccm.load( 'hello.html', [ 'style.css', 'image.png', [ 'data.json', 'script.js' ] ], 'picture.jpg' );
+```
+
+In the example, resources are loaded as follows:
+
+Resource      | Timeline
+--------------|-------------------
+`hello.html`  | ******____________
+`style.css`   | ******____________
+`image.png`   | ______******______
+`data.json`   | ____________******
+`script.js`   | ____________******
+`picture.jpg` | ******____________
 
 ***
 
