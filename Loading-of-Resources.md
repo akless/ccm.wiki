@@ -120,6 +120,10 @@ The result in the browser console is again: `"Hello, <b>World</b>!"`
 ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/style.css', console.log );
 ```
 
-The CSS rules contained in the CSS file are now active inside the global DOM.  
-The `<head>` now contains: `<link rel="stylesheet", type="text/css" href="https://akless.github.io/ccm/unit_tests/dummy/style.css">`  
-The result in the browser console is the URL of the CSS file: `"https://akless.github.io/ccm/unit_tests/dummy/style.css"`
+The CSS rules contained in the CSS file are now active inside the global DOM.
+
+The `<head>` now contains:  
+`<link rel="stylesheet", type="text/css" href="https://akless.github.io/ccm/unit_tests/dummy/style.css">`
+
+The result in the browser console is the URL of the CSS file:  
+`"https://akless.github.io/ccm/unit_tests/dummy/style.css"`
