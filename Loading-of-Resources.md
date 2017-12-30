@@ -62,6 +62,12 @@ shadow.attachShadow( { mode: 'open' } );
 ccm.load( { url: 'style.css', context: shadow } );
 ```
 
+Here is a list of settings that can be made for loading a resource:
+
+... | ...
+----|----
+... | ...
+
 Via `ccm.load` a single or any number of resources can be loaded:
 
 ```js
