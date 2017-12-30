@@ -127,3 +127,20 @@ The `<head>` now contains:
 
 The result in the browser console is the URL of the CSS file is:  
 `"https://akless.github.io/ccm/unit_tests/dummy/style.css"`
+
+#### Loading (and executing) of a CSS file in a [Shadow DOM]() context
+
+```js
+const shadow = document.createElement( 'div' );
+shadow.attachShadow( { mode: 'open' } );
+
+ccm.load( {
+  url: 'https://akless.github.io/ccm/unit_tests/dummy.css',
+  context: shadow
+} );
+```
+
+This time the CSS rules contained in the CSS file are now active inside the Shadow DOM.
+
+The shadow root of `shadow` now contains:
+`<link rel="stylesheet", type="text/css" href="https://akless.github.io/ccm/unit_tests/dummy/style.css">`
