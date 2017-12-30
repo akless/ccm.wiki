@@ -8,6 +8,7 @@
   * [Simplest Case: Loading by URL](#simplest-case-loading-by-url)
   * [Loading by Resource Data Object](#loading-by-resource-data-object)
   * [Loading of Multiple Resources at Once](#loading-of-multiple-resources-at-once)
+  * [Parallel and Serial Loading of Resources](#parallel-and-serial-loading-of-resources)
 * [More Examples](#more-examples)
   * [Loading the Content of an HTML File with a Relative Path](#loading-the-content-of-an-html-file-with-a-relative-path)
   * [Loading the Content of an HTML File with an Absolute Path](#loading-the-content-of-an-html-file-with-an-absolute-path)
@@ -103,6 +104,10 @@ In this case, the result in the browser console would be:
 `[ "Hello, <b>World</b>!", "style.css", "image.png" ]`.
 
 If loading a resource does not supply anything specific, the default result is the URL of the resource. This applies, for example, when loading CSS and images.
+
+#### Parallel and Serial Loading of Resources
+
+...
 
 ***
 
