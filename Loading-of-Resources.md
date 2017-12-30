@@ -156,8 +156,6 @@ This time the CSS rules contained in the CSS file are now active inside the Shad
 ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/image.png', callback );
 ```
 
-From the moment the callback is called, the loaded image is in the browser cache.
+From the moment the `callback` is called, the loaded image is in the browser cache.
 
 #### ...
-
-...
