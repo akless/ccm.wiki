@@ -85,7 +85,7 @@ ignore_cache | Ignore any result already cached by *ccm*.
 
 Take a look at the examples below to see how each property can be used.
 
-#### Loading of Several Resources with a Single `ccm.load` Call
+#### Loading of Several Resources at Once
 
 On a single `ccm.load` call several resources can be loaded at once.
 
