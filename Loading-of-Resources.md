@@ -21,7 +21,7 @@ With `ccm.load` you can load resources like HTML, CSS, Images, JSON data and Jav
 
 Parameter                              | Description                             | Datatype
 ---------------------------------------|-----------------------------------------|---------------------
-`resource1, resource2, ..., resourceX` | Required. The resources to be loaded.   | `string` or `object`
+`resource1, resource2, ..., resourceX` | Required. The resources to be loaded.   | `string` \| `object`
 `callback`                             | Callback when all resources are loaded. | `function`
 
 ### Technical Details
