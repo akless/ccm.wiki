@@ -42,6 +42,10 @@ Parameter                              | Description
 
 ### Detailed Explanation
 
+In the following, all aspects of how to use `ccm.load` are described in detail.
+
+#### Simplest Case: Loading by URL
+
 In the simplest case, only an URL is passed as a parameter for a resource to be loaded:
 
 ```js
