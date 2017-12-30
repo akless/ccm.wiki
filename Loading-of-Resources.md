@@ -9,11 +9,11 @@
   * [Loading by Resource Data Object](#loading-by-resource-data-object)
   * [Loading of Multiple Resources at Once](#loading-of-multiple-resources-at-once)
 * [More Examples](#more-examples)
-  * [Loading the content of an HTML file with a relative path](#loading-the-content-of-an-html-file-with-a-relative-path)
-  * [Loading the content of an HTML file with an absolute path](#loading-the-content-of-an-html-file-with-an-absolute-path)
-  * [Loading (and executing) of a CSS file in the `<head>` context](#loading-and-executing-of-a-css-file-in-the-head-context)
-  * [Loading (and executing) of a CSS file in a Shadow DOM context](#loading-and-executing-of-a-css-file-in-a-shadow-dom-context)
-  * [Preloading of an image file](#preloading-of-an-image-file)
+  * [Loading the Content of an HTML File with a Relative Path](#loading-the-content-of-an-html-file-with-a-relative-path)
+  * [Loading the Content of an HTML File with an Absolute Path](#loading-the-content-of-an-html-file-with-an-absolute-path)
+  * [Loading (and Executing) of a CSS File in the `<head>` Context](#loading-and-executing-of-a-css-file-in-the-head-context)
+  * [Loading (and Executing) of a CSS File in a Shadow DOM Context](#loading-and-executing-of-a-css-file-in-a-shadow-dom-context)
+  * [Preloading of an Image File](#preloading-of-an-image-file)
 
 ***
 
@@ -135,7 +135,7 @@ All parameters passed to `ccm.load`, which are reference data types, are cloned 
 
 ### More Examples
 
-#### Loading the content of an HTML file with a relative path
+#### Loading the Content of an HTML File with a Relative Path
 
 ```js
 ccm.load( 'unit_tests/hello.html', console.log );
@@ -144,7 +144,7 @@ ccm.load( 'unit_tests/hello.html', console.log );
 Result in the browser console: `"Hello, <b>World</b>!"`  
 This is the content of the loaded HTML file.
 
-#### Loading the content of an HTML file with an absolute path
+#### Loading the Content of an HTML File with an Absolute Path
 
 ```js
 ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/hello.html', console.log );
@@ -152,7 +152,7 @@ ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/hello.html', console.lo
 
 The result in the browser console is again: `"Hello, <b>World</b>!"`
 
-#### Loading (and executing) of a CSS file in the `<head>` context
+#### Loading (and Executing) of a CSS File in the `<head>` Context
 
 ```js
 ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/style.css', console.log );
@@ -166,7 +166,7 @@ The `<head>` now contains:
 The result in the browser console is the URL of the CSS file:  
 `"https://akless.github.io/ccm/unit_tests/dummy/style.css"`
 
-#### Loading (and executing) of a CSS file in a Shadow DOM context
+#### Loading (and Executing) of a CSS File in a Shadow DOM Context
 
 ```js
 const shadow = document.createElement( 'div' );
@@ -180,7 +180,7 @@ ccm.load( {
 
 This time the CSS rules contained in the CSS file are now active inside the Shadow DOM and the `<link>` element is appended to the *shadow-root* of `shadow`.
 
-#### Preloading of an image file
+#### Preloading of an Image File
 
 ```js
 ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/image.png', callback );
