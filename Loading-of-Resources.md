@@ -6,6 +6,11 @@
 * [Technical Details](#technical-details)
 * [Detailed Explanation](#detailed-explanation)
 * [More Examples](#more-examples)
+  * [Loading the content of an HTML file with a relative path](#loading-the-content-of-an-html-file-with-a-relative-path)
+  * [Loading the content of an HTML file with an absolute path](#loading-the-content-of-an-html-file-with-an-absolute-path)
+  * [Loading (and executing) of a CSS file in the `<head>` context](#loading-and-executing-of-a-css-file-in-the-head-context)
+  * [Loading (and executing) of a CSS file in a Shadow DOM context](#loading-and-executing-of-a-css-file-in-a-shadow-dom-context)
+  * [Preloading of an image file](#preloading-of-an-image-file)
 
 ### Introduction
 
