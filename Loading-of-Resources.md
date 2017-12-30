@@ -1,4 +1,4 @@
-### Table Of Contents
+# Table Of Contents
 
 * [Introduction](#introduction)
 * [Syntax](#syntax)
@@ -19,7 +19,7 @@
 
 ***
 
-### Introduction
+# Introduction
 
 The [_ccm_ framework]() provides a service for asynchronous loading of resources.
 It could be used with the method `ccm.load`.
@@ -28,18 +28,18 @@ On a single `ccm.load` call several resources can be loaded at once.
 It can be flexibly controlled which resources are loaded in serial and which in parallel.
 The results are passed to the `callback`.
 
-### Syntax
+# Syntax
 
 `ccm.load( resource1, resource2, ..., resourceX, callback )`
 
-### Parameter Values
+# Parameter Values
 
 Parameter                              | Description
 ---------------------------------------|----------------------------------------
 `resource1, resource2, ..., resourceX` | Required. The resources to be loaded.  
 `callback`                             | Callback when all resources are loaded.
 
-### Technical Details
+# Technical Details
 
 **Return Value**
 * Result(s) of the `ccm.load` call
@@ -49,11 +49,11 @@ Parameter                              | Description
 
 ***
 
-### Detailed Explanation
+# Detailed Explanation
 
 In the following, all aspects of how to use `ccm.load` are described in detail.
 
-#### Simplest Case: Loading by URL
+## Simplest Case: Loading by URL
 
 In the simplest case, only an URL is passed as a parameter for a resource to be loaded:
 
@@ -64,7 +64,7 @@ ccm.load( 'style.css' );
 The URL of the resource can be a relative or an absolute path.
 The resource does not have to be within the same domain and can be loaded cross-domain.
 
-#### Loading by Resource Data Object
+## Loading by Resource Data Object
 
 Instead of an URL, an object can be passed, which then contains other information besides the URL, via which the loading of the resource is even more flexible controllable.
 For example, when loading a resource, it can be specified in which context it is loaded.
@@ -90,7 +90,7 @@ ignore_cache | Ignore any result already cached by *ccm*.
 
 See the [examples](#more-examples) to learn more about how each property can be used.
 
-#### Result of a `ccm.load` Call
+## Result of a `ccm.load` Call
 
 `ccm.load` returns only a return value if no asynchronous operations have occurred.
 This is only the case if all resources to be loaded were already loaded before and all results come directly from the *ccm* cache.
@@ -107,8 +107,7 @@ const first = ccm.load( 'hello.html', result => {
 `second` is `"Hello, <b>World</b>!"` because the content is already cached.
 In any case `result` contains the expected value.
 
-
-#### Loading of Multiple Resources at Once
+## Loading of Multiple Resources at Once
 
 On a single `ccm.load` call several resources can be loaded at once:
 
@@ -124,7 +123,7 @@ In this case, the result in the browser console would be:
 
 If loading a resource does not supply anything specific, the default result is the URL of the resource. This applies, for example, when loading CSS and images.
 
-#### Parallel and Serial Loading of Resources
+## Parallel and Serial Loading of Resources
 
 ...
 
@@ -157,9 +156,9 @@ All parameters passed to `ccm.load`, which are reference data types, are cloned 
 
 ...
 
-### More Examples
+# More Examples
 
-#### Loading the Content of an HTML File with a Relative Path
+## Loading the Content of an HTML File with a Relative Path
 
 ```js
 ccm.load( 'unit_tests/hello.html', console.log );
@@ -168,7 +167,7 @@ ccm.load( 'unit_tests/hello.html', console.log );
 Result in the browser console: `"Hello, <b>World</b>!"`  
 This is the content of the loaded HTML file.
 
-#### Loading the Content of an HTML File with an Absolute Path
+## Loading the Content of an HTML File with an Absolute Path
 
 ```js
 ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/hello.html', console.log );
@@ -176,7 +175,7 @@ ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/hello.html', console.lo
 
 The result in the browser console is again: `"Hello, <b>World</b>!"`
 
-#### Loading (and Executing) of a CSS File in the `<head>` Context
+## Loading (and Executing) of a CSS File in the `<head>` Context
 
 ```js
 ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/style.css', console.log );
@@ -190,7 +189,7 @@ The `<head>` now contains:
 The result in the browser console is the URL of the CSS file:  
 `"https://akless.github.io/ccm/unit_tests/dummy/style.css"`
 
-#### Loading (and Executing) of a CSS File in a Shadow DOM Context
+## Loading (and Executing) of a CSS File in a Shadow DOM Context
 
 ```js
 const shadow = document.createElement( 'div' );
@@ -204,7 +203,7 @@ ccm.load( {
 
 This time the CSS rules contained in the CSS file are now active inside the Shadow DOM and the `<link>` element is appended to the *shadow-root* of `shadow`.
 
-#### Preloading of an Image File
+## Preloading of an Image File
 
 ```js
 ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/image.png', callback );
@@ -212,4 +211,4 @@ ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/image.png', callback );
 
 From the moment the `callback` is called, the loaded image is in the browser cache.
 
-#### ...
+## ...
