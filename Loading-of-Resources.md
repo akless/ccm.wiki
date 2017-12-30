@@ -23,6 +23,8 @@ In any case, the results are passed to the `callback` as the first parameter.
 
 All parameters passed to `ccm.load`, which are reference data types, are cloned to prevent them from being changed externally.
 
+...
+
 ### Syntax
 
 `ccm.load( resource1, resource2, ..., resourceX, callback );`
@@ -44,3 +46,4 @@ Parameter                              | Description
 
 ### More Examples
 
+...
