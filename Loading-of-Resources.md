@@ -133,19 +133,20 @@ In the example, the two resources are now loaded serially.
 The serial and parallel loading can be flexibly controlled as deep as desired:
 
 ```js
-ccm.load( 'hello.html', [ 'style.css', 'image.png', [ 'data.json', 'script.js' ] ], 'picture.jpg' );
+ccm.load( 'hello.html', [ 'style.css', 'image.png', [ 'data.json', 'script.js' ], 'logo.gif' ], 'picture.jpg' );
 ```
 
 In the example, resources are loaded as follows:
 
 Resource      | Timeline
---------------|-------------------
-`hello.html`  | ******............
-`style.css`   | ******............
-`image.png`   | ......******......
-`data.json`   | ............******
-`script.js`   | ............******
-`picture.jpg` | ******............
+--------------|-------------------------
+`hello.html`  | ******------------------
+`style.css`   | ******------------------
+`image.png`   | ------******------------
+`data.json`   | ------------******------
+`script.js`   | ------------******------
+`logo.gif`    | ------------------******
+`picture.jpg` | ******------------------
 
 ***
 
