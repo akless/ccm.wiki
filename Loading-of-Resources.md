@@ -10,6 +10,7 @@
   * [Result of a `ccm.load` Call](#result-of-a-ccmload-call)
   * [Loading of Multiple Resources at Once](#loading-of-multiple-resources-at-once)
   * [Parallel and Serial Loading of Resources](#parallel-and-serial-loading-of-resources)
+  * [Loading of JavaScript](#loading-of-javascript)
 * [More Examples](#more-examples)
   * [Loading the Content of an HTML File with a Relative Path](#loading-the-content-of-an-html-file-with-a-relative-path)
   * [Loading the Content of an HTML File with an Absolute Path](#loading-the-content-of-an-html-file-with-an-absolute-path)
@@ -166,6 +167,22 @@ Resource      | Timeline
 ## Other Aspects
 
 All parameters passed to `ccm.load`, which are reference data types, are cloned to prevent them from being changed externally.
+
+## Loading of JavaScript
+
+Loading a JavaScript file will execute the JavaScript code contained in the file.
+As a result of this resource `ccm.load` returns the URL as usual.
+But the loaded JavaScript code can also set the result individually:
+
+```js
+/* script.js */
+ccm.files[ 'script.js' ] = { foo: 'bar' };
+```
+
+Loading this JavaScript file will then return as result: `{ foo: 'bar' }`.
+
+`ccm.load` returns as a result of loading a JavaScript file what the contained JavaScript code puts in `ccm.files[ 'filename' ]`, where *filename* is the filename of the javascript file.
+With this convention data can be loaded cross-domain. Publicly fetched data in `ccm.files` will be immediately deleted by *ccm*.
 
 # More Examples
 
