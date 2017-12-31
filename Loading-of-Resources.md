@@ -205,7 +205,7 @@ ccm.load( 'script.min.js', console.log );
 
 All parameters passed to `ccm.load`, which are reference data types, are cloned to prevent them from being changed externally.
 
-When loading data or loading a CSS file in a specific context, the cache is always ignored and no *ccm*-owned caching takes place.
+When loading data or loading a CSS file in a specific context, the *ccm* cache is always ignored.
 
 # More Examples
 
