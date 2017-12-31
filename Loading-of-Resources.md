@@ -130,13 +130,27 @@ ccm.load( [ 'hello.html', 'style.css' ] );
 ```
 
 In the example, the two resources are now loaded serially.
-The serial and parallel loading can be flexibly controlled as deep as desired:
+
+The serial and parallel loading can be flexibly controlled as deep as desired.
+With each deeper array level you switch between serial and parallel loading:
 
 ```js
-ccm.load( 'hello.html', [ 'style.css', 'image.png', [ 'data.json', 'script.js' ], 'logo.gif' ], 'picture.jpg' );
+ccm.load(
+  'hello.html',
+  [
+    'style.css',
+    'image.png',
+    [
+      'data.json',
+      'script.js'
+    ],
+    'logo.gif'
+  ],
+  'picture.jpg'
+);
 ```
 
-In the example, resources are loaded as follows:
+The example loads the resources in the following timeline:
 
 Resource      | Timeline
 --------------|-------------------------
