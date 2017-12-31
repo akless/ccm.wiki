@@ -182,7 +182,7 @@ ccm.files[ 'script.js' ] = { foo: 'bar' };
 Loading this JavaScript file will then return as result: `{ foo: 'bar' }`.
 
 `ccm.load` returns as a result of loading a JavaScript file what the contained JavaScript code puts in `ccm.files[ 'filename' ]`, where *filename* is the filename of the javascript file.
-With this convention data can be loaded cross-domain. Publicly fetched data in `ccm.files` will be immediately deleted by *ccm*.
+Using this convention, a JavaScript file can provide data across domains. Publicly fetched data in `ccm.files` will be immediately deleted by *ccm*.
 
 # More Examples
 
