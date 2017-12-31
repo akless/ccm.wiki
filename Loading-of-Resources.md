@@ -41,7 +41,8 @@ Parameter                              | Description
 # Technical Details
 
 **Return Value**
-* Result(s) of the `ccm.load` call (only if there were no asynchronous operations)
+* Result(s) of the `ccm.load` call  
+(only if there were no asynchronous operations)
 
 **JavaScript Version:**
 * ECMAScript 6
