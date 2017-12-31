@@ -180,7 +180,7 @@ ccm.files[ 'script.js' ] = { foo: 'bar' };
 ccm.load( 'script.js', console.log );
 ```
 
-Loading this JavaScript file with `ccm.load` will result in: `{foo: 'bar'}`.
+Loading this JavaScript file with `ccm.load` results in: `{ foo: 'bar' }`.
 
 `ccm.load` returns as a result of loading a JavaScript file what the contained JavaScript code puts in `ccm.files[ 'filename' ]`, where *filename* is the filename of the JavaScript file.
 Using this convention, a JavaScript file can provide data across domains. Publicly fetched data in the namespace `ccm.files` will be immediately deleted by *ccm*.
