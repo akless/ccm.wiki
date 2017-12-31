@@ -85,7 +85,7 @@ url          | Required. URL of the resource.
 context      | Context in which the resource should be loaded (default is `<head>`).
 method       | HTTP method to use: `'GET'` or `'POST'` (default is `'POST'`).
 params       | HTTP parameters to send (in the case of a data exchange).
-jsonp        | Use JSONP (only relevant in case of data exchange).
+jsonp        | Use JSONP (only relevant in case of a data exchange).
 attr         | HTML attributes to be set for the HTML tag that loads the resource.
 ignore_cache | Ignore any result already cached by *ccm*.
 
