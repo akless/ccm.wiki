@@ -207,6 +207,9 @@ All parameters passed to `ccm.load`, which are reference data types, are cloned 
 
 When loading data or loading a CSS file in a specific context, the cache is always ignored.
 
+In a *Resource Data Object*, the reference to a *ccm* instance can also be passed for the property `context`.
+The resource is then loaded into the instance's Shadow DOM.
+
 # More Examples
 
 ## Loading the Content of an HTML File with a Relative Path
