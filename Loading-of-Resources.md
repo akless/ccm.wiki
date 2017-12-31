@@ -1,9 +1,9 @@
 # Table Of Contents
 
 * [Introduction](#introduction)
-* [Syntax](#syntax)
-* [Parameter Values](#parameter-values)
-* [Technical Details](#technical-details)
+  * [Syntax](#syntax)
+  * [Parameter Values](#parameter-values)
+  * [Technical Details](#technical-details)
 * [Detailed Explanation](#detailed-explanation)
   * [Simplest Case: Loading by URL](#simplest-case-loading-by-url)
   * [Loading by Resource Data Object](#loading-by-resource-data-object)
@@ -27,18 +27,18 @@ On a single `ccm.load` call several resources can be loaded at once.
 It can be flexibly controlled which resources are loaded in serial and which in parallel.
 The results are passed to the `callback`.
 
-# Syntax
+## Syntax
 
 `ccm.load( resource1, resource2, ..., resourceX, callback )`
 
-# Parameter Values
+## Parameter Values
 
 Parameter                              | Description
 ---------------------------------------|----------------------------------------
 `resource1, resource2, ..., resourceX` | Required. The resources to be loaded.  
 `callback`                             | Callback when all resources are loaded.
 
-# Technical Details
+## Technical Details
 
 **Return Value**
 * Result(s) of the `ccm.load` call  
