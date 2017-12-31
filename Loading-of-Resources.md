@@ -86,6 +86,9 @@ ignore_cache | Ignore any result already cached by *ccm*.
 
 See the [examples](#more-examples) to learn more about how each property can be used.
 
+All parameters passed to `ccm.load`, which are reference data types, are cloned to prevent them from being changed externally.
+
+
 ## Result of a `ccm.load` Call
 
 `ccm.load` returns only a return value if no asynchronous operations have occurred.
