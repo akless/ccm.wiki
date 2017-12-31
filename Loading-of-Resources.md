@@ -126,7 +126,7 @@ If loading a resource does not supply anything specific, the default result is t
 
 ## Parallel and Serial Loading of Resources
 
-It can be flexibly controlled which resources are loaded serially and which ones in parallel:
+It can be flexibly controlled which resources are loaded serially and which ones in parallel.
 By default, resources are loaded in parallel.
 When resources are to be loaded one after another, they simply need to be passed as an array:
 
