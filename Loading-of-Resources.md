@@ -11,6 +11,7 @@
   * [Loading of Multiple Resources at Once](#loading-of-multiple-resources-at-once)
   * [Parallel and Serial Loading of Resources](#parallel-and-serial-loading-of-resources)
   * [Loading of JavaScript](#loading-of-javascript)
+  * [Loading of Data](#loading-of-data)
 * [More Examples](#more-examples)
   * [Loading the Content of an HTML File with a Relative Path](#loading-the-content-of-an-html-file-with-a-relative-path)
   * [Loading the Content of an HTML File with an Absolute Path](#loading-the-content-of-an-html-file-with-an-absolute-path)
@@ -195,6 +196,9 @@ ccm.files['script.js']={foo:'bar'};
 ```js
 ccm.load( 'script.min.js', console.log );
 ```
+
+## Loading of Data
+...
 
 ## Other Aspects
 
