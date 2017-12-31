@@ -136,12 +136,12 @@ With each deeper array level you switch between serial and parallel loading:
 
 ```js
 ccm.load(
-  'hello.html',
+  'hello.html',     // Array Level 1: Parallel
   [
-    'style.css',
+    'style.css',    // Array Level 2: Serial
     'image.png',
     [
-      'data.json',
+      'data.json',  // Array Level 3: Parallel
       'script.js'
     ],
     'logo.gif'
