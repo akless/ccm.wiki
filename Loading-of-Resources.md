@@ -164,10 +164,6 @@ Resource      | Timeline
 `logo.gif`    | ------------------******
 `picture.jpg` | ******------------------
 
-## Other Aspects
-
-All parameters passed to `ccm.load`, which are reference data types, are cloned to prevent them from being changed externally.
-
 ## Loading of JavaScript
 
 Loading a JavaScript file will execute the JavaScript code contained in the file.
@@ -183,6 +179,10 @@ Loading this JavaScript file will then return as result: `{ foo: 'bar' }`.
 
 `ccm.load` returns as a result of loading a JavaScript file what the contained JavaScript code puts in `ccm.files[ 'filename' ]`, where *filename* is the filename of the JavaScript file.
 Using this convention, a JavaScript file can provide data across domains. Publicly fetched data in the namespace `ccm.files` will be immediately deleted by *ccm*.
+
+## Other Aspects
+
+All parameters passed to `ccm.load`, which are reference data types, are cloned to prevent them from being changed externally.
 
 # More Examples
 
