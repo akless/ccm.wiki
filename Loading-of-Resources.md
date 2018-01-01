@@ -264,7 +264,7 @@ ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/data.json', console.log
 
 Result in the browser console: `{ "foo": "bar" }`
 
-If you want to load static data from a JSON file, the data should instead be provided via a JavaScript file (see [here](#loading-of-javascript)).
+If you want to load the static data from a JSON file cross-domain, the data should instead be provided via a JavaScript file (see [here](#loading-of-javascript)).
 
 ## Loading (and Executing) of a CSS File in the `<head>` Context
 
