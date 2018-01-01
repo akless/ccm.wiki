@@ -306,13 +306,13 @@ This time the CSS rules contained in the CSS file are now active inside the [Sha
 ## Loading of a CSS File in the Shadow DOM of a *ccm* Instance
 
 ```js
-ccm.instance( 'https://akless.github.io/' );
-const shadow = document.createElement( 'div' );
-shadow.attachShadow( { mode: 'open' } );
+ccm.instance( 'https://akless.github.io/ccm-components/blank/ccm.blank.js', instance => {
 
-ccm.load( {
-  url: 'https://akless.github.io/ccm/unit_tests/dummy/style.css',
-  context: shadow
+  ccm.load( {
+    url: 'https://akless.github.io/ccm/unit_tests/dummy/style.css',
+    context: instance
+  } );
+
 } );
 ```
 
