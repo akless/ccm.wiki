@@ -382,7 +382,7 @@ ccm.load( {
     realm: 'ccm'
   },
   jsonp: true
-} , console.log );
+}, console.log );
 ```
 
 The result in the browser console is `{ "id": "username", token: "password" }`, where *username* is the selected username and *password* is a server-side generated security token.
