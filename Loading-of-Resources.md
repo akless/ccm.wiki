@@ -253,6 +253,11 @@ The resource is then loaded into the instance's [Shadow DOM]().
 ccm.load( 'unit_tests/hello.html', console.log );
 ```
 
+```html
+/* hello.html */
+Hello, <b>World</b>!
+```
+
 Result in the browser console: `"Hello, <b>World</b>!"`  
 This is the content of the loaded HTML file.
 
@@ -260,6 +265,11 @@ This is the content of the loaded HTML file.
 
 ```js
 ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/data.json', console.log );
+```
+
+```json
+/* data.json */
+{ "foo": "bar" }
 ```
 
 Result in the browser console: `{ "foo": "bar" }`
