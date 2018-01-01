@@ -273,7 +273,7 @@ ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/data.json', console.log
 
 Result in the browser console: `{ "foo": "bar" }`
 
-If you want to load the static data from a JSON file cross-domain, the data should instead be provided via a JavaScript file (see [here](#loading-of-javascript)). Then the data is loaded with JSONP and the HTTP request is not blocked by the [Same-origin Policy (SOP)](https://en.wikipedia.org/wiki/Same-origin_policy) of the browser.
+If you want to load the static data from a JSON file cross-domain, the data should instead be provided via a JavaScript file (see [here](#loading-of-javascript)). Then the static data is loaded with JSONP and the HTTP request is not blocked by the [Same-origin Policy (SOP)](https://en.wikipedia.org/wiki/Same-origin_policy) of the browser.
 
 ## Loading (and Executing) of a CSS File in the `<head>` Context
 
