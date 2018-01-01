@@ -1,3 +1,5 @@
+> Last updated January 1, 2018 by [akless](https://github.com/akless) - content is up-to-date for *ccm* v13.0.0
+
 # Table Of Contents
 
 * [Introduction](#introduction)
