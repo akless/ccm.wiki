@@ -203,33 +203,23 @@ ccm.load( 'script.min.js', console.log );
 Data can also be loaded via `ccm.load`
 To accomplish this, a [Resource Data Object](# loading-by-resource-data-object) must be used to specify HTTP parameters to be transmitted:
 
-
-:
-
 ```js
-ccm.load( 'echo.php', console.log );
+ccm.load( {
+  url: 'echo.php',
+  attr: {
+    name: 'John'
+  }
+} , console.log );
 ```
 
 ```php
 /* echo.php */
 <?php
-echo 'Hello, ' . ( $_GET[ 'name' ] || 'World' );
+echo 'Hello, ' . $_GET[ 'name' ];
 ?>
 ```
-The example returns as result in the browser console: `"Hello, World!"`
 
-A [Resource Data Object](#loading-by-resource-data-object) can be used to specify HTTP parameters to be transmitted:
-
-```js
-ccm.load( {
-  url: 'echo.php',
-  attr: {
-    name: 'John Doe'
-  },
-//method: 'POST',
-//jsonp: false
-} , console.log );
-```
+The example returns as result in the browser console: `"Hello, John!"`
 
 The object can also be used to specify whether `GET` or` POST` should be used.
 By default, `POST` is used for data exchange.
