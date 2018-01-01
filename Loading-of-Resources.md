@@ -232,11 +232,11 @@ By default, `POST` is used for data exchange.
 
 ## Other Aspects
 
-All parameters passed to `ccm.load`, which are reference data types, are cloned to prevent them from being changed externally.
+All [Resource Data Object](#loading-by-resource-data-object)s passed to `ccm.load` are cloned to prevent them from being changed externally.
 
 When loading data or loading a CSS file in a specific context, the cache is always ignored.
 
-In a [Resource Data Object](#loading-by-resource-data-object), the reference to a *ccm* instance can also be passed for the property `context`.
+In a [Resource Data Object](#loading-by-resource-data-object), the reference to a *ccm* instance can also be passed for the property `context`.  
 The resource is then loaded into the instance's Shadow DOM.
 
 # More Examples
