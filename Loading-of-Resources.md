@@ -235,7 +235,7 @@ ccm.load( {
 
 By default, `POST` is used for data exchange.
 
-[JSONP](#) can also be used for data exchange. In this case, it is always a `GET` request.
+[JSONP]() can also be used for data exchange. In this case, it is always a `GET` request.
 
 ```js
 ccm.load( {
@@ -253,8 +253,8 @@ All [Resource Data Object](#loading-by-resource-data-object)s passed to `ccm.loa
 
 When loading data or loading a CSS file in a specific context, the cache is always ignored.
 
-In a [Resource Data Object](#loading-by-resource-data-object), the reference to a *ccm* instance can also be passed for the property `context`.
-The resource is then loaded into the instance's Shadow DOM.
+In a [Resource Data Object](#loading-by-resource-data-object), the reference to a [*ccm* instance]() can also be passed for the property `context`.
+The resource is then loaded into the instance's [Shadow DOM]().
 
 # More Examples
 
