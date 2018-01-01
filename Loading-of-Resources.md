@@ -256,13 +256,15 @@ ccm.load( 'unit_tests/hello.html', console.log );
 Result in the browser console: `"Hello, <b>World</b>!"`  
 This is the content of the loaded HTML file.
 
-## Loading the Content of an HTML File with an Absolute Path
+## Loading the Content of an JSON File with an Absolute Path
 
 ```js
-ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/hello.html', console.log );
+ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/data.json', console.log );
 ```
 
-The result in the browser console is again: `"Hello, <b>World</b>!"`
+Result in the browser console: `{ "foo": "bar" }`
+
+If you want to load static data from a JSON file, the data should instead be provided via a JavaScript file (see [here](#loading-of-javascript)).
 
 ## Loading (and Executing) of a CSS File in the `<head>` Context
 
