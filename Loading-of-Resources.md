@@ -55,7 +55,7 @@ The resource does not have to be within the same domain and can be loaded cross-
 
 Instead of an URL, an object can be passed, which then contains other information besides the URL, via which the loading of the resource is even more flexible controllable.
 For example, when loading a resource, it can be specified in which context it is loaded.
-The CSS contained in a CSS file can now also be loaded into a specific [Shadow DOM]():
+The CSS contained in a CSS file can now also be loaded into a specific [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM):
 
 ```js
 const shadow = document.createElement( 'div' );
@@ -241,7 +241,7 @@ All [Resource Data Object](#loading-by-resource-data-object)s passed to `ccm.loa
 When loading data or loading a CSS file in a specific context, the cache is always ignored.
 
 In a [Resource Data Object](#loading-by-resource-data-object), the reference to a [*ccm* Instance]() can also be passed for the property `context`.
-The resource is then loaded into the instance's [Shadow DOM]().
+The resource is then loaded into the instance's [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM).
 
 `ccm.load` always works with callbacks and never with "wait x ms and try again". If a resource is loaded that is already being loaded by another `ccm.load` call, the resource will not be requested again. Instead, it waits and is informed immediately by callback when the resource is successfully loaded.
 
@@ -301,7 +301,22 @@ ccm.load( {
 } );
 ```
 
-This time the CSS rules contained in the CSS file are now active inside the Shadow DOM and the `<link>` element is appended to the *shadow-root* of `shadow`.
+This time the CSS rules contained in the CSS file are now active inside the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) and the `<link>` element is appended to the *shadow-root* of `shadow`.
+
+## Loading (and Executing) of a CSS File in the Shadow DOM of a *ccm* Instance
+
+```js
+ccm.instance( 'https://akless.github.io/' );
+const shadow = document.createElement( 'div' );
+shadow.attachShadow( { mode: 'open' } );
+
+ccm.load( {
+  url: 'https://akless.github.io/ccm/unit_tests/dummy/style.css',
+  context: shadow
+} );
+```
+
+The CSS rules contained in the CSS file are now active inside the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) of the [*ccm* Instance]() and the `<link>` element is appended to its *shadow-root*.
 
 ## Preloading of an Image File
 
