@@ -326,4 +326,14 @@ ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/image.png', callback );
 
 From the moment the `callback` is called, the loaded image is in the browser cache.
 
-## ...
+## Loading of a JavaScript file with Subresource Integrity
+
+```js
+ccm.load( {
+  url: 'https://akless.github.io/ccm/unit_tests/dummy/script.js',
+  attr: {
+    integrity: 'sha384-QoLtnRwWkKw2xXw4o/pmW2Z1Zwst5f16sRMbRfP/Ova1nnEN6t2xUwiLOZ7pbbDW',
+    crossorigin: 'anonymous'
+  }
+} );
+```
