@@ -371,7 +371,7 @@ ccm.files[ 'script.js' ] = { foo: 'bar' };
 
 Result in the browser console: `{ "foo": "bar" }`
 
-## Loading of Data from a Server Interface
+## Loading of Data from a Server Interface with [JSONP](https://en.wikipedia.org/wiki/JSONP)
 
 This example performs a *ccm* demo login where you can authenticate yourself with any username and password.
 
