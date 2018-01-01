@@ -227,7 +227,7 @@ By default, `POST` is used for data exchange.
 ```js
 ccm.load( {
   url: 'echo.php',
-  attr: {
+  params: {
     name: 'John'
   },
   jsonp: true
