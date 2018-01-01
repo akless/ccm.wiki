@@ -201,7 +201,7 @@ ccm.load( 'script.min.js', console.log );
 ## Loading of Data
 
 Data can be loaded via `ccm.load`.
-To accomplish this, a [Resource Data Object](# loading-by-resource-data-object) must be used to specify HTTP parameters to be transmitted:
+To accomplish this, a [Resource Data Object](#loading-by-resource-data-object) must be used to specify HTTP parameters to be transmitted:
 
 ```js
 ccm.load( {
