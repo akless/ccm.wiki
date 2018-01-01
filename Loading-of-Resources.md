@@ -346,6 +346,8 @@ The result in the browser console is the URL of the JavaScript file:
 
 ## Loading of a JavaScript File with [Subresource Integrity](https://en.wikipedia.org/wiki/Subresource_Integrity)
 
+This is an example of setting HTML attributes for the HTML tag that loads a resource.
+
 ```js
 ccm.load( {
   url: 'https://akless.github.io/ccm/unit_tests/dummy/script.js',
@@ -355,5 +357,3 @@ ccm.load( {
   }
 } );
 ```
-
-This is an example of setting HTML attributes for the HTML tag that loads a resource.
