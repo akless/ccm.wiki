@@ -303,7 +303,7 @@ ccm.load( {
 
 This time the CSS rules contained in the CSS file are now active inside the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) and the `<link>` element is appended to the *shadow-root* of `shadow`.
 
-## Loading (and Executing) of a CSS File in the Shadow DOM of a *ccm* Instance
+## Loading (and Executing) CSS in the Shadow DOM of a *ccm* Instance
 
 ```js
 ccm.instance( 'https://akless.github.io/' );
