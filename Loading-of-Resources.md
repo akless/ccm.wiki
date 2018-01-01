@@ -339,3 +339,5 @@ ccm.load( {
   }
 } );
 ```
+
+This is an example of setting HTML attributes for the HTML tag that loads a resource.
