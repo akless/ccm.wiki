@@ -193,7 +193,7 @@ To accomplish this, a [Resource Data Object](#loading-by-resource-data-object) m
 ```js
 ccm.load( {
   url: 'echo.php',
-  attr: {
+  params: {
     name: 'John'
   }
 } , console.log );
@@ -213,7 +213,7 @@ The [Resource Data Object](#loading-by-resource-data-object) can be used to spec
 ```js
 ccm.load( {
   url: 'echo.php',
-  attr: {
+  params: {
     name: 'John'
   },
   method: 'POST'
