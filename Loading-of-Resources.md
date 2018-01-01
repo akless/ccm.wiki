@@ -370,3 +370,19 @@ ccm.files[ 'script.js' ] = { foo: 'bar' };
 ```
 
 Result in the browser console: `{ "foo": "bar" }`
+
+## Loading of Data from a Server Interface
+
+This example performs a *ccm* demo login where you can authenticate yourself with any username and password.
+
+```js
+ccm.load( {
+  url: 'https://ccm.inf.h-brs.de',
+  params: {
+    realm: 'ccm'
+  },
+  jsonp: true
+} , console.log );
+```
+
+The result in the browser console is `{ "id": "username", token: "password" }`, where *username* is the selected username and *password* is a server-side generated security token.
