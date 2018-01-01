@@ -289,7 +289,7 @@ The `<head>` now contains:
 `<link rel="stylesheet", type="text/css" href="https://akless.github.io/ccm/unit_tests/dummy/style.css">`
 
 The result in the browser console is the URL of the CSS file:  
-`"https://akless.github.io/ccm/unit_tests/dummy/style.css"`
+`https://akless.github.io/ccm/unit_tests/dummy/style.css`
 
 ## Loading of a CSS File in a [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) Context
 
@@ -330,7 +330,7 @@ From the moment the `callback` is called, the loaded image is in the browser cac
 
 ## Loading of a JavaScript File
 
-This example loads the Javascript library jQuery v3.2.1.
+This example loads the JavaScript library jQuery v3.2.1.
 
 ```js
 ccm.load( 'https://code.jquery.com/jquery-3.2.1.js', console.log );
@@ -342,7 +342,7 @@ The `<head>` now contains:
 `<script src="https://code.jquery.com/jquery-3.2.1.js"></script>`
 
 The result in the browser console is the URL of the JavaScript file:  
-`"https://code.jquery.com/jquery-3.2.1.js"`
+`https://code.jquery.com/jquery-3.2.1.js`
 
 ## Loading of a JavaScript File with [Subresource Integrity](https://en.wikipedia.org/wiki/Subresource_Integrity)
 
