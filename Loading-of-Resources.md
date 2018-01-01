@@ -320,7 +320,7 @@ ccm.instance( 'https://akless.github.io/ccm-components/blank/ccm.blank.js', inst
 
 The CSS rules contained in the CSS file are now active inside the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) of the [*ccm* Instance]() and the `<link>` element is appended to its *shadow-root*.
 
-## Preloading of an Image File
+## Preloading of an Image
 
 ```js
 ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/image.png', callback );
