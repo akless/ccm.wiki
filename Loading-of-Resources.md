@@ -221,8 +221,31 @@ echo 'Hello, ' . $_GET[ 'name' ];
 
 The example returns as result in the browser console: `"Hello, John!"`
 
-The [Resource Data Object](#loading-by-resource-data-object) can also be used to specify whether `GET` or `POST` should be used.
+The [Resource Data Object](#loading-by-resource-data-object) can also be used to specify whether `GET` or `POST` should be used:
+
+```js
+ccm.load( {
+  url: 'echo.php',
+  attr: {
+    name: 'John'
+  },
+  method: 'POST'
+} , console.log );
+```
+
 By default, `POST` is used for data exchange.
+
+JSONP can also be used for data exchange. In this case, it is always a `GET` request.
+
+```js
+ccm.load( {
+  url: 'echo.php',
+  attr: {
+    name: 'John'
+  },
+  jsonp: true
+} , console.log );
+```
 
 ## Other Aspects
 
