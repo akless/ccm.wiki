@@ -221,7 +221,7 @@ echo 'Hello, ' . $_GET[ 'name' ];
 
 The example returns as result in the browser console: `"Hello, John!"`
 
-The [Resource Data Object](#loading-by-resource-data-object) can also be used to specify whether `GET` or `POST` should be used:
+The [Resource Data Object](#loading-by-resource-data-object) can be used to specify whether `GET` or `POST` should be used:
 
 ```js
 ccm.load( {
