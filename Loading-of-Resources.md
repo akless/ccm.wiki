@@ -291,7 +291,7 @@ The `<head>` now contains:
 The result in the browser console is the URL of the CSS file:  
 `"https://akless.github.io/ccm/unit_tests/dummy/style.css"`
 
-## Loading of a CSS File in a Shadow DOM Context
+## Loading of a CSS File in a [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) Context
 
 ```js
 const shadow = document.createElement( 'div' );
@@ -305,7 +305,7 @@ ccm.load( {
 
 This time the CSS rules contained in the CSS file are now active inside the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) and the `<link>` element is appended to the *shadow-root* of `shadow`.
 
-## Loading of a CSS File in the Shadow DOM of a *ccm* Instance
+## Loading of a CSS File in the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) of a *ccm* Instance
 
 ```js
 ccm.instance( 'https://akless.github.io/ccm-components/blank/ccm.blank.js', instance => {
@@ -328,7 +328,7 @@ ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/image.png', callback );
 
 From the moment the `callback` is called, the loaded image is in the browser cache.
 
-## Loading of a JavaScript file with Subresource Integrity
+## Loading of a JavaScript file with [Subresource Integrity](https://en.wikipedia.org/wiki/Subresource_Integrity)
 
 ```js
 ccm.load( {
