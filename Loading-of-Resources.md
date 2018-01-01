@@ -275,7 +275,7 @@ Result in the browser console: `{ "foo": "bar" }`
 
 If you want to load the static data from a JSON file cross-domain, the data should instead be provided via a JavaScript file (see [here](#loading-of-javascript)). Then the static data is loaded with [JSONP](https://en.wikipedia.org/wiki/JSONP) and the HTTP request is not blocked by the [Same-Origin Policy (SOP)](https://en.wikipedia.org/wiki/Same-origin_policy) of the browser. [JSONP](https://en.wikipedia.org/wiki/JSONP) is not required if [Cross-Origin Resource Sharing (CORS)](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) is already working.
 
-## Loading (and Executing) of a CSS File in the `<head>` Context
+## Loading of a CSS File in the `<head>` Context
 
 ```js
 ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/style.css', console.log );
@@ -289,7 +289,7 @@ The `<head>` now contains:
 The result in the browser console is the URL of the CSS file:  
 `"https://akless.github.io/ccm/unit_tests/dummy/style.css"`
 
-## Loading (and Executing) of a CSS File in a Shadow DOM Context
+## Loading of a CSS File in a Shadow DOM Context
 
 ```js
 const shadow = document.createElement( 'div' );
@@ -303,7 +303,7 @@ ccm.load( {
 
 This time the CSS rules contained in the CSS file are now active inside the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) and the `<link>` element is appended to the *shadow-root* of `shadow`.
 
-## Loading (and Executing) CSS in the Shadow DOM of a *ccm* Instance
+## Loading of a CSS File in the Shadow DOM of a *ccm* Instance
 
 ```js
 ccm.instance( 'https://akless.github.io/' );
