@@ -357,3 +357,16 @@ ccm.load( {
   }
 } );
 ```
+
+## Loading of Static Data through a JavaScript File
+
+```js
+ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/script.js', console.log );
+```
+
+```js
+/* script.js */
+ccm.files[ 'script.js' ] = { foo: 'bar' };
+```
+
+Result in the browser console: `{ "foo": "bar" }`
