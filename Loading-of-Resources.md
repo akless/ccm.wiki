@@ -235,7 +235,7 @@ ccm.load( {
 
 By default, `POST` is used for data exchange.
 
-JSONP can also be used for data exchange. In this case, it is always a `GET` request.
+[JSONP](#) can also be used for data exchange. In this case, it is always a `GET` request.
 
 ```js
 ccm.load( {
