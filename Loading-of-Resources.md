@@ -218,7 +218,7 @@ ccm.load( {
   params: {
     name: 'John'
   },
-  method: 'POST'
+  method: 'POST'    // sets HTTP method
 } , console.log );
 ```
 
@@ -232,7 +232,7 @@ ccm.load( {
   params: {
     name: 'John'
   },
-  jsonp: true
+  jsonp: true       // turns on JSONP
 } , console.log );
 ```
 
