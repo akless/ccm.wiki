@@ -78,8 +78,6 @@ jsonp        | Use [JSONP](https://en.wikipedia.org/wiki/JSONP) (only relevant i
 attr         | HTML attributes to be set for the HTML tag that loads the resource.
 ignore_cache | Ignore any result already cached by *ccm*.
 
-See the [examples](#more-examples) to learn more about how each property can be used.
-
 ## Result of a `ccm.load` Call
 
 `ccm.load` returns only a return value if no asynchronous operations have occurred.
