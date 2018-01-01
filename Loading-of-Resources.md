@@ -259,7 +259,6 @@ Hello, <b>World</b>!
 ```
 
 Result in the browser console: `"Hello, <b>World</b>!"`  
-This is the content of the loaded HTML file.
 
 ## Loading the Content of an JSON File with an Absolute Path
 
