@@ -253,7 +253,7 @@ All [Resource Data Object](#loading-by-resource-data-object)s passed to `ccm.loa
 
 When loading data or loading a CSS file in a specific context, the cache is always ignored.
 
-In a [Resource Data Object](#loading-by-resource-data-object), the reference to a [*ccm* instance]() can also be passed for the property `context`.
+In a [Resource Data Object](#loading-by-resource-data-object), the reference to a [*ccm* Instance]() can also be passed for the property `context`.
 The resource is then loaded into the instance's [Shadow DOM]().
 
 # More Examples
