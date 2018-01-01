@@ -72,7 +72,7 @@ url          | Required. URL of the resource.
 context      | Context in which the resource should be loaded (default is `<head>`).
 method       | HTTP method to use: `'GET'` or `'POST'` (default is `'POST'`).
 params       | HTTP parameters to send (in the case of a data exchange).
-jsonp        | Use JSONP (only relevant in case of a data exchange).
+jsonp        | Use [JSONP](https://en.wikipedia.org/wiki/JSONP) (only relevant in case of a data exchange).
 attr         | HTML attributes to be set for the HTML tag that loads the resource.
 ignore_cache | Ignore any result already cached by *ccm*.
 
@@ -222,7 +222,7 @@ ccm.load( {
 
 By default, `POST` is used for data exchange.
 
-[JSONP]() can also be used for data exchange. In this case, it is always a `GET` request.
+[JSONP](https://en.wikipedia.org/wiki/JSONP) can also be used for data exchange. In this case, it is always a `GET` request.
 
 ```js
 ccm.load( {
@@ -273,7 +273,7 @@ ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/data.json', console.log
 
 Result in the browser console: `{ "foo": "bar" }`
 
-If you want to load the static data from a JSON file cross-domain, the data should instead be provided via a JavaScript file (see [here](#loading-of-javascript)). Then the static data is loaded with JSONP and the HTTP request is not blocked by the [Same-origin Policy (SOP)](https://en.wikipedia.org/wiki/Same-origin_policy) of the browser.
+If you want to load the static data from a JSON file cross-domain, the data should instead be provided via a JavaScript file (see [here](#loading-of-javascript)). Then the static data is loaded with [JSONP](https://en.wikipedia.org/wiki/JSONP) and the HTTP request is not blocked by the [Same-origin Policy (SOP)](https://en.wikipedia.org/wiki/Same-origin_policy) of the browser.
 
 ## Loading (and Executing) of a CSS File in the `<head>` Context
 
