@@ -356,6 +356,9 @@ ccm.load( {
 } );
 ```
 
+The `<head>` now contains:  
+`<script src="https://akless.github.io/ccm/unit_tests/dummy/script.js" integrity="sha384-QoLtnRwWkKw2xXw4o/pmW2Z1Zwst5f16sRMbRfP/Ova1nnEN6t2xUwiLOZ7pbbDW" crossorigin="anonymous"></script>`
+
 ## Loading of Static Data through a JavaScript File
 
 ```js
