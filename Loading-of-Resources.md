@@ -243,6 +243,10 @@ When loading data or loading a CSS file in a specific context, the cache is alwa
 In a [Resource Data Object](#loading-by-resource-data-object), the reference to a [*ccm* Instance]() can also be passed for the property `context`.
 The resource is then loaded into the instance's [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM).
 
+When a resource is loaded into a specific context, care must be taken that this context has DOM contact.
+The chosen context should not be an on-the-fly element or part of it.
+This is required so that the HTML element used to load the resource is evaluated by the browser.
+
 `ccm.load` always works with callbacks and never with "wait x ms and try again". There are therefore no unnecessary waiting times. If a resource is loaded that is already being loaded by another `ccm.load` call, the resource will not be requested again. Instead, it waits and is informed immediately by callback when the resource is successfully loaded.
 
 # More Examples
