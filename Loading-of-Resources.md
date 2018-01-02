@@ -26,7 +26,7 @@ The results are passed to the `callback`.
 
 Parameter                              | Description
 ---------------------------------------|---------------------------------------------------
-`resource1, resource2, ..., resourceX` | The resources to be loaded. At least one required.
+`resource1, resource2, ..., resourceX` | The resources to be loaded.
 `callback`                             | Callback when all resources are loaded.
 
 # Technical Details
