@@ -95,7 +95,7 @@ const first = ccm.load( 'hello.html', result => {
 `second` is `"Hello, <b>World</b>!"` because the content is already cached.
 In any case `result` contains the expected value.
 
-If loading of at least one resource fails, ccm.load will not return a result and the callback will not be called.
+If loading of at least one resource fails, `ccm.load` will not return a result and the callback will not be called.
 
 ## Loading of Multiple Resources at Once
 
