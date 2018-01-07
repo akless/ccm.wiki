@@ -261,7 +261,7 @@ echo $callback.'({"foo":"bar"});';
 
 Result in the browser console: `{ "foo": "bar" }`
 
-JSONP is not required if Cross-origin Resource Sharing (CORS) is already working.
+JSONP is not required if [Cross-origin Resource Sharing (CORS)](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) is already working.
 
 ## Loading a Resource Regardless of its File Extension
 
