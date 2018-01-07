@@ -272,7 +272,7 @@ If a `type` is specified in the [Resource Data Object](#loading-by-resource-data
 ...
 ```
 
-If no type is specified and the file extension is unknown, a data exchange is assumed.
+If `type` is not specified and the file extension is unknown, a data exchange is assumed.
 
 ## Other Aspects
 
