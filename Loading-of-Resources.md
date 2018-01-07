@@ -265,7 +265,9 @@ JSONP is not required if [Cross-origin Resource Sharing (CORS)](https://en.wikip
 
 ## Loading a Resource Regardless of its File Extension
 
-...
+Normally `ccm.load` automatically recognizes at the file extension how the resource should be loaded.
+If a `type` is specified in the [Resource Data Object](#loading-by-resource-data-object), the file extension of the resource is ignored and the resource is loaded as the specified type.
+If no type is specified and the file extension is unknown, a data exchange is assumed.
 
 ## Other Aspects
 
