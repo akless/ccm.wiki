@@ -211,7 +211,7 @@ A [Resource Data Object](#loading-by-resource-data-object) can be used to specif
 ```js
 ccm.load( {
   url: 'echo.php',
-  params: {
+  params: {         // sets HTTP parameters
     name: 'John'
   }
 } , console.log );
