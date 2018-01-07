@@ -194,7 +194,7 @@ ccm.load( 'script.min.js', console.log );
 Data can be loaded via `ccm.load`:
 
 ```js
-ccm.load( 'echo.php', console.log );
+ccm.load( 'hello.php', console.log );
 ```
 
 ```php
