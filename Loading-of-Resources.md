@@ -191,8 +191,20 @@ ccm.load( 'script.min.js', console.log );
 
 ## Loading of Data
 
-Data can be loaded via `ccm.load`.
-To accomplish this, a [Resource Data Object](#loading-by-resource-data-object) must be used to specify HTTP parameters to be transmitted:
+Data can be loaded via `ccm.load`:
+
+```js
+ccm.load( 'echo.php', console.log );
+```
+
+```php
+/* hello.php */
+<?php
+echo 'Hello, World!';
+?>
+```
+
+A [Resource Data Object](#loading-by-resource-data-object) can be used to specify HTTP parameters to be transmitted:
 
 ```js
 ccm.load( {
@@ -224,7 +236,7 @@ ccm.load( {
 } , console.log );
 ```
 
-By default, `POST` is used for data exchange.
+By default, `GET` is used for data exchange.
 
 [JSONP](https://en.wikipedia.org/wiki/JSONP) can also be used for data exchange. In this case, it is always a `GET` request.
 
@@ -237,6 +249,10 @@ ccm.load( {
   jsonp: true       // turns on JSONP
 } , console.log );
 ```
+
+## Loading Resources Regardless of their File Extension
+
+...
 
 ## Other Aspects
 
