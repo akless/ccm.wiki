@@ -220,7 +220,7 @@ ccm.load( {
 ```php
 /* echo.php */
 <?php
-echo 'Hello, ' . $_GET[ 'name' ];
+echo 'Hello, '.filter_input( INPUT_GET, 'name', FILTER_SANITIZE_STRING );
 ?>
 ```
 
