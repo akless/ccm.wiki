@@ -242,13 +242,21 @@ By default, `GET` is used for data exchange.
 
 ```js
 ccm.load( {
-  url: 'echo.php',
-  params: {
-    name: 'John'
-  },
+  url: 'data.php',
   jsonp: true       // turns on JSONP
 } , console.log );
 ```
+
+```php
+/* data.php */
+<?php
+$callback = filter_input( INPUT_GET, 'callback', FILTER_SANITIZE_STRING );
+echo $callback.'({"foo":"bar"});';
+?>
+```
+
+JSONP is only necessary if the data is to be loaded cross-domain.
+JSONP is not required if Cross-origin Resource Sharing (CORS) is already working.
 
 ## Loading a Resource Regardless of its File Extension
 
