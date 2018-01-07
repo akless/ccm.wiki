@@ -250,7 +250,7 @@ ccm.load( {
 } , console.log );
 ```
 
-## Loading Resources Regardless of their File Extension
+## Loading a Resource Regardless of its File Extension
 
 ...
 
