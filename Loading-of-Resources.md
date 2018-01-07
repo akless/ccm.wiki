@@ -1,4 +1,4 @@
-> Last updated January 2, 2018 by [akless](https://github.com/akless) - content is up-to-date for *ccm* v13.0.0
+> Last updated January 7, 2018 by [akless](https://github.com/akless) - content is up-to-date for *ccm* v14.0.1
 
 # Table Of Contents
 
