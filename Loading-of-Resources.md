@@ -204,6 +204,8 @@ echo 'Hello, World!';
 ?>
 ```
 
+The example returns as result in the browser console: `"Hello, World!"`
+
 A [Resource Data Object](#loading-by-resource-data-object) can be used to specify HTTP parameters to be transmitted:
 
 ```js
@@ -222,7 +224,7 @@ echo 'Hello, ' . $_GET[ 'name' ];
 ?>
 ```
 
-The example returns as result in the browser console: `"Hello, John!"`
+Result in the browser console: `"Hello, John!"`
 
 The [Resource Data Object](#loading-by-resource-data-object) can be used to specify whether `GET` or `POST` should be used:
 
@@ -238,11 +240,11 @@ ccm.load( {
 
 By default, `GET` is used for data exchange.
 
-[JSONP](https://en.wikipedia.org/wiki/JSONP) can also be used for data exchange. In this case, it is always a `GET` request.
+[JSONP](https://en.wikipedia.org/wiki/JSONP) can also be used for data exchange. In this case, it is always a `GET` request. JSONP is only necessary if the data is to be loaded cross-domain:
 
 ```js
 ccm.load( {
-  url: 'data.php',
+  url: 'https://other.domain.com/data.php',
   jsonp: true       // turns on JSONP
 } , console.log );
 ```
@@ -255,7 +257,8 @@ echo $callback.'({"foo":"bar"});';
 ?>
 ```
 
-JSONP is only necessary if the data is to be loaded cross-domain.
+Result in the browser console: `{ "foo": "bar" }`
+
 JSONP is not required if Cross-origin Resource Sharing (CORS) is already working.
 
 ## Loading a Resource Regardless of its File Extension
