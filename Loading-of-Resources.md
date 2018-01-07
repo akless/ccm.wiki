@@ -241,8 +241,8 @@ ccm.load( {
 By default, `GET` is used for data exchange.
 
 [JSONP](https://en.wikipedia.org/wiki/JSONP) can also be used for data exchange.
-In this case, it is always a `GET` request.  
-JSONP is only necessary if the data is to be loaded cross-domain:
+In this case, it is always a `GET` request.
+[JSONP](https://en.wikipedia.org/wiki/JSONP) is only necessary if the data is to be loaded cross-domain:
 
 ```js
 ccm.load( {
