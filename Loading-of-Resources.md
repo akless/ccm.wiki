@@ -71,13 +71,13 @@ Here is a list of settings that can be made for loading a resource via such an o
 Property     | Description
 -------------|----------------------------------------------------------------------
 url          | Required. URL of the resource.
-type         | Type of resource: `css`, `image`, `data` or `js`.
 context      | Context in which the resource should be loaded (default is `<head>`).
 method       | HTTP method to use: `'GET'` or `'POST'` (default is `POST`).
 params       | HTTP parameters to send (in the case of a data exchange).
 jsonp        | Use [JSONP](https://en.wikipedia.org/wiki/JSONP) (only relevant in case of a data exchange).
 attr         | HTML attributes to be set for the HTML tag that loads the resource.
 ignore_cache | Ignore any result already cached by *ccm*.
+type         | Resource is loaded as: `css`, `image`, `data` or `js`.
 
 ## Result of a `ccm.load` Call
 
