@@ -191,6 +191,8 @@ ccm.files['script.js']={foo:'bar'};
 ccm.load( 'script.min.js', console.log );
 ```
 
+See [here](#loading-of-a-javascript-file), [here](#loading-of-a-javascript-file-with-subresource-integrity) and [here](#loading-of-static-data-through-a-javascript-file) for more examples of loading JavaScript.
+
 ## Loading of Data
 
 Data can be loaded via `ccm.load`:
