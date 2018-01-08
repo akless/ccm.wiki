@@ -230,10 +230,7 @@ The [Resource Data Object](#loading-by-resource-data-object) can also be used to
 
 ```js
 ccm.load( {
-  url: 'echo.php',
-  params: {
-    name: 'John'
-  },
+  url: 'hello.php',
   method: 'POST'    // sets HTTP method
 } , console.log );
 ```
