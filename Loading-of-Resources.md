@@ -66,6 +66,8 @@ shadow.attachShadow( { mode: 'open' } );
 ccm.load( { url: 'style.css', context: shadow } );
 ```
 
+See [here](#loading-of-a-css-file-in-the-head-context), [here](#loading-of-a-css-file-in-a-shadow-dom-context) and [here](#loading-of-a-css-file-in-the-shadow-dom-of-a-ccm-instance) for more examples of loading CSS.
+
 Here is a list of settings that can be made for loading a resource via such an object:
 
 Property     | Description
