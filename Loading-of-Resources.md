@@ -226,7 +226,7 @@ echo 'Hello, '.filter_input( INPUT_GET, 'name', FILTER_SANITIZE_STRING );
 
 Result in the browser console: `"Hello, John!"`
 
-The [Resource Data Object](#loading-by-resource-data-object) can be used to specify whether `GET` or `POST` should be used:
+The [Resource Data Object](#loading-by-resource-data-object) can also be used to specify whether `GET` or `POST` should be used as HTTP method:
 
 ```js
 ccm.load( {
