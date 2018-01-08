@@ -268,7 +268,7 @@ If a `type` is specified in the [Resource Data Object](#loading-by-resource-data
 ```js
 ccm.load( {
   url: 'style.php',
-  type: 'css'
+  type: 'css'        // resource is loaded as CSS file
 } );
 ```
 
