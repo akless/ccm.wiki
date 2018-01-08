@@ -266,7 +266,10 @@ Normally `ccm.load` automatically recognizes at the file extension how the resou
 If a `type` is specified in the [Resource Data Object](#loading-by-resource-data-object), the file extension of the resource is ignored and the resource is loaded as the specified type:
 
 ```js
-ccm.load( 'style.php' );
+ccm.load( {
+  url: 'style.php',
+  type: 'css'
+} );
 ```
 
 ```php
