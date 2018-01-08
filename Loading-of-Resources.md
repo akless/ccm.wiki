@@ -281,7 +281,7 @@ b { color: red; }
 ```
 
 Although the resource does not have the file extension `.css`, it will be loaded like a CSS file.
-The `<head>` now contains: `<link rel="stylesheet" type="text/css" href="style.php">`
+The `<head>` now contains: `<link rel="stylesheet" type="text/css" href="style.php">`.
 
 If `type` is not specified and the file extension is unknown, a data exchange is assumed.
 
@@ -446,3 +446,41 @@ ccm.load( {
 ```
 
 The result in the browser console is `{ "id": "username", token: "password" }`, where *username* is the selected username and *password* is a server-side generated security token.
+
+## Dynamic Loading of an Image
+
+This example preloads an image that comes from a PHP interface.
+
+```js
+ccm.load( {
+  url: 'https://kaul.inf.h-brs.de/ccm/dummy/image.php',
+  type: 'image'
+} );
+```
+
+```php
+<?php
+header( 'Content-Type: image/png' );
+readfile( 'image.png' );
+?>
+```
+
+If the PHP interface would additionally implement user authentication, images could be made available to specific user groups. An HTTP parameter could also be used to control which image should be delivered.
+
+## Dynamic Loading of JavaScript
+
+This example loads JavaScript that comes from a PHP interface.
+
+```js
+ccm.load( {
+  url: 'https://kaul.inf.h-brs.de/ccm/dummy/js.php',
+  type: 'js'
+}. console.log );
+```
+
+```php
+ccm.files[ 'js.php' ] = { foo: '<? echo 'bar'; ?>' };
+```
+
+The `<head>` now contains: `<script src="https://kaul.inf.h-brs.de/ccm/dummy/js.php">`.
+Result in the browser console: `{ "foo": "bar" }`
