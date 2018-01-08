@@ -482,5 +482,5 @@ ccm.load( {
 ccm.files[ 'js.php' ] = { foo: '<? echo 'bar'; ?>' };
 ```
 
-The `<head>` now contains: `<script src="https://kaul.inf.h-brs.de/ccm/dummy/js.php">`.
+The `<head>` now contains: `<script src="https://kaul.inf.h-brs.de/ccm/dummy/js.php">`.  
 Result in the browser console: `{ "foo": "bar" }`
