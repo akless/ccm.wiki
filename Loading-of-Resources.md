@@ -266,8 +266,20 @@ Normally `ccm.load` automatically recognizes at the file extension how the resou
 If a `type` is specified in the [Resource Data Object](#loading-by-resource-data-object), the file extension of the resource is ignored and the resource is loaded as the specified type:
 
 ```js
-...
+ccm.load( 'style.php' );
 ```
+
+```php
+/* style.php */
+<?php
+header( 'Content-Type: text/css' );
+?>
+b { color: red; }
+```
+
+Although the resource does not have the file extension `.css`, it will be loaded like a CSS file.
+The `<head>` now contains:  
+`<link rel="stylesheet", type="text/css" href="style.php">`
 
 If `type` is not specified and the file extension is unknown, a data exchange is assumed.
 
