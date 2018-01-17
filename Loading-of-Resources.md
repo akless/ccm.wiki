@@ -1,4 +1,4 @@
-> Last updated January 11, 2018 by [akless](https://github.com/akless) - content is up-to-date for *ccm* v14.0.4
+> Last updated January 17, 2018 by [akless](https://github.com/akless) - content is up-to-date for *ccm* v15.0.0
 
 # Table Of Contents
 
@@ -74,9 +74,8 @@ Property     | Description
 -------------|----------------------------------------------------------------------
 url          | Required. URL of the resource.
 context      | Context in which the resource should be loaded (default is `<head>`).
-method       | HTTP method to use: `'GET'` or `'POST'` (default is `POST`).
+method       | HTTP method to use: `'GET'`, `'POST'` or `'JSONP'` (default is `GET`).
 params       | HTTP parameters to send (in the case of a data exchange).
-jsonp        | Use [JSONP](https://en.wikipedia.org/wiki/JSONP) (only relevant in case of a data exchange).
 attr         | HTML attributes to be set for the HTML tag that loads the resource.
 ignore_cache | Ignore any result already cached by *ccm*.
 type         | Resource is loaded as: `css`, `image`, `data` or `js`.
@@ -248,7 +247,7 @@ In this case, it is always a `GET` request.
 ```js
 ccm.load( {
   url: 'https://other.domain.com/data.php',
-  jsonp: true       // turns on JSONP
+  method: 'JSONP'   // turns on JSONP
 } , console.log );
 ```
 
@@ -444,10 +443,10 @@ This example performs a *ccm* demo login where you can authenticate yourself wit
 ```js
 ccm.load( {
   url: 'https://ccm.inf.h-brs.de',
+  method: 'JSONP',
   params: {
     realm: 'ccm'
-  },
-  jsonp: true
+  }
 }, console.log );
 ```
 
