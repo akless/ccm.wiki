@@ -145,7 +145,7 @@ if ( $del )     die( array( 'key' => $del, 'value' => 'baz' ) );   // del
 
 The server interface must not be written in PHP. For example it can also be written in JavaScript (with [Node.js](https://en.wikipedia.org/wiki/Node.js)). An better professional server interface should think of the following aspects:
 
-* Cross-domain data transmissions with JSONP
+* Cross-domain data transmissions with CORS or JSONP
 * Support of different [network protocols](#usable-network-protocols)
 * Security mechanisms for
   * user authentication
