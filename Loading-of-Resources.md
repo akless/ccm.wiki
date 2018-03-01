@@ -71,14 +71,14 @@ See [here](#loading-of-a-css-file-in-the-head-context), [here](#loading-of-a-css
 Here is a list of settings that can be made for loading a resource via such an object:
 
 Property     | Description
--------------|----------------------------------------------------------------------
+-------------|---------------------------------------------------------------------------
 url          | Required. URL of the resource.
 context      | Context in which the resource should be loaded (default is `<head>`).
 method       | HTTP method to use: `'GET'`, `'POST'` or `'JSONP'` (default is `GET`).
 params       | HTTP parameters to send (in the case of a data exchange).
 attr         | HTML attributes to be set for the HTML tag that loads the resource.
 ignore_cache | Ignore any result already cached by *ccm*.
-type         | Resource is loaded as: `css`, `image`, `data` or `js`.
+type         | Resource is loaded as: `css`, `image`, `data` or `js` (default is `data`).
 
 ## Result of a `ccm.load` Call
 
